@@ -19,7 +19,7 @@
     { "modrinth": "alternate-current" },
     { "modrinth": "fastquit" },
     { "modrinth": "particle-core" },
-    { "modrinth": "ixeris" },
+    { "modrinth": "ixeris", "skip": ["1.21.2", "1.21.3"] },
     { "modrinth": "ksyxis" }
   ]
 }
