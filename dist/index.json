@@ -5,8 +5,8 @@
       "id": "navira-26.4.1",
       "name": "Navira 26.4.1",
       "subtitle": {
-        "de": "Mit NaviraSOCIALS und NaviraMENUS.",
-        "en": "With NaviraSOCIALS and NaviraMENUS."
+        "de": "NaviraSOCIALS, NaviraMENUS, Shader und viele FPS-Mods.",
+        "en": "NaviraSOCIALS, NaviraMENUS, shaders and many FPS mods."
       },
       "minecraft": "26.4.1",
       "loader": "fabric",
@@ -16,16 +16,36 @@
         "Fabric API",
         "NaviraCORE",
         "NaviraSOCIALS",
-        "NaviraMENUS"
+        "NaviraMENUS",
+        "Sodium",
+        "Lithium",
+        "FerriteCore",
+        "ImmediatelyFast",
+        "Entity Culling",
+        "More Culling",
+        "Cloth Config API",
+        "Dynamic FPS",
+        "Concurrent Chunk Management Engine (Fabric)",
+        "ScalableLux",
+        "BadOptimizations",
+        "Very Many Players (Fabric)",
+        "Alternate Current",
+        "Particle Core",
+        "Fabric Language Kotlin",
+        "Fzzy Config",
+        "Ixeris",
+        "Ksyxis",
+        "Iris Shaders",
+        "Sodium Extra"
       ],
-      "revision": "fb7abf9c0963a9f7fcc7b06fa3f335e6e317ac896b69bee619c547a28b3a5578"
+      "revision": "7d139ba9f3a6bf7c6bcf6b93cdfd4eb11baf8a46846591c1bb481e237d585a9e"
     },
     {
       "id": "navira-26.4",
       "name": "Navira 26.4",
       "subtitle": {
-        "de": "Mit NaviraSOCIALS und NaviraMENUS.",
-        "en": "With NaviraSOCIALS and NaviraMENUS."
+        "de": "NaviraSOCIALS, NaviraMENUS, Shader und viele FPS-Mods.",
+        "en": "NaviraSOCIALS, NaviraMENUS, shaders and many FPS mods."
       },
       "minecraft": "26.4",
       "loader": "fabric",
@@ -35,16 +55,37 @@
         "Fabric API",
         "NaviraCORE",
         "NaviraSOCIALS",
-        "NaviraMENUS"
+        "NaviraMENUS",
+        "Sodium",
+        "Lithium",
+        "FerriteCore",
+        "ImmediatelyFast",
+        "Entity Culling",
+        "More Culling",
+        "Cloth Config API",
+        "Dynamic FPS",
+        "Concurrent Chunk Management Engine (Fabric)",
+        "ScalableLux",
+        "Krypton",
+        "BadOptimizations",
+        "Very Many Players (Fabric)",
+        "Alternate Current",
+        "Particle Core",
+        "Fabric Language Kotlin",
+        "Fzzy Config",
+        "Ixeris",
+        "Ksyxis",
+        "Iris Shaders",
+        "Sodium Extra"
       ],
-      "revision": "33ab9101ab22e854cf3fa3777b701091bb04a69dce299dd2cee8d1e5a1961ff3"
+      "revision": "2bfee39551e4fdff3558154f99a42cb97f8858d3e7ca59b15babe752d64e3219"
     },
     {
       "id": "navira-26.3",
       "name": "Navira 26.3",
       "subtitle": {
-        "de": "Mit NaviraSOCIALS und NaviraMENUS.",
-        "en": "With NaviraSOCIALS and NaviraMENUS."
+        "de": "NaviraSOCIALS, NaviraMENUS, Shader und viele FPS-Mods.",
+        "en": "NaviraSOCIALS, NaviraMENUS, shaders and many FPS mods."
       },
       "minecraft": "26.3",
       "loader": "fabric",
@@ -54,16 +95,38 @@
         "Fabric API",
         "NaviraCORE",
         "NaviraSOCIALS",
-        "NaviraMENUS"
+        "NaviraMENUS",
+        "Sodium",
+        "Lithium",
+        "FerriteCore",
+        "ImmediatelyFast",
+        "Entity Culling",
+        "More Culling",
+        "Cloth Config API",
+        "Dynamic FPS",
+        "Concurrent Chunk Management Engine (Fabric)",
+        "ScalableLux",
+        "Krypton",
+        "BadOptimizations",
+        "Very Many Players (Fabric)",
+        "Alternate Current",
+        "FastQuit",
+        "Particle Core",
+        "Fabric Language Kotlin",
+        "Fzzy Config",
+        "Ixeris",
+        "Ksyxis",
+        "Iris Shaders",
+        "Sodium Extra"
       ],
-      "revision": "d3762a9a644fcbac67eeae81bbbeeb4695ee18545ed5e250c6ec81c0b5378463"
+      "revision": "be3df9fde9c4dd6be244d65f07d4b0e8398d1587c0774f1355e3ae54f3207c1e"
     },
     {
       "id": "navira-26.2",
       "name": "Navira 26.2",
       "subtitle": {
-        "de": "Mit NaviraSOCIALS und NaviraMENUS.",
-        "en": "With NaviraSOCIALS and NaviraMENUS."
+        "de": "NaviraSOCIALS, NaviraMENUS, Shader und viele FPS-Mods.",
+        "en": "NaviraSOCIALS, NaviraMENUS, shaders and many FPS mods."
       },
       "minecraft": "26.2",
       "loader": "fabric",
@@ -73,16 +136,38 @@
         "Fabric API",
         "NaviraCORE",
         "NaviraSOCIALS",
-        "NaviraMENUS"
+        "NaviraMENUS",
+        "Sodium",
+        "Lithium",
+        "FerriteCore",
+        "ImmediatelyFast",
+        "Entity Culling",
+        "More Culling",
+        "Cloth Config API",
+        "Dynamic FPS",
+        "Concurrent Chunk Management Engine (Fabric)",
+        "ScalableLux",
+        "Krypton",
+        "BadOptimizations",
+        "Very Many Players (Fabric)",
+        "Alternate Current",
+        "FastQuit",
+        "Particle Core",
+        "Fabric Language Kotlin",
+        "Fzzy Config",
+        "Ixeris",
+        "Ksyxis",
+        "Iris Shaders",
+        "Sodium Extra"
       ],
-      "revision": "a5082324f94609f7dcbc7367e052466282f9815c9815f7ee578bdddc739ec522"
+      "revision": "7cd1f5c37af0b912f0838ae144c92a318505d0f068399825dffe366fe981d4d1"
     },
     {
       "id": "navira-26.1.2",
       "name": "Navira 26.1.2",
       "subtitle": {
-        "de": "Mit NaviraSOCIALS und NaviraMENUS.",
-        "en": "With NaviraSOCIALS and NaviraMENUS."
+        "de": "NaviraSOCIALS, NaviraMENUS, Shader und viele FPS-Mods.",
+        "en": "NaviraSOCIALS, NaviraMENUS, shaders and many FPS mods."
       },
       "minecraft": "26.1.2",
       "loader": "fabric",
@@ -92,16 +177,39 @@
         "Fabric API",
         "NaviraCORE",
         "NaviraSOCIALS",
-        "NaviraMENUS"
+        "NaviraMENUS",
+        "Sodium",
+        "Lithium",
+        "FerriteCore",
+        "ImmediatelyFast",
+        "Entity Culling",
+        "More Culling",
+        "Cloth Config API",
+        "Dynamic FPS",
+        "Concurrent Chunk Management Engine (Fabric)",
+        "ScalableLux",
+        "Krypton",
+        "BadOptimizations",
+        "Very Many Players (Fabric)",
+        "Exordium",
+        "Alternate Current",
+        "FastQuit",
+        "Particle Core",
+        "Fabric Language Kotlin",
+        "Fzzy Config",
+        "Ixeris",
+        "Ksyxis",
+        "Iris Shaders",
+        "Sodium Extra"
       ],
-      "revision": "a0d91a2137b2d627ae2c416a478d2b51b262f7dcf55709030c9a364087c3d2b1"
+      "revision": "786609a04edc202606b8e60f937c603a5abd05517c07f42f3dd35519806233f3"
     },
     {
       "id": "navira-26.1.1",
       "name": "Navira 26.1.1",
       "subtitle": {
-        "de": "Mit NaviraSOCIALS und NaviraMENUS.",
-        "en": "With NaviraSOCIALS and NaviraMENUS."
+        "de": "NaviraSOCIALS, NaviraMENUS, Shader und viele FPS-Mods.",
+        "en": "NaviraSOCIALS, NaviraMENUS, shaders and many FPS mods."
       },
       "minecraft": "26.1.1",
       "loader": "fabric",
@@ -111,16 +219,39 @@
         "Fabric API",
         "NaviraCORE",
         "NaviraSOCIALS",
-        "NaviraMENUS"
+        "NaviraMENUS",
+        "Sodium",
+        "Lithium",
+        "FerriteCore",
+        "ImmediatelyFast",
+        "Entity Culling",
+        "More Culling",
+        "Cloth Config API",
+        "Dynamic FPS",
+        "Concurrent Chunk Management Engine (Fabric)",
+        "ScalableLux",
+        "Krypton",
+        "BadOptimizations",
+        "Very Many Players (Fabric)",
+        "Exordium",
+        "Alternate Current",
+        "FastQuit",
+        "Particle Core",
+        "Fabric Language Kotlin",
+        "Fzzy Config",
+        "Ixeris",
+        "Ksyxis",
+        "Iris Shaders",
+        "Sodium Extra"
       ],
-      "revision": "3f40e2594ce63070aa3afd7139ba426c92caa07eabcc1e52df7bc97d73f58060"
+      "revision": "f934ab6cca3a87b29fbeefb2e23d70066eb5e2d40c994d6a0a0057eb67bd8fd5"
     },
     {
       "id": "navira-26.1",
       "name": "Navira 26.1",
       "subtitle": {
-        "de": "Mit NaviraSOCIALS und NaviraMENUS.",
-        "en": "With NaviraSOCIALS and NaviraMENUS."
+        "de": "NaviraSOCIALS, NaviraMENUS, Shader und viele FPS-Mods.",
+        "en": "NaviraSOCIALS, NaviraMENUS, shaders and many FPS mods."
       },
       "minecraft": "26.1",
       "loader": "fabric",
@@ -130,16 +261,39 @@
         "Fabric API",
         "NaviraCORE",
         "NaviraSOCIALS",
-        "NaviraMENUS"
+        "NaviraMENUS",
+        "Sodium",
+        "Lithium",
+        "FerriteCore",
+        "ImmediatelyFast",
+        "Entity Culling",
+        "More Culling",
+        "Cloth Config API",
+        "Dynamic FPS",
+        "Concurrent Chunk Management Engine (Fabric)",
+        "ScalableLux",
+        "Krypton",
+        "BadOptimizations",
+        "Very Many Players (Fabric)",
+        "Exordium",
+        "Alternate Current",
+        "FastQuit",
+        "Particle Core",
+        "Fabric Language Kotlin",
+        "Fzzy Config",
+        "Ixeris",
+        "Ksyxis",
+        "Iris Shaders",
+        "Sodium Extra"
       ],
-      "revision": "506b2bb2a511ca28c33ea3af39755161189bc2bef710eafce3016d2d64676476"
+      "revision": "5ab247c2e470cf5c702b7fc3a5419c7c77333a9571f67aa33309b8be72095347"
     },
     {
       "id": "navira-1.21.11",
       "name": "Navira 1.21.11",
       "subtitle": {
-        "de": "Mit NaviraSOCIALS und NaviraMENUS.",
-        "en": "With NaviraSOCIALS and NaviraMENUS."
+        "de": "NaviraSOCIALS, NaviraMENUS, Shader und viele FPS-Mods.",
+        "en": "NaviraSOCIALS, NaviraMENUS, shaders and many FPS mods."
       },
       "minecraft": "1.21.11",
       "loader": "fabric",
@@ -149,16 +303,40 @@
         "Fabric API",
         "NaviraCORE",
         "NaviraSOCIALS",
-        "NaviraMENUS"
+        "NaviraMENUS",
+        "Sodium",
+        "Lithium",
+        "FerriteCore",
+        "ImmediatelyFast",
+        "Entity Culling",
+        "More Culling",
+        "Cloth Config API",
+        "Dynamic FPS",
+        "Concurrent Chunk Management Engine (Fabric)",
+        "ScalableLux",
+        "Krypton",
+        "BadOptimizations",
+        "ThreadTweak",
+        "Very Many Players (Fabric)",
+        "Exordium",
+        "Alternate Current",
+        "FastQuit",
+        "Particle Core",
+        "Fzzy Config",
+        "Fabric Language Kotlin",
+        "Ixeris",
+        "Ksyxis",
+        "Iris Shaders",
+        "Sodium Extra"
       ],
-      "revision": "3ea5db8549c64ddffff27f9df33ba6ffaba037483b7da8d38e71d3fbe24720c0"
+      "revision": "a5bb1cd10dc3bdd54a3b37e76479498fb5b05531dfcc846e2f46fbfcbaa2c419"
     },
     {
       "id": "navira-1.21.10",
       "name": "Navira 1.21.10",
       "subtitle": {
-        "de": "Mit NaviraSOCIALS und NaviraMENUS.",
-        "en": "With NaviraSOCIALS and NaviraMENUS."
+        "de": "NaviraSOCIALS, NaviraMENUS, Shader und viele FPS-Mods.",
+        "en": "NaviraSOCIALS, NaviraMENUS, shaders and many FPS mods."
       },
       "minecraft": "1.21.10",
       "loader": "fabric",
@@ -168,16 +346,40 @@
         "Fabric API",
         "NaviraCORE",
         "NaviraSOCIALS",
-        "NaviraMENUS"
+        "NaviraMENUS",
+        "Sodium",
+        "Lithium",
+        "FerriteCore",
+        "ImmediatelyFast",
+        "Entity Culling",
+        "More Culling",
+        "Cloth Config API",
+        "Dynamic FPS",
+        "Concurrent Chunk Management Engine (Fabric)",
+        "ScalableLux",
+        "Krypton",
+        "BadOptimizations",
+        "ThreadTweak",
+        "Very Many Players (Fabric)",
+        "Exordium",
+        "Alternate Current",
+        "FastQuit",
+        "Particle Core",
+        "Fzzy Config",
+        "Fabric Language Kotlin",
+        "Ixeris",
+        "Ksyxis",
+        "Iris Shaders",
+        "Sodium Extra"
       ],
-      "revision": "73553d8d0c992021ec32687fa30c8198d7dd7148c90653c924f3b85d57cbe001"
+      "revision": "78920582054560e206c02d78d2840b13bfcf6608d85b928ec249c2f4541a28f6"
     },
     {
       "id": "navira-1.21.9",
       "name": "Navira 1.21.9",
       "subtitle": {
-        "de": "Mit NaviraSOCIALS und NaviraMENUS.",
-        "en": "With NaviraSOCIALS and NaviraMENUS."
+        "de": "NaviraSOCIALS, NaviraMENUS, Shader und viele FPS-Mods.",
+        "en": "NaviraSOCIALS, NaviraMENUS, shaders and many FPS mods."
       },
       "minecraft": "1.21.9",
       "loader": "fabric",
@@ -187,16 +389,39 @@
         "Fabric API",
         "NaviraCORE",
         "NaviraSOCIALS",
-        "NaviraMENUS"
+        "NaviraMENUS",
+        "Sodium",
+        "Lithium",
+        "FerriteCore",
+        "ImmediatelyFast",
+        "Entity Culling",
+        "More Culling",
+        "Cloth Config API",
+        "Dynamic FPS",
+        "Concurrent Chunk Management Engine (Fabric)",
+        "ScalableLux",
+        "Krypton",
+        "BadOptimizations",
+        "ThreadTweak",
+        "Very Many Players (Fabric)",
+        "Alternate Current",
+        "FastQuit",
+        "Particle Core",
+        "Fzzy Config",
+        "Fabric Language Kotlin",
+        "Ixeris",
+        "Ksyxis",
+        "Iris Shaders",
+        "Sodium Extra"
       ],
-      "revision": "b7a10d42c5bc02ec9c21d411649d6ba4b42c60983f2e5ee7c286372b504af1d9"
+      "revision": "e955d166fc5ba6740aedd09d3ad03de1c01abdacadf0111fdb0d28fb558ad4d1"
     },
     {
       "id": "navira-1.21.8",
       "name": "Navira 1.21.8",
       "subtitle": {
-        "de": "Mit NaviraSOCIALS und NaviraMENUS.",
-        "en": "With NaviraSOCIALS and NaviraMENUS."
+        "de": "NaviraSOCIALS, NaviraMENUS, Shader und viele FPS-Mods.",
+        "en": "NaviraSOCIALS, NaviraMENUS, shaders and many FPS mods."
       },
       "minecraft": "1.21.8",
       "loader": "fabric",
@@ -206,16 +431,40 @@
         "Fabric API",
         "NaviraCORE",
         "NaviraSOCIALS",
-        "NaviraMENUS"
+        "NaviraMENUS",
+        "Sodium",
+        "Lithium",
+        "FerriteCore",
+        "ImmediatelyFast",
+        "Entity Culling",
+        "More Culling",
+        "Cloth Config API",
+        "Dynamic FPS",
+        "Concurrent Chunk Management Engine (Fabric)",
+        "ScalableLux",
+        "Krypton",
+        "BadOptimizations",
+        "ThreadTweak",
+        "Very Many Players (Fabric)",
+        "Exordium",
+        "Alternate Current",
+        "FastQuit",
+        "Particle Core",
+        "Fabric Language Kotlin",
+        "Fzzy Config",
+        "Ixeris",
+        "Ksyxis",
+        "Iris Shaders",
+        "Sodium Extra"
       ],
-      "revision": "ddafc7bb3255056f21093babe29422a83022fa3b24d8cdeb031c5aee33fa1c87"
+      "revision": "911aa35e838c04a617e38a005d42dec1d2ae0d7b5d6ebb91a1fa219fa98b894a"
     },
     {
       "id": "navira-1.21.7",
       "name": "Navira 1.21.7",
       "subtitle": {
-        "de": "Mit NaviraSOCIALS und NaviraMENUS.",
-        "en": "With NaviraSOCIALS and NaviraMENUS."
+        "de": "NaviraSOCIALS, NaviraMENUS, Shader und viele FPS-Mods.",
+        "en": "NaviraSOCIALS, NaviraMENUS, shaders and many FPS mods."
       },
       "minecraft": "1.21.7",
       "loader": "fabric",
@@ -225,16 +474,40 @@
         "Fabric API",
         "NaviraCORE",
         "NaviraSOCIALS",
-        "NaviraMENUS"
+        "NaviraMENUS",
+        "Sodium",
+        "Lithium",
+        "FerriteCore",
+        "ImmediatelyFast",
+        "Entity Culling",
+        "More Culling",
+        "Cloth Config API",
+        "Dynamic FPS",
+        "Concurrent Chunk Management Engine (Fabric)",
+        "ScalableLux",
+        "Krypton",
+        "BadOptimizations",
+        "ThreadTweak",
+        "Very Many Players (Fabric)",
+        "Exordium",
+        "Alternate Current",
+        "FastQuit",
+        "Particle Core",
+        "Fabric Language Kotlin",
+        "Fzzy Config",
+        "Ixeris",
+        "Ksyxis",
+        "Iris Shaders",
+        "Sodium Extra"
       ],
-      "revision": "e9d2124b302a2dc65eff70e59a3c9564097bc24399bb5482e09f3de8a61c7c11"
+      "revision": "ecc4c500ccc13b59412a8ebee55072c24e5cb52eea3d697782eff71abe59fa18"
     },
     {
       "id": "navira-1.21.6",
       "name": "Navira 1.21.6",
       "subtitle": {
-        "de": "Mit NaviraSOCIALS und NaviraMENUS.",
-        "en": "With NaviraSOCIALS and NaviraMENUS."
+        "de": "NaviraSOCIALS, NaviraMENUS, Shader und viele FPS-Mods.",
+        "en": "NaviraSOCIALS, NaviraMENUS, shaders and many FPS mods."
       },
       "minecraft": "1.21.6",
       "loader": "fabric",
@@ -244,16 +517,40 @@
         "Fabric API",
         "NaviraCORE",
         "NaviraSOCIALS",
-        "NaviraMENUS"
+        "NaviraMENUS",
+        "Sodium",
+        "Lithium",
+        "FerriteCore",
+        "ImmediatelyFast",
+        "Entity Culling",
+        "More Culling",
+        "Cloth Config API",
+        "Dynamic FPS",
+        "Concurrent Chunk Management Engine (Fabric)",
+        "ScalableLux",
+        "Krypton",
+        "BadOptimizations",
+        "ThreadTweak",
+        "Very Many Players (Fabric)",
+        "Exordium",
+        "Alternate Current",
+        "FastQuit",
+        "Particle Core",
+        "Fabric Language Kotlin",
+        "Fzzy Config",
+        "Ixeris",
+        "Ksyxis",
+        "Iris Shaders",
+        "Sodium Extra"
       ],
-      "revision": "338f15528796ec1f54d923cffad43c349c66e73fb9d8922ef91f027d99321ce6"
+      "revision": "f6ddda134005e081aa2070f0fa4d42f442115810c2b3f4d041b2ab4cb3e5d89f"
     },
     {
       "id": "navira-1.21.5",
       "name": "Navira 1.21.5",
       "subtitle": {
-        "de": "Mit NaviraSOCIALS und NaviraMENUS.",
-        "en": "With NaviraSOCIALS and NaviraMENUS."
+        "de": "NaviraSOCIALS, NaviraMENUS, Shader und viele FPS-Mods.",
+        "en": "NaviraSOCIALS, NaviraMENUS, shaders and many FPS mods."
       },
       "minecraft": "1.21.5",
       "loader": "fabric",
@@ -263,16 +560,39 @@
         "Fabric API",
         "NaviraCORE",
         "NaviraSOCIALS",
-        "NaviraMENUS"
+        "NaviraMENUS",
+        "Sodium",
+        "Lithium",
+        "FerriteCore",
+        "ImmediatelyFast",
+        "Entity Culling",
+        "More Culling",
+        "Cloth Config API",
+        "Dynamic FPS",
+        "Concurrent Chunk Management Engine (Fabric)",
+        "ScalableLux",
+        "Krypton",
+        "BadOptimizations",
+        "ThreadTweak",
+        "Very Many Players (Fabric)",
+        "Alternate Current",
+        "FastQuit",
+        "Particle Core",
+        "Fzzy Config",
+        "Fabric Language Kotlin",
+        "Ixeris",
+        "Ksyxis",
+        "Iris Shaders",
+        "Sodium Extra"
       ],
-      "revision": "416695d767e24b920a94580739f94833093316ffc4173f924396ce9f229181ed"
+      "revision": "068d60a903369efc02dc76e14deed910721b8b2e27d208517ebed1fb4998a6dd"
     },
     {
       "id": "navira-1.21.4",
       "name": "Navira 1.21.4",
       "subtitle": {
-        "de": "Mit NaviraSOCIALS und NaviraMENUS.",
-        "en": "With NaviraSOCIALS and NaviraMENUS."
+        "de": "NaviraSOCIALS, NaviraMENUS, Shader und viele FPS-Mods.",
+        "en": "NaviraSOCIALS, NaviraMENUS, shaders and many FPS mods."
       },
       "minecraft": "1.21.4",
       "loader": "fabric",
@@ -282,9 +602,35 @@
         "Fabric API",
         "NaviraCORE",
         "NaviraSOCIALS",
-        "NaviraMENUS"
+        "NaviraMENUS",
+        "Sodium",
+        "Lithium",
+        "FerriteCore",
+        "ImmediatelyFast",
+        "Entity Culling",
+        "More Culling",
+        "Cloth Config API",
+        "ModernFix",
+        "Dynamic FPS",
+        "Concurrent Chunk Management Engine (Fabric)",
+        "ScalableLux",
+        "Krypton",
+        "BadOptimizations",
+        "Enhanced Block Entities",
+        "ThreadTweak",
+        "Very Many Players (Fabric)",
+        "Exordium",
+        "Alternate Current",
+        "FastQuit",
+        "Particle Core",
+        "Fzzy Config",
+        "Fabric Language Kotlin",
+        "Ixeris",
+        "Ksyxis",
+        "Iris Shaders",
+        "Sodium Extra"
       ],
-      "revision": "18c7633e7d2eb1648a67220d4a95fe8e84819bab274bd87106c1f933c074ed6d"
+      "revision": "89be7be4de40850c1f933ae8e6337c84cc6c1cc252f293187be314be2d0061b6"
     },
     {
       "id": "navira-1.21.3",
@@ -328,8 +674,8 @@
       "id": "navira-1.21.1",
       "name": "Navira 1.21.1",
       "subtitle": {
-        "de": "Mit NaviraSOCIALS und NaviraMENUS.",
-        "en": "With NaviraSOCIALS and NaviraMENUS."
+        "de": "NaviraSOCIALS, NaviraMENUS, Shader und viele FPS-Mods.",
+        "en": "NaviraSOCIALS, NaviraMENUS, shaders and many FPS mods."
       },
       "minecraft": "1.21.1",
       "loader": "fabric",
@@ -339,16 +685,42 @@
         "Fabric API",
         "NaviraCORE",
         "NaviraSOCIALS",
-        "NaviraMENUS"
+        "NaviraMENUS",
+        "Sodium",
+        "Lithium",
+        "FerriteCore",
+        "ImmediatelyFast",
+        "Entity Culling",
+        "More Culling",
+        "Cloth Config API",
+        "ModernFix",
+        "Dynamic FPS",
+        "Concurrent Chunk Management Engine (Fabric)",
+        "ScalableLux",
+        "Krypton",
+        "BadOptimizations",
+        "Enhanced Block Entities",
+        "ThreadTweak",
+        "Very Many Players (Fabric)",
+        "Exordium",
+        "Alternate Current",
+        "FastQuit",
+        "Particle Core",
+        "Fzzy Config",
+        "Fabric Language Kotlin",
+        "Ixeris",
+        "Ksyxis",
+        "Iris Shaders",
+        "Sodium Extra"
       ],
-      "revision": "049935fb105c01f7f701c4cc774ff2a13dc5dd548a3c0168c8d74fcb123b9041"
+      "revision": "a6a9b3022de4e63aefdadd919a676a320d94af631ae304f937597ff4bc792ebe"
     },
     {
       "id": "navira-1.21",
       "name": "Navira 1.21",
       "subtitle": {
-        "de": "Mit NaviraSOCIALS und NaviraMENUS.",
-        "en": "With NaviraSOCIALS and NaviraMENUS."
+        "de": "NaviraSOCIALS, NaviraMENUS, Shader und viele FPS-Mods.",
+        "en": "NaviraSOCIALS, NaviraMENUS, shaders and many FPS mods."
       },
       "minecraft": "1.21",
       "loader": "fabric",
@@ -358,9 +730,35 @@
         "Fabric API",
         "NaviraCORE",
         "NaviraSOCIALS",
-        "NaviraMENUS"
+        "NaviraMENUS",
+        "Sodium",
+        "Lithium",
+        "FerriteCore",
+        "ImmediatelyFast",
+        "Entity Culling",
+        "More Culling",
+        "Cloth Config API",
+        "ModernFix",
+        "Dynamic FPS",
+        "Concurrent Chunk Management Engine (Fabric)",
+        "ScalableLux",
+        "Krypton",
+        "BadOptimizations",
+        "Enhanced Block Entities",
+        "ThreadTweak",
+        "Very Many Players (Fabric)",
+        "Exordium",
+        "Alternate Current",
+        "FastQuit",
+        "Particle Core",
+        "Fzzy Config",
+        "Fabric Language Kotlin",
+        "Ixeris",
+        "Ksyxis",
+        "Iris Shaders",
+        "Sodium Extra"
       ],
-      "revision": "7451f704bbbdb0856ff7fd4c7e628813ed116545e0df3582c7aa6dbce78c0079"
+      "revision": "236a2eda7127b0d8da86d40a2d6891f14ddac1084b6d0acbc58b74bab95e3ae5"
     }
   ]
 }
