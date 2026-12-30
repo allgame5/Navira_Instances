@@ -112,6 +112,15 @@
       "size": 1134145
     },
     {
+      "mod": "TjSm1wrD",
+      "title": "ModernFix-mVUS",
+      "version": "5.29.1-build.2+mc26.4.1",
+      "path": "mods/modernfix-fabric-5.29.1-build.2+mc26.4.1.jar",
+      "url": "https://cdn.modrinth.com/data/TjSm1wrD/versions/YwmIRr00/modernfix-fabric-5.29.1-build.2%2Bmc26.4.1.jar",
+      "sha1": "eaa5b5b0740f20ec8cb42c10b98ace5f05753e18",
+      "size": 1155359
+    },
+    {
       "mod": "LQ3K71Q1",
       "title": "Dynamic FPS",
       "version": "3.11.11",
@@ -157,6 +166,15 @@
       "size": 76534
     },
     {
+      "mod": "ONZm0H7Y",
+      "title": "Better Block Entities",
+      "version": "1.5.2+mc26.4",
+      "path": "mods/bbe-fabric-1.5.2+mc26.4.jar",
+      "url": "https://cdn.modrinth.com/data/ONZm0H7Y/versions/WUTt7rgJ/bbe-fabric-1.5.2%2Bmc26.4.jar",
+      "sha1": "7aa4e761cfd27709e18ce484bfc5e6492a0e9afb",
+      "size": 213806
+    },
+    {
       "mod": "wnEe9KBa",
       "title": "Very Many Players (Fabric)",
       "version": "0.2.0+beta.7.240+26.4",
@@ -164,6 +182,15 @@
       "url": "https://cdn.modrinth.com/data/wnEe9KBa/versions/bHdCItjo/vmp-fabric-mc26.4-0.2.0%2Bbeta.7.240-all.jar",
       "sha1": "55115f193380e71cef99e8f5aa6e85d6add8db43",
       "size": 403481
+    },
+    {
+      "mod": "7MoE34WK",
+      "title": "Gnetum",
+      "version": "4.8.0+26.4.1-fabric",
+      "path": "mods/Gnetum-4.8.0+26.4.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/7MoE34WK/versions/a4PTr0jt/Gnetum-4.8.0%2B26.4.1-fabric.jar",
+      "sha1": "478c3d73871477101a27bee9667942c4b5de0437",
+      "size": 120447
     },
     {
       "mod": "r0v8vy1s",
@@ -218,6 +245,69 @@
       "url": "https://cdn.modrinth.com/data/2ecVyZ49/versions/kzLBJQLn/Ksyxis-1.4.6.jar",
       "sha1": "6de6271329e0c83e3ccc0512a0d3cfcc3e790d3f",
       "size": 23873
+    },
+    {
+      "mod": "ayPU0OHc",
+      "title": "Structure Layout Optimizer",
+      "version": "1.1.8+26.4-fabric",
+      "path": "mods/structure_layout_optimizer-1.1.8+26.4.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/ayPU0OHc/versions/751qvV26/structure_layout_optimizer-1.1.8%2B26.4.1-fabric.jar",
+      "sha1": "d40146458d3ae378d549419c77ef27c2c3cefc40",
+      "size": 103396
+    },
+    {
+      "mod": "M1953qlQ",
+      "title": "Resourceful Config",
+      "version": "7.0.0",
+      "path": "mods/ResourcefulConfig-7.0.0.jar",
+      "url": "https://cdn.modrinth.com/data/M1953qlQ/versions/wgWQV1e7/ResourcefulConfig-7.0.0.jar",
+      "sha1": "454b538772b6fd1156e9b68254b592ea032eedce",
+      "size": 445685
+    },
+    {
+      "mod": "zvNzKfGF",
+      "title": "Async Logger",
+      "version": "2.2.3+26.1.2-fabric",
+      "path": "mods/asynclogger-2.2.3+26.1.2-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/zvNzKfGF/versions/3Klv7aWV/asynclogger-2.2.3%2B26.1.2-fabric.jar",
+      "sha1": "d578e9e067c8f598bb5eee60b8a1d575edbbcfdf",
+      "size": 584418
+    },
+    {
+      "mod": "pSISfJ4O",
+      "title": "quick pack",
+      "version": "fabric-1.5.2+26.3",
+      "path": "mods/quick-pack-fabric-1.5.2+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/pSISfJ4O/versions/yxxSBFPA/quick-pack-fabric-1.5.2%2B26.3.jar",
+      "sha1": "c073f0e35da408b6831b81d37444cf140e6697a9",
+      "size": 22047
+    },
+    {
+      "mod": "SKW62Pht",
+      "title": "Raise Sound Limit Simplified",
+      "version": "1.5.0",
+      "path": "mods/rsls-1.5.0.jar",
+      "url": "https://cdn.modrinth.com/data/SKW62Pht/versions/Vu2VXiBo/rsls-1.5.0.jar",
+      "sha1": "66c2a60513ae730b1331cd1c395a1fcdfcdfdf1d",
+      "size": 51628
+    },
+    {
+      "mod": "9mtu0sUO",
+      "title": "Fast IP Ping",
+      "version": "v1.0.13-mc26.4",
+      "path": "mods/fast-ip-ping-v1.0.13-mc26.4.jar",
+      "url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/fTWRbnZz/fast-ip-ping-v1.0.13-mc26.4.jar",
+      "sha1": "048d2d0e7ae0feb2040f8bb163e31e423f2545e3",
+      "size": 11313
+    },
+    {
+      "mod": "ZP7xHXtw",
+      "title": "Remove Reloading Screen",
+      "version": "5.3.0+mc26.4.1",
+      "path": "mods/rrls-5.3.0+mc.26.4.1.jar",
+      "url": "https://cdn.modrinth.com/data/ZP7xHXtw/versions/GUKfzL0X/rrls-5.3.0%2Bmc.26.4.1.jar",
+      "sha1": "c3f5384a2f08c569cda4437e21826b70ec21d752",
+      "size": 116266
     },
     {
       "mod": "YL57xq9U",

@@ -265,6 +265,78 @@
       "size": 23873
     },
     {
+      "mod": "ayPU0OHc",
+      "title": "Structure Layout Optimizer",
+      "version": "1.1.4+1.21.4-fabric",
+      "path": "mods/structure_layout_optimizer-fabric-1.1.4.jar",
+      "url": "https://cdn.modrinth.com/data/ayPU0OHc/versions/xZAIc7wz/structure_layout_optimizer-fabric-1.1.4.jar",
+      "sha1": "9b12a4e6934709b628cfe91d628f17cdf9abef1d",
+      "size": 70791
+    },
+    {
+      "mod": "M1953qlQ",
+      "title": "Resourceful Config",
+      "version": "3.4.3",
+      "path": "mods/resourcefulconfig-fabric-1.21.4-3.4.3.jar",
+      "url": "https://cdn.modrinth.com/data/M1953qlQ/versions/ypVGCY8i/resourcefulconfig-fabric-1.21.4-3.4.3.jar",
+      "sha1": "6dee4b314d23403bcb3d4c19fbd76cfb47557f27",
+      "size": 355355
+    },
+    {
+      "mod": "zvNzKfGF",
+      "title": "Async Logger",
+      "version": "2.2.3+1.20.1-fabric",
+      "path": "mods/asynclogger-2.2.3+1.20.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/zvNzKfGF/versions/gpToXBdC/asynclogger-2.2.3%2B1.20.1-fabric.jar",
+      "sha1": "48f73978c7236f46f8f4270babd464c2a0bb528d",
+      "size": 596448
+    },
+    {
+      "mod": "pSISfJ4O",
+      "title": "quick pack",
+      "version": "fabric-1.3.3+1.21.8",
+      "path": "mods/quick-pack-fabric-1.3.3+1.21.8.jar",
+      "url": "https://cdn.modrinth.com/data/pSISfJ4O/versions/YZCsCOAC/quick-pack-fabric-1.3.3%2B1.21.8.jar",
+      "sha1": "348b2e9f83331dc180265050da20cc9f259cbf6f",
+      "size": 12187
+    },
+    {
+      "mod": "SKW62Pht",
+      "title": "Raise Sound Limit Simplified",
+      "version": "1.1.18",
+      "path": "mods/rsls-1.1.18.jar",
+      "url": "https://cdn.modrinth.com/data/SKW62Pht/versions/MWXnQCz9/rsls-1.1.18.jar",
+      "sha1": "55e22f60e0a0c9adc0538a0a6156a62659feb79b",
+      "size": 60124
+    },
+    {
+      "mod": "9mtu0sUO",
+      "title": "Fast IP Ping",
+      "version": "v1.0.13-mc1.21.4-fabric",
+      "path": "mods/fast-ip-ping-v1.0.13-mc1.21.4-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/fDTNxeox/fast-ip-ping-v1.0.13-mc1.21.4-fabric.jar",
+      "sha1": "92e1396db5efe9ba559a7cd37cc2ab1251e1c552",
+      "size": 10198
+    },
+    {
+      "mod": "ZP7xHXtw",
+      "title": "Remove Reloading Screen",
+      "version": "5.1.2+mc1.21.4-fabric",
+      "path": "mods/rrls-5.1.2+mc1.21.4-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/ZP7xHXtw/versions/7WKQvLDW/rrls-5.1.2%2Bmc1.21.4-fabric.jar",
+      "sha1": "3d9b097679596bb48c8b6468536e75431c302383",
+      "size": 190678
+    },
+    {
+      "mod": "ohNO6lps",
+      "title": "Forge Config API Port",
+      "version": "v21.4.3-1.21.4-Fabric",
+      "path": "mods/ForgeConfigAPIPort-v21.4.3-1.21.4-Fabric.jar",
+      "url": "https://cdn.modrinth.com/data/ohNO6lps/versions/SSKF75hc/ForgeConfigAPIPort-v21.4.3-1.21.4-Fabric.jar",
+      "sha1": "259055041a77543d7816b4b7019747e90b4592d0",
+      "size": 644183
+    },
+    {
       "mod": "YL57xq9U",
       "title": "Iris Shaders",
       "version": "1.8.8+1.21.4-fabric",

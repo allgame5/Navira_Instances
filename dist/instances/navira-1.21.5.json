@@ -112,6 +112,15 @@
       "size": 1152219
     },
     {
+      "mod": "TjSm1wrD",
+      "title": "ModernFix-mVUS",
+      "version": "5.20.6",
+      "path": "mods/modernfix-fabric-5.20.6-1.21.5.jar",
+      "url": "https://cdn.modrinth.com/data/TjSm1wrD/versions/omNF5V4a/modernfix-fabric-5.20.6-1.21.5.jar",
+      "sha1": "192c814cf8ddb6771074b8ec4b3204b8dc2db351",
+      "size": 422480
+    },
+    {
       "mod": "LQ3K71Q1",
       "title": "Dynamic FPS",
       "version": "3.11.4",
@@ -236,6 +245,69 @@
       "url": "https://cdn.modrinth.com/data/2ecVyZ49/versions/kzLBJQLn/Ksyxis-1.4.6.jar",
       "sha1": "6de6271329e0c83e3ccc0512a0d3cfcc3e790d3f",
       "size": 23873
+    },
+    {
+      "mod": "ayPU0OHc",
+      "title": "Structure Layout Optimizer",
+      "version": "1.1.4+1.21.5-fabric",
+      "path": "mods/structure_layout_optimizer-1.1.4+1.21.5-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/ayPU0OHc/versions/LetSEnpl/structure_layout_optimizer-1.1.4%2B1.21.5-fabric.jar",
+      "sha1": "62c037c075db25ac2e8bb602747fa7ecbdb162c4",
+      "size": 70678
+    },
+    {
+      "mod": "M1953qlQ",
+      "title": "Resourceful Config",
+      "version": "3.5.18",
+      "path": "mods/ResourcefulConfig-fabric-1.21.5-3.5.18.jar",
+      "url": "https://cdn.modrinth.com/data/M1953qlQ/versions/xP9NdAK3/ResourcefulConfig-fabric-1.21.5-3.5.18.jar",
+      "sha1": "08d2d23df47675651cb89a48fe48cf744f91f7ca",
+      "size": 420645
+    },
+    {
+      "mod": "pSISfJ4O",
+      "title": "quick pack",
+      "version": "fabric-1.3.3+1.21.8",
+      "path": "mods/quick-pack-fabric-1.3.3+1.21.8.jar",
+      "url": "https://cdn.modrinth.com/data/pSISfJ4O/versions/YZCsCOAC/quick-pack-fabric-1.3.3%2B1.21.8.jar",
+      "sha1": "348b2e9f83331dc180265050da20cc9f259cbf6f",
+      "size": 12187
+    },
+    {
+      "mod": "SKW62Pht",
+      "title": "Raise Sound Limit Simplified",
+      "version": "1.1.18",
+      "path": "mods/rsls-1.1.18.jar",
+      "url": "https://cdn.modrinth.com/data/SKW62Pht/versions/MWXnQCz9/rsls-1.1.18.jar",
+      "sha1": "55e22f60e0a0c9adc0538a0a6156a62659feb79b",
+      "size": 60124
+    },
+    {
+      "mod": "9mtu0sUO",
+      "title": "Fast IP Ping",
+      "version": "v1.0.13-mc1.21.5-fabric",
+      "path": "mods/fast-ip-ping-v1.0.13-mc1.21.5-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/HojkvJzc/fast-ip-ping-v1.0.13-mc1.21.5-fabric.jar",
+      "sha1": "6851e975a6159e4543ae10de9f4cd635904d75da",
+      "size": 10200
+    },
+    {
+      "mod": "ZP7xHXtw",
+      "title": "Remove Reloading Screen",
+      "version": "5.1.6+mc1.21.5-fabric",
+      "path": "mods/rrls-5.1.6+mc1.21.5-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/ZP7xHXtw/versions/xUn7p7zf/rrls-5.1.6%2Bmc1.21.5-fabric.jar",
+      "sha1": "71e89a5986cf42e61736c5c9db7e2438d7e8175b",
+      "size": 195776
+    },
+    {
+      "mod": "ohNO6lps",
+      "title": "Forge Config API Port",
+      "version": "v21.5.3-1.21.5-Fabric",
+      "path": "mods/ForgeConfigAPIPort-v21.5.3-1.21.5-Fabric.jar",
+      "url": "https://cdn.modrinth.com/data/ohNO6lps/versions/fWnEuNPu/ForgeConfigAPIPort-v21.5.3-1.21.5-Fabric.jar",
+      "sha1": "105e4dd5f958a4c62a15ea4ec6d6ecb747170d64",
+      "size": 632191
     },
     {
       "mod": "YL57xq9U",
