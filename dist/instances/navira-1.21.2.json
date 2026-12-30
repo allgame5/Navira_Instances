@@ -58,6 +58,15 @@
       "size": 1297507
     },
     {
+      "mod": "PtjYWJkn",
+      "title": "Sodium Extra",
+      "version": "mc1.21.3-0.6.0+fabric",
+      "path": "mods/sodium-extra-fabric-0.6.0+mc1.21.3.jar",
+      "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/ZQ3k4KzW/sodium-extra-fabric-0.6.0%2Bmc1.21.3.jar",
+      "sha1": "823f6010519b0ac30b3edbfa814a3c083c31928f",
+      "size": 360186
+    },
+    {
       "mod": "gvQqBUqZ",
       "title": "Lithium",
       "version": "mc1.21.3-0.14.6-fabric",
@@ -245,15 +254,6 @@
       "url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/DOKifoyr/fast-ip-ping-v1.0.13-mc1.21.3-fabric.jar",
       "sha1": "317a5b09743188c1b04a214823565c992117ab23",
       "size": 10204
-    },
-    {
-      "mod": "PtjYWJkn",
-      "title": "Sodium Extra",
-      "version": "mc1.21.3-0.6.0+fabric",
-      "path": "mods/sodium-extra-fabric-0.6.0+mc1.21.3.jar",
-      "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/ZQ3k4KzW/sodium-extra-fabric-0.6.0%2Bmc1.21.3.jar",
-      "sha1": "823f6010519b0ac30b3edbfa814a3c083c31928f",
-      "size": 360186
     }
   ]
 }

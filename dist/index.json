@@ -18,6 +18,8 @@
         "NaviraSOCIALS",
         "NaviraMENUS",
         "Sodium",
+        "Iris Shaders",
+        "Sodium Extra",
         "Lithium",
         "FerriteCore",
         "ImmediatelyFast",
@@ -43,11 +45,9 @@
         "Async Logger",
         "quick pack",
         "Raise Sound Limit Simplified",
-        "Fast IP Ping",
-        "Iris Shaders",
-        "Sodium Extra"
+        "Fast IP Ping"
       ],
-      "revision": "e4f0263d2b7c4e070283d6e775d225523f870281c98d296048dd097251c9a76e"
+      "revision": "648158989a4b76befb1ed8bfcacbc8757a478ab580dd55d140ef9c6dbf7ca8f3"
     },
     {
       "id": "navira-26.4",
@@ -66,6 +66,8 @@
         "NaviraSOCIALS",
         "NaviraMENUS",
         "Sodium",
+        "Iris Shaders",
+        "Sodium Extra",
         "Lithium",
         "FerriteCore",
         "ImmediatelyFast",
@@ -92,11 +94,9 @@
         "Async Logger",
         "quick pack",
         "Raise Sound Limit Simplified",
-        "Fast IP Ping",
-        "Iris Shaders",
-        "Sodium Extra"
+        "Fast IP Ping"
       ],
-      "revision": "0fb954e9d723990a3bc701a898fdfadcebfc5214e513e9165fb90dac99ed0b61"
+      "revision": "0018dcc25ba9909144dd36ca46a4fb03122127549f1bee85bfbc43d42c80f58f"
     },
     {
       "id": "navira-26.3",
@@ -115,6 +115,8 @@
         "NaviraSOCIALS",
         "NaviraMENUS",
         "Sodium",
+        "Iris Shaders",
+        "Sodium Extra",
         "Lithium",
         "FerriteCore",
         "ImmediatelyFast",
@@ -142,11 +144,9 @@
         "Async Logger",
         "quick pack",
         "Raise Sound Limit Simplified",
-        "Fast IP Ping",
-        "Iris Shaders",
-        "Sodium Extra"
+        "Fast IP Ping"
       ],
-      "revision": "79676303ac0d28786ee2c0554fb4cecd61e68216470889ec7370decc7676a2fd"
+      "revision": "ed39b98549c52c04295055c48493d5f7c19a98bf01f5548a0bc0ada0641eb882"
     },
     {
       "id": "navira-26.2",
@@ -165,6 +165,8 @@
         "NaviraSOCIALS",
         "NaviraMENUS",
         "Sodium",
+        "Iris Shaders",
+        "Sodium Extra",
         "Lithium",
         "FerriteCore",
         "ImmediatelyFast",
@@ -192,10 +194,9 @@
         "Async Logger",
         "quick pack",
         "Raise Sound Limit Simplified",
-        "Fast IP Ping",
-        "Sodium Extra"
+        "Fast IP Ping"
       ],
-      "revision": "3f0f1b899d77171e3337a5bf5894f0a61b196ab253340d9902f4a3549a0702bc"
+      "revision": "413e3307924c5e2e3c74daa9c1f411ebfdf8b14165d598dfd6aeda53ab71804a"
     },
     {
       "id": "navira-26.1.2",
@@ -214,6 +215,8 @@
         "NaviraSOCIALS",
         "NaviraMENUS",
         "Sodium",
+        "Iris Shaders",
+        "Sodium Extra",
         "Lithium",
         "FerriteCore",
         "ImmediatelyFast",
@@ -241,10 +244,9 @@
         "Async Logger",
         "quick pack",
         "Raise Sound Limit Simplified",
-        "Fast IP Ping",
-        "Sodium Extra"
+        "Fast IP Ping"
       ],
-      "revision": "a0cb7e9be6618e0e7ca90ccd6f3ff33230c4973ee6d6345220a13d378a96fe9e"
+      "revision": "d32901c54e7ea685b05c0cc7352498de5eecbc210b4e59b17fb87bb15d8ce2e4"
     },
     {
       "id": "navira-26.1.1",
@@ -263,6 +265,8 @@
         "NaviraSOCIALS",
         "NaviraMENUS",
         "Sodium",
+        "Iris Shaders",
+        "Sodium Extra",
         "Lithium",
         "FerriteCore",
         "ImmediatelyFast",
@@ -290,11 +294,9 @@
         "Async Logger",
         "quick pack",
         "Raise Sound Limit Simplified",
-        "Fast IP Ping",
-        "Iris Shaders",
-        "Sodium Extra"
+        "Fast IP Ping"
       ],
-      "revision": "087bd32a30ea92e69e69e4e779799b46b3dfcfa2cc6704bcff83159215434f92"
+      "revision": "dd44ab391411c64d4d3e0e0f6f1ac1a5b33256b5d757cf84f5e57ef02850eabb"
     },
     {
       "id": "navira-26.1",
@@ -313,6 +315,8 @@
         "NaviraSOCIALS",
         "NaviraMENUS",
         "Sodium",
+        "Iris Shaders",
+        "Sodium Extra",
         "Lithium",
         "FerriteCore",
         "ImmediatelyFast",
@@ -340,11 +344,9 @@
         "Async Logger",
         "quick pack",
         "Raise Sound Limit Simplified",
-        "Fast IP Ping",
-        "Iris Shaders",
-        "Sodium Extra"
+        "Fast IP Ping"
       ],
-      "revision": "de5621d0e932b64b7f8585c0a2e7da7559f79c4055e6fd9d35b722285faa6eb3"
+      "revision": "bffb247ac110f92bc2392a927ae42167df164691c71a50b2e73d1e5256f40a5b"
     },
     {
       "id": "navira-1.21.11",
@@ -363,6 +365,8 @@
         "NaviraSOCIALS",
         "NaviraMENUS",
         "Sodium",
+        "Iris Shaders",
+        "Sodium Extra",
         "Lithium",
         "FerriteCore",
         "ImmediatelyFast",
@@ -391,11 +395,9 @@
         "Async Logger",
         "quick pack",
         "Raise Sound Limit Simplified",
-        "Fast IP Ping",
-        "Iris Shaders",
-        "Sodium Extra"
+        "Fast IP Ping"
       ],
-      "revision": "1b5363100843f4016563ecffb61d6ddd1bd26af21c198e767d9a804c6f72f7b4"
+      "revision": "2ee353681bb21245437a95c0fdad14c3a2daa05d9a7cbba1bac1cd7b73e05973"
     },
     {
       "id": "navira-1.21.10",
@@ -414,6 +416,8 @@
         "NaviraSOCIALS",
         "NaviraMENUS",
         "Sodium",
+        "Iris Shaders",
+        "Sodium Extra",
         "Lithium",
         "FerriteCore",
         "ImmediatelyFast",
@@ -442,11 +446,9 @@
         "Async Logger",
         "quick pack",
         "Raise Sound Limit Simplified",
-        "Fast IP Ping",
-        "Iris Shaders",
-        "Sodium Extra"
+        "Fast IP Ping"
       ],
-      "revision": "ec4d75c20b48ff88d325e764c7677e9a87a02c897fa28ff0d7b024daeb163090"
+      "revision": "ec0fbeda39a7f5d0ef1e3fc3aa8929813486ad16b01723399efd5d57498ab924"
     },
     {
       "id": "navira-1.21.9",
@@ -465,6 +467,8 @@
         "NaviraSOCIALS",
         "NaviraMENUS",
         "Sodium",
+        "Iris Shaders",
+        "Sodium Extra",
         "Lithium",
         "FerriteCore",
         "ImmediatelyFast",
@@ -492,11 +496,9 @@
         "Async Logger",
         "quick pack",
         "Raise Sound Limit Simplified",
-        "Fast IP Ping",
-        "Iris Shaders",
-        "Sodium Extra"
+        "Fast IP Ping"
       ],
-      "revision": "9167f1a5a2840d5c31fda19e4e9b8eff8a812f611ebed7163b67578f027dc45b"
+      "revision": "3741894cfce9a3dc54abd584189cb4268ca965210567d219f7ef450fc310962b"
     },
     {
       "id": "navira-1.21.8",
@@ -515,6 +517,8 @@
         "NaviraSOCIALS",
         "NaviraMENUS",
         "Sodium",
+        "Iris Shaders",
+        "Sodium Extra",
         "Lithium",
         "FerriteCore",
         "ImmediatelyFast",
@@ -543,11 +547,9 @@
         "Async Logger",
         "quick pack",
         "Raise Sound Limit Simplified",
-        "Fast IP Ping",
-        "Iris Shaders",
-        "Sodium Extra"
+        "Fast IP Ping"
       ],
-      "revision": "3bb7c736f93620b53d12625132192937b988f956c1971f8ebdf3ecdd46347ae0"
+      "revision": "6241ae1afec4760d7678464473cfa7cf577253692e25ac0f96625905b1da4b76"
     },
     {
       "id": "navira-1.21.7",
@@ -566,6 +568,8 @@
         "NaviraSOCIALS",
         "NaviraMENUS",
         "Sodium",
+        "Iris Shaders",
+        "Sodium Extra",
         "Lithium",
         "FerriteCore",
         "ImmediatelyFast",
@@ -593,11 +597,9 @@
         "Resourceful Config",
         "quick pack",
         "Raise Sound Limit Simplified",
-        "Fast IP Ping",
-        "Iris Shaders",
-        "Sodium Extra"
+        "Fast IP Ping"
       ],
-      "revision": "24b46f7232493d120b9d39e041938053e1a32e489619e978cd184a414fbd499e"
+      "revision": "5645f5aa45425382d4179f18d09d2a46ca51f4feac33e29d540c7cc788fce657"
     },
     {
       "id": "navira-1.21.6",
@@ -616,6 +618,8 @@
         "NaviraSOCIALS",
         "NaviraMENUS",
         "Sodium",
+        "Iris Shaders",
+        "Sodium Extra",
         "Lithium",
         "FerriteCore",
         "ImmediatelyFast",
@@ -643,11 +647,9 @@
         "Resourceful Config",
         "quick pack",
         "Raise Sound Limit Simplified",
-        "Fast IP Ping",
-        "Iris Shaders",
-        "Sodium Extra"
+        "Fast IP Ping"
       ],
-      "revision": "821d6f0a30c11bb158dada2798f07d4688670f39d12f921e0a20d6a45fc57fe1"
+      "revision": "8f9842e4fc7b0fb64f1c5346f313ceb8cb80ebae4006973be9f56af894584ebb"
     },
     {
       "id": "navira-1.21.5",
@@ -666,6 +668,8 @@
         "NaviraSOCIALS",
         "NaviraMENUS",
         "Sodium",
+        "Iris Shaders",
+        "Sodium Extra",
         "Lithium",
         "FerriteCore",
         "ImmediatelyFast",
@@ -691,11 +695,9 @@
         "Resourceful Config",
         "quick pack",
         "Raise Sound Limit Simplified",
-        "Fast IP Ping",
-        "Iris Shaders",
-        "Sodium Extra"
+        "Fast IP Ping"
       ],
-      "revision": "b1e73a816bfff3b898990eb6634fd5319d3bd8ffc07976f71ba38d48efe7498e"
+      "revision": "8c50d0c564a5417eb78523146629cdcc448713010334654a8d5f7849fb71bd36"
     },
     {
       "id": "navira-1.21.4",
@@ -714,6 +716,8 @@
         "NaviraSOCIALS",
         "NaviraMENUS",
         "Sodium",
+        "Iris Shaders",
+        "Sodium Extra",
         "Lithium",
         "FerriteCore",
         "ImmediatelyFast",
@@ -742,11 +746,9 @@
         "Async Logger",
         "quick pack",
         "Raise Sound Limit Simplified",
-        "Fast IP Ping",
-        "Iris Shaders",
-        "Sodium Extra"
+        "Fast IP Ping"
       ],
-      "revision": "79ae1a12d5d606d423edba3aa5f784930066c1ead9237229bd2f953642ccc80c"
+      "revision": "e120485307bdea5a88c7413368343346cc61103aa118bc711e5209b13429228e"
     },
     {
       "id": "navira-1.21.3",
@@ -765,6 +767,8 @@
         "NaviraSOCIALS",
         "NaviraMENUS",
         "Sodium",
+        "Iris Shaders",
+        "Sodium Extra",
         "Lithium",
         "FerriteCore",
         "ImmediatelyFast",
@@ -789,11 +793,9 @@
         "Async Logger",
         "quick pack",
         "Raise Sound Limit Simplified",
-        "Fast IP Ping",
-        "Iris Shaders",
-        "Sodium Extra"
+        "Fast IP Ping"
       ],
-      "revision": "0afd4e9a3248fa5c235b7abb3f937554f86e01d9f4780c864ec1a245b9513446"
+      "revision": "03df862b9233b9ff63cf487d7a96dc22feaa97ac432eef5dde07baa0951ef946"
     },
     {
       "id": "navira-1.21.2",
@@ -812,6 +814,7 @@
         "NaviraSOCIALS",
         "NaviraMENUS",
         "Sodium",
+        "Sodium Extra",
         "Lithium",
         "ImmediatelyFast",
         "More Culling",
@@ -832,10 +835,9 @@
         "Async Logger",
         "quick pack",
         "Raise Sound Limit Simplified",
-        "Fast IP Ping",
-        "Sodium Extra"
+        "Fast IP Ping"
       ],
-      "revision": "e3f2058c557cdce4293609ae62fc75cfd4c5b485ba77e49d28759a20437ea053"
+      "revision": "6b26c1ab4381304f2919a1f359b33e6bdc3fbf9894a47d2086bbc8f431cce90c"
     },
     {
       "id": "navira-1.21.1",
@@ -854,6 +856,8 @@
         "NaviraSOCIALS",
         "NaviraMENUS",
         "Sodium",
+        "Iris Shaders",
+        "Sodium Extra",
         "Lithium",
         "FerriteCore",
         "ImmediatelyFast",
@@ -882,11 +886,9 @@
         "Async Logger",
         "quick pack",
         "Raise Sound Limit Simplified",
-        "Fast IP Ping",
-        "Iris Shaders",
-        "Sodium Extra"
+        "Fast IP Ping"
       ],
-      "revision": "99d5d7233e75f6fcc5f8f15ec045aeff60eac4de1162155cd9d17841e69bde18"
+      "revision": "4a2dff7ffdfba7974efd8fb5a06e06e52c73fdfa4ea7107c51dac0a0898aa80a"
     },
     {
       "id": "navira-1.21",
@@ -905,6 +907,8 @@
         "NaviraSOCIALS",
         "NaviraMENUS",
         "Sodium",
+        "Iris Shaders",
+        "Sodium Extra",
         "Lithium",
         "FerriteCore",
         "ImmediatelyFast",
@@ -931,11 +935,9 @@
         "Async Logger",
         "quick pack",
         "Raise Sound Limit Simplified",
-        "Fast IP Ping",
-        "Iris Shaders",
-        "Sodium Extra"
+        "Fast IP Ping"
       ],
-      "revision": "ed8f916607fd366efd1ab4a85bf4b6a735c7a3e6828256981da3ff9bade8082e"
+      "revision": "138f5b6fe15d850559a0e29be28d29548d478d6df0740abd7f1a96b23258a323"
     }
   ]
 }

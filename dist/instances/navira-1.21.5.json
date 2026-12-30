@@ -58,6 +58,24 @@
       "size": 1336477
     },
     {
+      "mod": "YL57xq9U",
+      "title": "Iris Shaders",
+      "version": "1.8.11+1.21.5-fabric",
+      "path": "mods/iris-fabric-1.8.11+mc1.21.5.jar",
+      "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/U6evbjd0/iris-fabric-1.8.11%2Bmc1.21.5.jar",
+      "sha1": "3806a7c76347bcfd9f02b1317a5ddd1541bd24a7",
+      "size": 2714605
+    },
+    {
+      "mod": "PtjYWJkn",
+      "title": "Sodium Extra",
+      "version": "mc1.21.5-0.6.3+fabric",
+      "path": "mods/sodium-extra-fabric-0.6.3+mc1.21.5.jar",
+      "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/E5w6eZNE/sodium-extra-fabric-0.6.3%2Bmc1.21.5.jar",
+      "sha1": "f791686c1af393dd8931540f38b5aab8e28f2b5c",
+      "size": 361857
+    },
+    {
       "mod": "gvQqBUqZ",
       "title": "Lithium",
       "version": "mc1.21.5-0.16.3-fabric",
@@ -290,24 +308,6 @@
       "url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/HojkvJzc/fast-ip-ping-v1.0.13-mc1.21.5-fabric.jar",
       "sha1": "6851e975a6159e4543ae10de9f4cd635904d75da",
       "size": 10200
-    },
-    {
-      "mod": "YL57xq9U",
-      "title": "Iris Shaders",
-      "version": "1.8.11+1.21.5-fabric",
-      "path": "mods/iris-fabric-1.8.11+mc1.21.5.jar",
-      "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/U6evbjd0/iris-fabric-1.8.11%2Bmc1.21.5.jar",
-      "sha1": "3806a7c76347bcfd9f02b1317a5ddd1541bd24a7",
-      "size": 2714605
-    },
-    {
-      "mod": "PtjYWJkn",
-      "title": "Sodium Extra",
-      "version": "mc1.21.5-0.6.3+fabric",
-      "path": "mods/sodium-extra-fabric-0.6.3+mc1.21.5.jar",
-      "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/E5w6eZNE/sodium-extra-fabric-0.6.3%2Bmc1.21.5.jar",
-      "sha1": "f791686c1af393dd8931540f38b5aab8e28f2b5c",
-      "size": 361857
     }
   ]
 }
