@@ -51,11 +51,11 @@
     {
       "mod": "AANobbMI",
       "title": "Sodium",
-      "version": "mc26.1.2-0.9.2-fabric",
-      "path": "mods/sodium-fabric-0.9.2+mc26.1.2.jar",
-      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/tZQ3jqnf/sodium-fabric-0.9.2%2Bmc26.1.2.jar",
-      "sha1": "d107b02081262e243e80559192a2de86007155d6",
-      "size": 1940135
+      "version": "mc26.1.2-0.9.4-fabric",
+      "path": "mods/sodium-fabric-0.9.4+mc26.1.2.jar",
+      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/PpYtWuMk/sodium-fabric-0.9.4%2Bmc26.1.2.jar",
+      "sha1": "183ac335f5440958dbab52e1ffa7530abd846a66",
+      "size": 1965584
     },
     {
       "mod": "gvQqBUqZ",
@@ -112,6 +112,15 @@
       "size": 1136217
     },
     {
+      "mod": "TjSm1wrD",
+      "title": "ModernFix-mVUS",
+      "version": "5.29.1-build.2+mc26.1.2",
+      "path": "mods/modernfix-fabric-5.29.1-build.2+mc26.1.2.jar",
+      "url": "https://cdn.modrinth.com/data/TjSm1wrD/versions/nQJGvgw7/modernfix-fabric-5.29.1-build.2%2Bmc26.1.2.jar",
+      "sha1": "44ef66c8d0a056acd1423347c4917d35ba353e1c",
+      "size": 1201045
+    },
+    {
       "mod": "LQ3K71Q1",
       "title": "Dynamic FPS",
       "version": "3.11.7",
@@ -155,6 +164,15 @@
       "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/1Lk71gxV/BadOptimizations-3.0.3-26.1-4.jar",
       "sha1": "483298522b28c2248294211075c22edec227eaf4",
       "size": 76534
+    },
+    {
+      "mod": "ONZm0H7Y",
+      "title": "Better Block Entities",
+      "version": "1.4.0+mc26.1.2",
+      "path": "mods/bbe-fabric-1.4.0+mc26.1.2.jar",
+      "url": "https://cdn.modrinth.com/data/ONZm0H7Y/versions/k40WS4A6/bbe-fabric-1.4.0%2Bmc26.1.2.jar",
+      "sha1": "d78089ead4667030d6f6b18dd20098adf648adb6",
+      "size": 258654
     },
     {
       "mod": "wnEe9KBa",
@@ -238,22 +256,67 @@
       "size": 23873
     },
     {
-      "mod": "YL57xq9U",
-      "title": "Iris Shaders",
-      "version": "1.11.4+26.1-fabric",
-      "path": "mods/iris-fabric-1.11.4+mc26.1.2.jar",
-      "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/sZbVsl2Q/iris-fabric-1.11.4%2Bmc26.1.2.jar",
-      "sha1": "6a345caf8850e38dccd076f984cf02d6ec39ed83",
-      "size": 2792203
+      "mod": "ayPU0OHc",
+      "title": "Structure Layout Optimizer",
+      "version": "1.1.7+26.1-fabric",
+      "path": "mods/structure_layout_optimizer-1.1.7+26.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/ayPU0OHc/versions/FYMHf23P/structure_layout_optimizer-1.1.7%2B26.1-fabric.jar",
+      "sha1": "c4085dfb62d2a1a9f07a411e359669e0db7f532b",
+      "size": 105831
+    },
+    {
+      "mod": "M1953qlQ",
+      "title": "Resourceful Config",
+      "version": "4.0.1",
+      "path": "mods/ResourcefulConfig-4.0.1.jar",
+      "url": "https://cdn.modrinth.com/data/M1953qlQ/versions/GMW14IUd/ResourcefulConfig-4.0.1.jar",
+      "sha1": "96c6afabeec4f7c0468bb17b3c29fb1bb6aa0125",
+      "size": 439690
+    },
+    {
+      "mod": "zvNzKfGF",
+      "title": "Async Logger",
+      "version": "2.2.3+26.1.2-fabric",
+      "path": "mods/asynclogger-2.2.3+26.1.2-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/zvNzKfGF/versions/3Klv7aWV/asynclogger-2.2.3%2B26.1.2-fabric.jar",
+      "sha1": "d578e9e067c8f598bb5eee60b8a1d575edbbcfdf",
+      "size": 584418
+    },
+    {
+      "mod": "pSISfJ4O",
+      "title": "quick pack",
+      "version": "fabric-1.5.2+26.1.2",
+      "path": "mods/quick-pack-fabric-1.5.2+26.1.2.jar",
+      "url": "https://cdn.modrinth.com/data/pSISfJ4O/versions/aFIiraDQ/quick-pack-fabric-1.5.2%2B26.1.2.jar",
+      "sha1": "d167e97f864d05a8b2ffa70cb3b3476d0b4a5b24",
+      "size": 22021
+    },
+    {
+      "mod": "SKW62Pht",
+      "title": "Raise Sound Limit Simplified",
+      "version": "1.2.3",
+      "path": "mods/rsls-1.2.3.jar",
+      "url": "https://cdn.modrinth.com/data/SKW62Pht/versions/oq8kN3xN/rsls-1.2.3.jar",
+      "sha1": "22bf9266f026c396ada94c0dc7cee816710e9deb",
+      "size": 51711
+    },
+    {
+      "mod": "9mtu0sUO",
+      "title": "Fast IP Ping",
+      "version": "v1.0.13-mc26.1.2",
+      "path": "mods/fast-ip-ping-v1.0.13-mc26.1.2.jar",
+      "url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/fhIE1DZ2/fast-ip-ping-v1.0.13-mc26.1.2.jar",
+      "sha1": "79a942fc7deb96521f0947e4617d359404335890",
+      "size": 11322
     },
     {
       "mod": "PtjYWJkn",
       "title": "Sodium Extra",
-      "version": "mc26.1.2-0.9.5+fabric",
-      "path": "mods/sodium-extra-fabric-0.9.5+mc26.1.2.jar",
-      "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/nP6HUWD1/sodium-extra-fabric-0.9.5%2Bmc26.1.2.jar",
-      "sha1": "929ddd01f38672c555c02a0d4f061dec758ca539",
-      "size": 495975
+      "version": "mc26.1.2-0.9.6+fabric",
+      "path": "mods/sodium-extra-fabric-0.9.6+mc26.1.2.jar",
+      "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/JE5hK7a0/sodium-extra-fabric-0.9.6%2Bmc26.1.2.jar",
+      "sha1": "82af0777e12830edc59c143fde720fb367c1fecb",
+      "size": 495985
     }
   ]
 }

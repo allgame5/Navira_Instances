@@ -44,11 +44,10 @@
         "quick pack",
         "Raise Sound Limit Simplified",
         "Fast IP Ping",
-        "Remove Reloading Screen",
         "Iris Shaders",
         "Sodium Extra"
       ],
-      "revision": "7442c8db6d6036d638328d500dbd6b28ae1ea71664c0139ab61e5d1ca6b430cf"
+      "revision": "e4f0263d2b7c4e070283d6e775d225523f870281c98d296048dd097251c9a76e"
     },
     {
       "id": "navira-26.4",
@@ -94,11 +93,10 @@
         "quick pack",
         "Raise Sound Limit Simplified",
         "Fast IP Ping",
-        "Remove Reloading Screen",
         "Iris Shaders",
         "Sodium Extra"
       ],
-      "revision": "b03fc9acc1f266439dfdf21cbf6b5d345240a03a23c031e403ee1e8d64c7f564"
+      "revision": "0fb954e9d723990a3bc701a898fdfadcebfc5214e513e9165fb90dac99ed0b61"
     },
     {
       "id": "navira-26.3",
@@ -145,11 +143,10 @@
         "quick pack",
         "Raise Sound Limit Simplified",
         "Fast IP Ping",
-        "Remove Reloading Screen",
         "Iris Shaders",
         "Sodium Extra"
       ],
-      "revision": "51a1fcb99419c8199b2932a396060b0a77d2e7b41ec2c4be26dfc316a63cb46d"
+      "revision": "79676303ac0d28786ee2c0554fb4cecd61e68216470889ec7370decc7676a2fd"
     },
     {
       "id": "navira-26.2",
@@ -174,12 +171,15 @@
         "Entity Culling",
         "More Culling",
         "Cloth Config API",
+        "ModernFix-mVUS",
         "Dynamic FPS",
         "Concurrent Chunk Management Engine (Fabric)",
         "ScalableLux",
         "Krypton",
         "BadOptimizations",
+        "Better Block Entities",
         "Very Many Players (Fabric)",
+        "Gnetum",
         "Alternate Current",
         "FastQuit",
         "Particle Core",
@@ -187,10 +187,15 @@
         "Fzzy Config",
         "Ixeris",
         "Ksyxis",
-        "Iris Shaders",
+        "Structure Layout Optimizer",
+        "Resourceful Config",
+        "Async Logger",
+        "quick pack",
+        "Raise Sound Limit Simplified",
+        "Fast IP Ping",
         "Sodium Extra"
       ],
-      "revision": "7cd1f5c37af0b912f0838ae144c92a318505d0f068399825dffe366fe981d4d1"
+      "revision": "3f0f1b899d77171e3337a5bf5894f0a61b196ab253340d9902f4a3549a0702bc"
     },
     {
       "id": "navira-26.1.2",
@@ -215,11 +220,13 @@
         "Entity Culling",
         "More Culling",
         "Cloth Config API",
+        "ModernFix-mVUS",
         "Dynamic FPS",
         "Concurrent Chunk Management Engine (Fabric)",
         "ScalableLux",
         "Krypton",
         "BadOptimizations",
+        "Better Block Entities",
         "Very Many Players (Fabric)",
         "Exordium",
         "Alternate Current",
@@ -229,10 +236,15 @@
         "Fzzy Config",
         "Ixeris",
         "Ksyxis",
-        "Iris Shaders",
+        "Structure Layout Optimizer",
+        "Resourceful Config",
+        "Async Logger",
+        "quick pack",
+        "Raise Sound Limit Simplified",
+        "Fast IP Ping",
         "Sodium Extra"
       ],
-      "revision": "786609a04edc202606b8e60f937c603a5abd05517c07f42f3dd35519806233f3"
+      "revision": "a0cb7e9be6618e0e7ca90ccd6f3ff33230c4973ee6d6345220a13d378a96fe9e"
     },
     {
       "id": "navira-26.1.1",
@@ -257,11 +269,13 @@
         "Entity Culling",
         "More Culling",
         "Cloth Config API",
+        "ModernFix-mVUS",
         "Dynamic FPS",
         "Concurrent Chunk Management Engine (Fabric)",
         "ScalableLux",
         "Krypton",
         "BadOptimizations",
+        "Better Block Entities",
         "Very Many Players (Fabric)",
         "Exordium",
         "Alternate Current",
@@ -271,10 +285,16 @@
         "Fzzy Config",
         "Ixeris",
         "Ksyxis",
+        "Structure Layout Optimizer",
+        "Resourceful Config",
+        "Async Logger",
+        "quick pack",
+        "Raise Sound Limit Simplified",
+        "Fast IP Ping",
         "Iris Shaders",
         "Sodium Extra"
       ],
-      "revision": "f934ab6cca3a87b29fbeefb2e23d70066eb5e2d40c994d6a0a0057eb67bd8fd5"
+      "revision": "087bd32a30ea92e69e69e4e779799b46b3dfcfa2cc6704bcff83159215434f92"
     },
     {
       "id": "navira-26.1",
@@ -299,11 +319,13 @@
         "Entity Culling",
         "More Culling",
         "Cloth Config API",
+        "ModernFix-mVUS",
         "Dynamic FPS",
         "Concurrent Chunk Management Engine (Fabric)",
         "ScalableLux",
         "Krypton",
         "BadOptimizations",
+        "Better Block Entities",
         "Very Many Players (Fabric)",
         "Exordium",
         "Alternate Current",
@@ -313,10 +335,16 @@
         "Fzzy Config",
         "Ixeris",
         "Ksyxis",
+        "Structure Layout Optimizer",
+        "Resourceful Config",
+        "Async Logger",
+        "quick pack",
+        "Raise Sound Limit Simplified",
+        "Fast IP Ping",
         "Iris Shaders",
         "Sodium Extra"
       ],
-      "revision": "5ab247c2e470cf5c702b7fc3a5419c7c77333a9571f67aa33309b8be72095347"
+      "revision": "de5621d0e932b64b7f8585c0a2e7da7559f79c4055e6fd9d35b722285faa6eb3"
     },
     {
       "id": "navira-1.21.11",
@@ -341,11 +369,13 @@
         "Entity Culling",
         "More Culling",
         "Cloth Config API",
+        "ModernFix-mVUS",
         "Dynamic FPS",
         "Concurrent Chunk Management Engine (Fabric)",
         "ScalableLux",
         "Krypton",
         "BadOptimizations",
+        "Better Block Entities",
         "ThreadTweak",
         "Very Many Players (Fabric)",
         "Exordium",
@@ -356,10 +386,16 @@
         "Fabric Language Kotlin",
         "Ixeris",
         "Ksyxis",
+        "Structure Layout Optimizer",
+        "Resourceful Config",
+        "Async Logger",
+        "quick pack",
+        "Raise Sound Limit Simplified",
+        "Fast IP Ping",
         "Iris Shaders",
         "Sodium Extra"
       ],
-      "revision": "a5bb1cd10dc3bdd54a3b37e76479498fb5b05531dfcc846e2f46fbfcbaa2c419"
+      "revision": "1b5363100843f4016563ecffb61d6ddd1bd26af21c198e767d9a804c6f72f7b4"
     },
     {
       "id": "navira-1.21.10",
@@ -407,12 +443,10 @@
         "quick pack",
         "Raise Sound Limit Simplified",
         "Fast IP Ping",
-        "Remove Reloading Screen",
-        "Forge Config API Port",
         "Iris Shaders",
         "Sodium Extra"
       ],
-      "revision": "e61843c097f006de596276eeefd6caef21fab3504b73c1a5c095ecc170b9c972"
+      "revision": "ec4d75c20b48ff88d325e764c7677e9a87a02c897fa28ff0d7b024daeb163090"
     },
     {
       "id": "navira-1.21.9",
@@ -437,11 +471,13 @@
         "Entity Culling",
         "More Culling",
         "Cloth Config API",
+        "ModernFix-mVUS",
         "Dynamic FPS",
         "Concurrent Chunk Management Engine (Fabric)",
         "ScalableLux",
         "Krypton",
         "BadOptimizations",
+        "Better Block Entities",
         "ThreadTweak",
         "Very Many Players (Fabric)",
         "Alternate Current",
@@ -451,10 +487,16 @@
         "Fabric Language Kotlin",
         "Ixeris",
         "Ksyxis",
+        "Structure Layout Optimizer",
+        "Resourceful Config",
+        "Async Logger",
+        "quick pack",
+        "Raise Sound Limit Simplified",
+        "Fast IP Ping",
         "Iris Shaders",
         "Sodium Extra"
       ],
-      "revision": "e955d166fc5ba6740aedd09d3ad03de1c01abdacadf0111fdb0d28fb558ad4d1"
+      "revision": "9167f1a5a2840d5c31fda19e4e9b8eff8a812f611ebed7163b67578f027dc45b"
     },
     {
       "id": "navira-1.21.8",
@@ -502,12 +544,10 @@
         "quick pack",
         "Raise Sound Limit Simplified",
         "Fast IP Ping",
-        "Remove Reloading Screen",
-        "Forge Config API Port",
         "Iris Shaders",
         "Sodium Extra"
       ],
-      "revision": "705f97d87f9f14c372da2f21e4321fd623e1673498bfd9c262a2e32c24d40f14"
+      "revision": "3bb7c736f93620b53d12625132192937b988f956c1971f8ebdf3ecdd46347ae0"
     },
     {
       "id": "navira-1.21.7",
@@ -554,12 +594,10 @@
         "quick pack",
         "Raise Sound Limit Simplified",
         "Fast IP Ping",
-        "Remove Reloading Screen",
-        "Forge Config API Port",
         "Iris Shaders",
         "Sodium Extra"
       ],
-      "revision": "93fcdc4a0c418c0327217ffeb5b42413951b69c8bcfb144fa3e12991f8e4cd0e"
+      "revision": "24b46f7232493d120b9d39e041938053e1a32e489619e978cd184a414fbd499e"
     },
     {
       "id": "navira-1.21.6",
@@ -584,25 +622,32 @@
         "Entity Culling",
         "More Culling",
         "Cloth Config API",
+        "ModernFix-mVUS",
         "Dynamic FPS",
         "Concurrent Chunk Management Engine (Fabric)",
         "ScalableLux",
         "Krypton",
         "BadOptimizations",
+        "Better Block Entities",
         "ThreadTweak",
         "Very Many Players (Fabric)",
         "Exordium",
         "Alternate Current",
         "FastQuit",
         "Particle Core",
-        "Fabric Language Kotlin",
         "Fzzy Config",
+        "Fabric Language Kotlin",
         "Ixeris",
         "Ksyxis",
+        "Structure Layout Optimizer",
+        "Resourceful Config",
+        "quick pack",
+        "Raise Sound Limit Simplified",
+        "Fast IP Ping",
         "Iris Shaders",
         "Sodium Extra"
       ],
-      "revision": "f6ddda134005e081aa2070f0fa4d42f442115810c2b3f4d041b2ab4cb3e5d89f"
+      "revision": "821d6f0a30c11bb158dada2798f07d4688670f39d12f921e0a20d6a45fc57fe1"
     },
     {
       "id": "navira-1.21.5",
@@ -647,12 +692,10 @@
         "quick pack",
         "Raise Sound Limit Simplified",
         "Fast IP Ping",
-        "Remove Reloading Screen",
-        "Forge Config API Port",
         "Iris Shaders",
         "Sodium Extra"
       ],
-      "revision": "3347b2089abbda417230272339a15856a8105b9c7bf9062ceadebd06cd75b01c"
+      "revision": "b1e73a816bfff3b898990eb6634fd5319d3bd8ffc07976f71ba38d48efe7498e"
     },
     {
       "id": "navira-1.21.4",
@@ -700,12 +743,10 @@
         "quick pack",
         "Raise Sound Limit Simplified",
         "Fast IP Ping",
-        "Remove Reloading Screen",
-        "Forge Config API Port",
         "Iris Shaders",
         "Sodium Extra"
       ],
-      "revision": "aaf0ec53d690a1dd6ae96296e6f2458f94b9b029302d6f9e87ac9d86673a78d2"
+      "revision": "79ae1a12d5d606d423edba3aa5f784930066c1ead9237229bd2f953642ccc80c"
     },
     {
       "id": "navira-1.21.3",
@@ -745,10 +786,14 @@
         "Fzzy Config",
         "Fabric Language Kotlin",
         "Ksyxis",
+        "Async Logger",
+        "quick pack",
+        "Raise Sound Limit Simplified",
+        "Fast IP Ping",
         "Iris Shaders",
         "Sodium Extra"
       ],
-      "revision": "20ba312e03ad30990022e5a9d57ef0c8fafcd0194c2c931aa8488abbf2f56aa6"
+      "revision": "0afd4e9a3248fa5c235b7abb3f937554f86e01d9f4780c864ec1a245b9513446"
     },
     {
       "id": "navira-1.21.2",
@@ -784,9 +829,13 @@
         "Fzzy Config",
         "Fabric Language Kotlin",
         "Ksyxis",
+        "Async Logger",
+        "quick pack",
+        "Raise Sound Limit Simplified",
+        "Fast IP Ping",
         "Sodium Extra"
       ],
-      "revision": "e857969a9364b2289963a3118ebec2cc12068eefdf37f11475c1547695e7797d"
+      "revision": "e3f2058c557cdce4293609ae62fc75cfd4c5b485ba77e49d28759a20437ea053"
     },
     {
       "id": "navira-1.21.1",
@@ -834,11 +883,10 @@
         "quick pack",
         "Raise Sound Limit Simplified",
         "Fast IP Ping",
-        "Remove Reloading Screen",
         "Iris Shaders",
         "Sodium Extra"
       ],
-      "revision": "78eed9cbdbdc25edab644d09c32eed23f5a23f0980c118ee106d6fae0fe36bea"
+      "revision": "99d5d7233e75f6fcc5f8f15ec045aeff60eac4de1162155cd9d17841e69bde18"
     },
     {
       "id": "navira-1.21",
@@ -880,10 +928,14 @@
         "Fabric Language Kotlin",
         "Ixeris",
         "Ksyxis",
+        "Async Logger",
+        "quick pack",
+        "Raise Sound Limit Simplified",
+        "Fast IP Ping",
         "Iris Shaders",
         "Sodium Extra"
       ],
-      "revision": "236a2eda7127b0d8da86d40a2d6891f14ddac1084b6d0acbc58b74bab95e3ae5"
+      "revision": "ed8f916607fd366efd1ab4a85bf4b6a735c7a3e6828256981da3ff9bade8082e"
     }
   ]
 }

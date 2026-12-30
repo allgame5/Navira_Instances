@@ -319,15 +319,6 @@
       "size": 10203
     },
     {
-      "mod": "ZP7xHXtw",
-      "title": "Remove Reloading Screen",
-      "version": "5.0.11+mc1.21.1-fabric",
-      "path": "mods/rrls-5.0.11+mc1.21.1-fabric.jar",
-      "url": "https://cdn.modrinth.com/data/ZP7xHXtw/versions/x1NNEWwk/rrls-5.0.11%2Bmc1.21.1-fabric.jar",
-      "sha1": "f4603b2a9961297b30738366196e0cf9f19272c9",
-      "size": 172635
-    },
-    {
       "mod": "YL57xq9U",
       "title": "Iris Shaders",
       "version": "1.8.14-beta.1+1.21.1-fabric",

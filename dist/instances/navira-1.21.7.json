@@ -310,24 +310,6 @@
       "size": 10205
     },
     {
-      "mod": "ZP7xHXtw",
-      "title": "Remove Reloading Screen",
-      "version": "5.1.8+mc1.21.6-fabric",
-      "path": "mods/rrls-5.1.8+mc1.21.6-fabric.jar",
-      "url": "https://cdn.modrinth.com/data/ZP7xHXtw/versions/evRD5pAU/rrls-5.1.8%2Bmc1.21.6-fabric.jar",
-      "sha1": "4047846dc770973e50feaf372f7a67a8cfccabdf",
-      "size": 196288
-    },
-    {
-      "mod": "ohNO6lps",
-      "title": "Forge Config API Port",
-      "version": "v21.7.0-1.21.7-Fabric",
-      "path": "mods/ForgeConfigAPIPort-v21.7.0-1.21.7-Fabric.jar",
-      "url": "https://cdn.modrinth.com/data/ohNO6lps/versions/mw50luix/ForgeConfigAPIPort-v21.7.0-1.21.7-Fabric.jar",
-      "sha1": "e44c82bfad04ee6cc8882f67d5051eefec95f781",
-      "size": 633811
-    },
-    {
       "mod": "YL57xq9U",
       "title": "Iris Shaders",
       "version": "1.9.6+1.21.8-fabric",

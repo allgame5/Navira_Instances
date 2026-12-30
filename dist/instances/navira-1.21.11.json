@@ -112,6 +112,15 @@
       "size": 1149266
     },
     {
+      "mod": "TjSm1wrD",
+      "title": "ModernFix-mVUS",
+      "version": "5.26.3-build.2",
+      "path": "mods/modernfix-5.26.3-build.2.jar",
+      "url": "https://cdn.modrinth.com/data/TjSm1wrD/versions/QrRIY2rV/modernfix-5.26.3-build.2.jar",
+      "sha1": "5a51d1a9768bbf9943e6eef83abf43d2b82baa30",
+      "size": 630900
+    },
+    {
       "mod": "LQ3K71Q1",
       "title": "Dynamic FPS",
       "version": "3.11.6",
@@ -155,6 +164,15 @@
       "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/TzhBjUI6/BadOptimizations-3.0.3-1.21.10-11.jar",
       "sha1": "08a5fef31905e81337030ee5716cf1e0afff031e",
       "size": 130792
+    },
+    {
+      "mod": "ONZm0H7Y",
+      "title": "Better Block Entities",
+      "version": "1.3.4+mc1.21.11",
+      "path": "mods/bbe-fabric-1.3.4+mc1.21.11.jar",
+      "url": "https://cdn.modrinth.com/data/ONZm0H7Y/versions/VTUyYQyY/bbe-fabric-1.3.4%2Bmc1.21.11.jar",
+      "sha1": "e9f247278ef17128fbfcd2b0e248ac02a3de279b",
+      "size": 243720
     },
     {
       "mod": "vSEH1ERy",
@@ -245,6 +263,60 @@
       "url": "https://cdn.modrinth.com/data/2ecVyZ49/versions/kzLBJQLn/Ksyxis-1.4.6.jar",
       "sha1": "6de6271329e0c83e3ccc0512a0d3cfcc3e790d3f",
       "size": 23873
+    },
+    {
+      "mod": "ayPU0OHc",
+      "title": "Structure Layout Optimizer",
+      "version": "1.1.7+1.21.11-fabric",
+      "path": "mods/structure_layout_optimizer-1.1.7+1.21.11-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/ayPU0OHc/versions/puQYaCvX/structure_layout_optimizer-1.1.7%2B1.21.11-fabric.jar",
+      "sha1": "e64d31dfd2f866d6a608817e223d2c94d3b3836a",
+      "size": 104338
+    },
+    {
+      "mod": "M1953qlQ",
+      "title": "Resourceful Config",
+      "version": "3.11.3",
+      "path": "mods/ResourcefulConfig-fabric-1.21.11-3.11.3.jar",
+      "url": "https://cdn.modrinth.com/data/M1953qlQ/versions/8bR7M6K7/ResourcefulConfig-fabric-1.21.11-3.11.3.jar",
+      "sha1": "d4654702f7cdfcb3fcc62c6e84e397d19dda3044",
+      "size": 438618
+    },
+    {
+      "mod": "zvNzKfGF",
+      "title": "Async Logger",
+      "version": "2.2.3+1.21.11-fabric",
+      "path": "mods/asynclogger-2.2.3+1.21.11-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/zvNzKfGF/versions/P5wu4rZ2/asynclogger-2.2.3%2B1.21.11-fabric.jar",
+      "sha1": "1514721244703f0c0b8710a999e79b5599596bee",
+      "size": 596178
+    },
+    {
+      "mod": "pSISfJ4O",
+      "title": "quick pack",
+      "version": "fabric-1.5.2+1.21.11",
+      "path": "mods/quick-pack-fabric-1.5.2+1.21.11.jar",
+      "url": "https://cdn.modrinth.com/data/pSISfJ4O/versions/rsWhQwLl/quick-pack-fabric-1.5.2%2B1.21.11.jar",
+      "sha1": "36ddd098f9036c2dd1dd7718e175bf45f6a356e0",
+      "size": 22221
+    },
+    {
+      "mod": "SKW62Pht",
+      "title": "Raise Sound Limit Simplified",
+      "version": "1.1.18",
+      "path": "mods/rsls-1.1.18.jar",
+      "url": "https://cdn.modrinth.com/data/SKW62Pht/versions/MWXnQCz9/rsls-1.1.18.jar",
+      "sha1": "55e22f60e0a0c9adc0538a0a6156a62659feb79b",
+      "size": 60124
+    },
+    {
+      "mod": "9mtu0sUO",
+      "title": "Fast IP Ping",
+      "version": "v1.0.13-mc1.21.11-fabric",
+      "path": "mods/fast-ip-ping-v1.0.13-mc1.21.11-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/dYg9oNId/fast-ip-ping-v1.0.13-mc1.21.11-fabric.jar",
+      "sha1": "f5362e0dc0069a0087ac0ed966335e479f7a445a",
+      "size": 10204
     },
     {
       "mod": "YL57xq9U",
