@@ -1,0 +1,22 @@
+{
+  "mods": [
+    { "modrinth": "sodium" },
+    { "modrinth": "lithium" },
+    { "modrinth": "ferrite-core" },
+    { "modrinth": "immediatelyfast" },
+    { "modrinth": "entityculling" },
+    { "modrinth": "moreculling" },
+    { "modrinth": "modernfix" },
+    { "modrinth": "dynamic-fps" },
+    { "modrinth": "c2me-fabric" },
+    { "modrinth": "scalablelux" },
+    { "modrinth": "krypton" },
+    { "modrinth": "badoptimizations" },
+    { "modrinth": "ebe" },
+    { "modrinth": "threadtweak" },
+    { "modrinth": "vmp-fabric" },
+    { "modrinth": "exordium" },
+    { "modrinth": "alternate-current" },
+    { "modrinth": "fastquit" }
+  ]
+}

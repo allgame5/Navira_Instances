@@ -3,7 +3,7 @@ import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { test } from 'node:test'
-import { build, readSource } from '../scripts/catalog.mjs'
+import { build, readSource, reject } from '../scripts/catalog.mjs'
 
 function setup() {
   const root = mkdtempSync(join(tmpdir(), 'instances-'))
@@ -14,16 +14,18 @@ function setup() {
   write('modules/navira.json', { mods: [{ github: 'allgame5/M', file: 'M.jar', from: '1.21', to: '1.21.1' }] })
   const versions = ['1.21.2', '1.21.1', '1.21', '1.20'].map((id, i) => ({ id, type: 'release', releaseTime: `2024-0${9 - i}-01T00:00:00` }))
   const net = { api: { 1.21: '1', '1.21.1': '1', '1.21.2': '1' }, release: 'v1', down: false }
-  const get = async (url) => {
+  const json = async (url) => {
     if (net.down && url.includes('modrinth')) throw new Error('aus')
     if (url.includes('mojang')) return { versions }
     if (url.includes('github')) return { tag_name: net.release, assets: [{ name: 'M.jar', digest: `sha256:${net.release}`, size: 5, browser_download_url: `https://github.com/allgame5/M/releases/download/${net.release}/M.jar` }] }
     if (!url.includes('/version?')) return { id: 'P7', title: 'Fabric API' }
-    const minecraft = JSON.parse(new URL(url).searchParams.get('game_versions'))[0]
-    const v = net.api[minecraft]
-    return v ? [{ version_type: 'release', version_number: v, files: [{ primary: true, filename: `api-${v}.jar`, url: 'https://cdn.modrinth.com/a.jar', hashes: { sha1: v }, size: 3 }] }] : []
+    return Object.entries(net.api).map(([minecraft, v]) => ({
+      game_versions: [minecraft], version_type: 'release', version_number: v, dependencies: [],
+      files: [{ primary: true, filename: `api-${v}.jar`, url: 'https://cdn.modrinth.com/a.jar', hashes: { sha1: `h${v}` }, size: 3 }]
+    }))
   }
-  const run = () => build(root, { get, log: () => {} })
+  const cache = new Proxy({}, { get: (_, key) => ({ id: key, version: '1', contains: { [key]: '1' }, depends: {}, breaks: {} }) })
+  const run = async () => (await build(root, { net: { json }, cache, log: () => {} })).index
   const dist = (id) => JSON.parse(readFileSync(join(root, 'dist', 'instances', `${id}.json`), 'utf8'))
   return { root, net, run, dist, write }
 }
@@ -69,4 +71,21 @@ test('Tippfehler fallen auf', () => {
   write('instances/a.json', { minecraft: '1.21' })
   write('modules/x.json', { mods: [{ github: 'fremd/Mod', file: 'x.jar' }] })
   assert.throws(() => readSource(root), /ungültige Mod/)
+})
+
+test('ein durchgefallener Stand geht zurück und wird nicht noch einmal versucht', async () => {
+  const { run, net, dist, root } = setup()
+  await run()
+  const file = join(root, 'dist/instances/navira-1.21.json')
+  const good = readFileSync(file, 'utf8')
+  net.api['1.21'] = '2'
+  await run()
+  assert.equal(dist('navira-1.21').files[0].path, 'mods/api-2.jar')
+  reject(root, ['navira-1.21'], () => good)
+  assert.equal(readFileSync(file, 'utf8'), good)
+  await run()
+  assert.equal(readFileSync(file, 'utf8'), good)
+  net.api['1.21'] = '3'
+  await run()
+  assert.equal(dist('navira-1.21').files[0].path, 'mods/api-3.jar')
 })

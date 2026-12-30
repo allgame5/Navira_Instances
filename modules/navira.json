@@ -1,5 +1,6 @@
 {
   "mods": [
+    { "github": "allgame5/NaviraCORE", "file": "NaviraCORE.jar", "from": "1.21", "required": true },
     { "github": "allgame5/NaviraSOCIALS", "file": "NaviraSOCIALS.jar", "from": "1.21", "to": "26.4.1" },
     { "github": "allgame5/NaviraMENUS", "file": "NaviraMenus.jar", "from": "1.21", "to": "26.4.1" }
   ]
