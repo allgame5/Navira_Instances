@@ -36,7 +36,7 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
           node scripts/build.mjs
-          cat dist/MODS.md >> "$GITHUB_STEP_SUMMARY"
+          tee -a "$GITHUB_STEP_SUMMARY" < dist/MODS.md
       - uses: actions/upload-artifact@v7
         with:
           name: catalog
