@@ -27,6 +27,13 @@
     { "modrinth": "asynclogger" },
     { "modrinth": "quick-pack" },
     { "modrinth": "rsls" },
-    { "modrinth": "fast-ip-ping" }
+    { "modrinth": "fast-ip-ping" },
+    { "modrinth": "clumps" },
+    { "modrinth": "cull-less-leaves" },
+    { "modrinth": "cull-leaves" },
+    { "modrinth": "sodium-leaf-culling" },
+    { "modrinth": "memoryleakfix" },
+    { "modrinth": "noisium" },
+    { "modrinth": "nvidium" }
   ]
 }
