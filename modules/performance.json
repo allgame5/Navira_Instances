@@ -1,6 +1,5 @@
 {
   "mods": [
-    { "modrinth": "sodium" },
     { "modrinth": "lithium" },
     { "modrinth": "ferrite-core" },
     { "modrinth": "immediatelyfast" },

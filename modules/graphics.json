@@ -1,5 +1,6 @@
 {
   "mods": [
+    { "modrinth": "sodium" },
     { "modrinth": "iris" },
     { "modrinth": "sodium-extra" }
   ]

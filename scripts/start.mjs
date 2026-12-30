@@ -81,7 +81,7 @@ try {
   const crashed = await Promise.race([client.ended.then((exit) => exit), new Promise((r) => setTimeout(() => r(null), 40_000))])
   if (crashed !== null) throw new Error(`In der Welt abgestürzt (Code ${crashed})`)
   if (existsSync(join(gameDir, 'crash-reports'))) throw new Error('Es gibt einen Absturzbericht')
-  console.log(`${id} läuft mit ${manifest.files.length} Mods`)
+  console.log(`${id} läuft mit ${manifest.files.length} Mods, Java: ${jvm.filter((a) => a.startsWith('-XX')).join(' ')}`)
 } catch (e) {
   explain(client.output())
   console.log(`::error::${id}: ${e.message}`)
