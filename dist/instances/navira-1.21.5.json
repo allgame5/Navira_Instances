@@ -22,6 +22,15 @@
       "size": 2248994
     },
     {
+      "mod": "allgame5/NaviraCORE",
+      "title": "NaviraCORE",
+      "version": "v1.0.0",
+      "path": "mods/NaviraCORE.jar",
+      "url": "https://github.com/allgame5/NaviraCORE/releases/download/v1.0.0/NaviraCORE.jar",
+      "sha256": "e2247d66cf62029d0a3897fe4186a7f8a791fa60a4faf0ae6681049f477c7216",
+      "size": 52399
+    },
+    {
       "mod": "allgame5/NaviraSOCIALS",
       "title": "NaviraSOCIALS",
       "version": "1.0.0",

@@ -14,10 +14,11 @@
       "published": "2026-12-17",
       "mods": [
         "Fabric API",
+        "NaviraCORE",
         "NaviraSOCIALS",
         "NaviraMENUS"
       ],
-      "revision": "5f3d7810d8b5af826a44291cfa93f1b8c66c62935d7b74ab9519f687b70a021e"
+      "revision": "18a773be74d82509c381f7315dca732ca041c4c1ff1de9b13d1bf464621ecab1"
     },
     {
       "id": "navira-26.4",
@@ -32,10 +33,11 @@
       "published": "2026-12-08",
       "mods": [
         "Fabric API",
+        "NaviraCORE",
         "NaviraSOCIALS",
         "NaviraMENUS"
       ],
-      "revision": "75f81eedf59d4604e42b03a602c8092fcad7e0a9ef7467bebaf7d1f881c0ee7b"
+      "revision": "7e3250748bf924f3e9533c942623b5a6ffe513c1275253d7bb078b2151b8c2ca"
     },
     {
       "id": "navira-26.3",
@@ -50,10 +52,11 @@
       "published": "2026-09-15",
       "mods": [
         "Fabric API",
+        "NaviraCORE",
         "NaviraSOCIALS",
         "NaviraMENUS"
       ],
-      "revision": "b5cad5465b0b23d2b0d9d6e935d244d32318d99419a9c093995d7fed77e384ed"
+      "revision": "dc3a7e7cab9b31cf16ba3e4222dd842f16bd1884eb54e7fd269a17db2efa4756"
     },
     {
       "id": "navira-26.2",
@@ -68,10 +71,11 @@
       "published": "2026-06-16",
       "mods": [
         "Fabric API",
+        "NaviraCORE",
         "NaviraSOCIALS",
         "NaviraMENUS"
       ],
-      "revision": "905c870de7a2267e23d0038d13fa2036491cdcffab76ea9f3dd7626ba3295477"
+      "revision": "743e81d8871760884c1ca3c70b3dd680f7753f973d309862c1abb74b23826eb0"
     },
     {
       "id": "navira-26.1.2",
@@ -86,10 +90,11 @@
       "published": "2026-04-09",
       "mods": [
         "Fabric API",
+        "NaviraCORE",
         "NaviraSOCIALS",
         "NaviraMENUS"
       ],
-      "revision": "1eb19f5a8a3905672aa023755a0f310f8dd6287cd66a2550c4d89a52f90186f1"
+      "revision": "5effbeee0732b6fefcd8e1b84fa16cb2f33bfafc6ae5d01d3d89bc9b29137239"
     },
     {
       "id": "navira-26.1.1",
@@ -104,10 +109,11 @@
       "published": "2026-04-01",
       "mods": [
         "Fabric API",
+        "NaviraCORE",
         "NaviraSOCIALS",
         "NaviraMENUS"
       ],
-      "revision": "1d08b7d11164264b5da6665dcff20be53e7e990f4ee0c36a4fa60afebb8434b0"
+      "revision": "e03ed98f91f1a4e18aba40e010f158460ea2de35ddd523e9afec726454de4e94"
     },
     {
       "id": "navira-26.1",
@@ -122,10 +128,11 @@
       "published": "2026-03-24",
       "mods": [
         "Fabric API",
+        "NaviraCORE",
         "NaviraSOCIALS",
         "NaviraMENUS"
       ],
-      "revision": "bad19c5e97709d9a87088bedab9cc6c02912b895de8fc26cc51e1969c152d70d"
+      "revision": "377a5072bc56ec7e728ec76c64063c91d1748de75ce575a16d549a6960da6749"
     },
     {
       "id": "navira-1.21.11",
@@ -140,10 +147,11 @@
       "published": "2025-12-09",
       "mods": [
         "Fabric API",
+        "NaviraCORE",
         "NaviraSOCIALS",
         "NaviraMENUS"
       ],
-      "revision": "9032c7775d7f705536d6c55bfccf940d603073d2e8409b2aabf68c528e2f6003"
+      "revision": "3618c5ff358cf69e1580542b38b3c611ab8d7f95beb24d0ede625a4240a522ea"
     },
     {
       "id": "navira-1.21.10",
@@ -158,10 +166,11 @@
       "published": "2025-10-07",
       "mods": [
         "Fabric API",
+        "NaviraCORE",
         "NaviraSOCIALS",
         "NaviraMENUS"
       ],
-      "revision": "718d25d0c9e879c27ed11d51fa7eb5622101f8f84f99c5fa407408d4f86b0145"
+      "revision": "fa18e8d82c7603b126816e3142dd5893206084f8b8f22c037cb612a2fce7e06c"
     },
     {
       "id": "navira-1.21.9",
@@ -176,10 +185,11 @@
       "published": "2025-09-30",
       "mods": [
         "Fabric API",
+        "NaviraCORE",
         "NaviraSOCIALS",
         "NaviraMENUS"
       ],
-      "revision": "d933faa34459d610376725d15db76e711e6b0e32f5bcf0f24db62ee2b7c79fb0"
+      "revision": "c41d91b4764174196f685be5ca475d5e84c7688e610d991ebe8b2f03080ec8c5"
     },
     {
       "id": "navira-1.21.8",
@@ -194,10 +204,11 @@
       "published": "2025-07-17",
       "mods": [
         "Fabric API",
+        "NaviraCORE",
         "NaviraSOCIALS",
         "NaviraMENUS"
       ],
-      "revision": "6e76525f4a76eaa18d7cd0d7f6d27162971248fd41e615e4c8b3202b3e1c6d96"
+      "revision": "dee85fc84678c710ee95d2194495430e919df7f4ddd7c21a743c5a23a56e2043"
     },
     {
       "id": "navira-1.21.7",
@@ -212,10 +223,11 @@
       "published": "2025-06-30",
       "mods": [
         "Fabric API",
+        "NaviraCORE",
         "NaviraSOCIALS",
         "NaviraMENUS"
       ],
-      "revision": "431070b93b00445b2b49484368e699d4bc7170fad425a1ec709ed16606b00bff"
+      "revision": "7903ee3a835b1ea2bd32682ee3a3d7dbe8ca0c8173c8a5bdd533f59303d8d290"
     },
     {
       "id": "navira-1.21.6",
@@ -230,10 +242,11 @@
       "published": "2025-06-17",
       "mods": [
         "Fabric API",
+        "NaviraCORE",
         "NaviraSOCIALS",
         "NaviraMENUS"
       ],
-      "revision": "c0a554e1df75ad37c4db90800df524e5c214a8ea1c640d9144f5745ff91593a2"
+      "revision": "1fbb749e790eccd0c0a49ae062455e26c77af7273ef48b52d679ea8642e4b4ab"
     },
     {
       "id": "navira-1.21.5",
@@ -248,10 +261,11 @@
       "published": "2025-03-25",
       "mods": [
         "Fabric API",
+        "NaviraCORE",
         "NaviraSOCIALS",
         "NaviraMENUS"
       ],
-      "revision": "61a670c888dc110be2444d7774ed0eb05be3e3697b99defb34c6f813bd17930f"
+      "revision": "357501eac5e908f2960bd59c2506083b8e1fc4bf8fcfba72f6be56358929d4a6"
     },
     {
       "id": "navira-1.21.4",
@@ -266,10 +280,11 @@
       "published": "2024-12-03",
       "mods": [
         "Fabric API",
+        "NaviraCORE",
         "NaviraSOCIALS",
         "NaviraMENUS"
       ],
-      "revision": "8850dcafe85baa0a286c3c728476df2727df9ce5ac324980f312d9465cc69159"
+      "revision": "40cfbe4a09a51317c1a89ab3e2024222c4e9dcea1d978f91b5211dfd47f49126"
     },
     {
       "id": "navira-1.21.3",
@@ -284,10 +299,11 @@
       "published": "2024-10-23",
       "mods": [
         "Fabric API",
+        "NaviraCORE",
         "NaviraSOCIALS",
         "NaviraMENUS"
       ],
-      "revision": "eb815669d3b822fd7bb41814161b36ea499efc8a68b4db893aa17580234f0929"
+      "revision": "84240c7ae1f613990d41cb7004cb04b3f0eff83af86676705bd2d68c5724f0ed"
     },
     {
       "id": "navira-1.21.2",
@@ -302,10 +318,11 @@
       "published": "2024-10-22",
       "mods": [
         "Fabric API",
+        "NaviraCORE",
         "NaviraSOCIALS",
         "NaviraMENUS"
       ],
-      "revision": "b3b49d0f8e7184b42312df02e2d33c88aed1ceff431e562f92343f59ded82b4a"
+      "revision": "882545017fe995033471bb12d9efa1e2542a19307263fe3f6d4fb47f5840ae06"
     },
     {
       "id": "navira-1.21.1",
@@ -320,10 +337,11 @@
       "published": "2024-08-08",
       "mods": [
         "Fabric API",
+        "NaviraCORE",
         "NaviraSOCIALS",
         "NaviraMENUS"
       ],
-      "revision": "d87c87159b75a501232c0aed7ba6684b9ab5a4b62fcc74168cfa4f47f21d198b"
+      "revision": "37999165fea66a21f6e8a0e6fcd8e22d2c255296cd55e83e2fd5fb85b4c03bad"
     },
     {
       "id": "navira-1.21",
@@ -338,10 +356,11 @@
       "published": "2024-06-13",
       "mods": [
         "Fabric API",
+        "NaviraCORE",
         "NaviraSOCIALS",
         "NaviraMENUS"
       ],
-      "revision": "368f3815bb6262c9097a9e4350ab8c11cd813fb8dee9c09b883e575e7d1b0a2c"
+      "revision": "9e3a08831c549c949f7e8c448dce1b3a72f7741eed3047a83f74b186d1b157f7"
     }
   ]
 }
