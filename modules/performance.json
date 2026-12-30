@@ -28,7 +28,6 @@
     { "modrinth": "asynclogger" },
     { "modrinth": "quick-pack" },
     { "modrinth": "rsls" },
-    { "modrinth": "fast-ip-ping" },
-    { "modrinth": "rrls" }
+    { "modrinth": "fast-ip-ping" }
   ]
 }
