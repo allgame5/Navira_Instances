@@ -70,7 +70,7 @@ await applyManifest(gameDir, manifest)
 const installation = await install({ mcVersion: manifest.minecraft, loader: manifest.loader, loaderVersion: manifest.loaderVersion, javaPath: null, gameDir }, () => {})
 await makeWorld(manifest.minecraft, installation.javaPath)
 // Testrechner haben keine Grafikkarte, damit läuft OpenGL zuverlässiger als Vulkan.
-writeFileSync(join(gameDir, 'options.txt'), 'version:999999\npreferredGraphicsBackend:"opengl"\nonboardAccessibility:false\nnarrator:0\nrenderDistance:4\nsimulationDistance:5\nmaxFps:30\ntutorialStep:none\npauseOnLostFocus:false\n')
+writeFileSync(join(gameDir, 'options.txt'), 'preferredGraphicsBackend:"opengl"\nonboardAccessibility:false\nnarrator:0\nrenderDistance:4\nsimulationDistance:5\nmaxFps:30\ntutorialStep:none\npauseOnLostFocus:false\n')
 
 const { jvm, mainClass, game } = buildCommand(installation, { name: 'Navira', uuid: '0'.repeat(32), accessToken: '0', xuid: '0', clientId: '0' },
   { gameDir, ramMb: 3072, jvmArgs: '-Drenderpearl.vulkan.allowcpudevice=true', width: 1280, height: 720, fullscreen: false })
