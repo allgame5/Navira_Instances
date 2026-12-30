@@ -1,5 +1,6 @@
 {
   "mods": [
-    { "modrinth": "fabric-api", "required": true }
+    { "modrinth": "fabric-api", "required": true },
+    { "github": "allgame5/NaviraCORE", "file": "NaviraCORE.jar", "from": "1.21", "required": true }
   ]
 }

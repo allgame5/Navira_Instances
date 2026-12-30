@@ -10,6 +10,9 @@ Die Instanzen für den [Navira Launcher](https://github.com/allgame5/Navira). De
 | `defaults.json` | gilt für jede Instanz, die nichts anderes angibt |
 | `dist/` | fertiger Katalog für den Launcher, **wird erzeugt, nicht von Hand ändern** |
 
+`modules/base.json` ist das Fundament jeder Instanz: die Fabric API und NaviraCORE. NaviraSOCIALS und NaviraMENUS stehen in
+`modules/navira.json` und lassen sich einzeln abschalten, NaviraCORE bleibt dabei erhalten.
+
 ## Was von selbst passiert
 
 Die Action baut `dist/` nach jeder Änderung und jede Stunde neu:
