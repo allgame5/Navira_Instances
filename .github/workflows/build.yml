@@ -72,7 +72,7 @@ jobs:
           ALSOFT_DRIVERS: 'null'
           SDL_AUDIODRIVER: dummy
         run: |
-          Xvfb :99 -screen 0 1280x800x24 +extension GLX +render -noreset &
+          Xvfb :99 -screen 0 1280x800x24 +extension GLX +render -noreset 2> /dev/null &
           sleep 2
           node scripts/start.mjs '${{ matrix.id }}' .test/launcher
       - if: failure()
