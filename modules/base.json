@@ -1,0 +1,5 @@
+{
+  "mods": [
+    { "modrinth": "fabric-api", "required": true }
+  ]
+}

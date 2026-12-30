@@ -1,0 +1,9 @@
+{
+  "loader": "fabric",
+  "modules": ["base", "navira"],
+  "subtitle": {
+    "de": "Mit NaviraSOCIALS und NaviraMENUS.",
+    "en": "With NaviraSOCIALS and NaviraMENUS."
+  },
+  "images": ["campfire", "bridge", "city", "camp", "coral", "bamboo", "autumn", "dropper"]
+}
