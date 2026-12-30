@@ -1,0 +1,43 @@
+{
+  "format": 1,
+  "id": "navira-26.4.1",
+  "name": "Navira 26.4.1",
+  "subtitle": {
+    "de": "Mit NaviraSOCIALS und NaviraMENUS.",
+    "en": "With NaviraSOCIALS and NaviraMENUS."
+  },
+  "minecraft": "26.4.1",
+  "loader": "fabric",
+  "loaderVersion": null,
+  "image": "preset:city",
+  "published": "2026-12-17",
+  "files": [
+    {
+      "mod": "P7dR8mSH",
+      "title": "Fabric API",
+      "version": "0.170.1+26.4.1",
+      "path": "mods/fabric-api-0.170.1+26.4.1.jar",
+      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/PBs6hru1/fabric-api-0.170.1%2B26.4.1.jar",
+      "sha1": "d78a69488620b6a8b3cd890c750adc2ebd03b312",
+      "size": 1846734
+    },
+    {
+      "mod": "allgame5/NaviraSOCIALS",
+      "title": "NaviraSOCIALS",
+      "version": "1.0.0",
+      "path": "mods/NaviraSOCIALS.jar",
+      "url": "https://github.com/allgame5/NaviraSOCIALS/releases/download/1.0.0/NaviraSOCIALS.jar",
+      "sha256": "96b9f484b48012c263a54bbd985df951d655505bf88192c9d433c15b09632ff3",
+      "size": 473675
+    },
+    {
+      "mod": "allgame5/NaviraMENUS",
+      "title": "NaviraMENUS",
+      "version": "v5.1.0",
+      "path": "mods/NaviraMenus.jar",
+      "url": "https://github.com/allgame5/NaviraMENUS/releases/download/v5.1.0/NaviraMenus.jar",
+      "sha256": "b20bb096d90e52ad2e56a9fa03748f3072cdfb2164d31839a347fb368cbcd062",
+      "size": 16118819
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "format": 1,
+  "instances": [
+    {
+      "id": "navira-26.4.1",
+      "name": "Navira 26.4.1",
+      "subtitle": {
+        "de": "Mit NaviraSOCIALS und NaviraMENUS.",
+        "en": "With NaviraSOCIALS and NaviraMENUS."
+      },
+      "minecraft": "26.4.1",
+      "loader": "fabric",
+      "image": "preset:city",
+      "published": "2026-12-17",
+      "mods": [
+        "Fabric API",
+        "NaviraSOCIALS",
+        "NaviraMENUS"
+      ],
+      "revision": "5f3d7810d8b5af826a44291cfa93f1b8c66c62935d7b74ab9519f687b70a021e"
+    },
+    {
+      "id": "navira-26.4",
+      "name": "Navira 26.4",
+      "subtitle": {
+        "de": "Mit NaviraSOCIALS und NaviraMENUS.",
+        "en": "With NaviraSOCIALS and NaviraMENUS."
+      },
+      "minecraft": "26.4",
+      "loader": "fabric",
+      "image": "preset:bridge",
+      "published": "2026-12-08",
+      "mods": [
+        "Fabric API",
+        "NaviraSOCIALS",
+        "NaviraMENUS"
+      ],
+      "revision": "75f81eedf59d4604e42b03a602c8092fcad7e0a9ef7467bebaf7d1f881c0ee7b"
+    },
+    {
+      "id": "navira-26.3",
+      "name": "Navira 26.3",
+      "subtitle": {
+        "de": "Mit NaviraSOCIALS und NaviraMENUS.",
+        "en": "With NaviraSOCIALS and NaviraMENUS."
+      },
+      "minecraft": "26.3",
+      "loader": "fabric",
+      "image": "preset:campfire",
+      "published": "2026-09-15",
+      "mods": [
+        "Fabric API",
+        "NaviraSOCIALS",
+        "NaviraMENUS"
+      ],
+      "revision": "b5cad5465b0b23d2b0d9d6e935d244d32318d99419a9c093995d7fed77e384ed"
+    },
+    {
+      "id": "navira-26.2",
+      "name": "Navira 26.2",
+      "subtitle": {
+        "de": "Mit NaviraSOCIALS und NaviraMENUS.",
+        "en": "With NaviraSOCIALS and NaviraMENUS."
+      },
+      "minecraft": "26.2",
+      "loader": "fabric",
+      "image": "preset:dropper",
+      "published": "2026-06-16",
+      "mods": [
+        "Fabric API",
+        "NaviraSOCIALS",
+        "NaviraMENUS"
+      ],
+      "revision": "905c870de7a2267e23d0038d13fa2036491cdcffab76ea9f3dd7626ba3295477"
+    },
+    {
+      "id": "navira-26.1.2",
+      "name": "Navira 26.1.2",
+      "subtitle": {
+        "de": "Mit NaviraSOCIALS und NaviraMENUS.",
+        "en": "With NaviraSOCIALS and NaviraMENUS."
+      },
+      "minecraft": "26.1.2",
+      "loader": "fabric",
+      "image": "preset:autumn",
+      "published": "2026-04-09",
+      "mods": [
+        "Fabric API",
+        "NaviraSOCIALS",
+        "NaviraMENUS"
+      ],
+      "revision": "1eb19f5a8a3905672aa023755a0f310f8dd6287cd66a2550c4d89a52f90186f1"
+    },
+    {
+      "id": "navira-26.1.1",
+      "name": "Navira 26.1.1",
+      "subtitle": {
+        "de": "Mit NaviraSOCIALS und NaviraMENUS.",
+        "en": "With NaviraSOCIALS and NaviraMENUS."
+      },
+      "minecraft": "26.1.1",
+      "loader": "fabric",
+      "image": "preset:bamboo",
+      "published": "2026-04-01",
+      "mods": [
+        "Fabric API",
+        "NaviraSOCIALS",
+        "NaviraMENUS"
+      ],
+      "revision": "1d08b7d11164264b5da6665dcff20be53e7e990f4ee0c36a4fa60afebb8434b0"
+    },
+    {
+      "id": "navira-26.1",
+      "name": "Navira 26.1",
+      "subtitle": {
+        "de": "Mit NaviraSOCIALS und NaviraMENUS.",
+        "en": "With NaviraSOCIALS and NaviraMENUS."
+      },
+      "minecraft": "26.1",
+      "loader": "fabric",
+      "image": "preset:coral",
+      "published": "2026-03-24",
+      "mods": [
+        "Fabric API",
+        "NaviraSOCIALS",
+        "NaviraMENUS"
+      ],
+      "revision": "bad19c5e97709d9a87088bedab9cc6c02912b895de8fc26cc51e1969c152d70d"
+    },
+    {
+      "id": "navira-1.21.11",
+      "name": "Navira 1.21.11",
+      "subtitle": {
+        "de": "Mit NaviraSOCIALS und NaviraMENUS.",
+        "en": "With NaviraSOCIALS and NaviraMENUS."
+      },
+      "minecraft": "1.21.11",
+      "loader": "fabric",
+      "image": "preset:camp",
+      "published": "2025-12-09",
+      "mods": [
+        "Fabric API",
+        "NaviraSOCIALS",
+        "NaviraMENUS"
+      ],
+      "revision": "9032c7775d7f705536d6c55bfccf940d603073d2e8409b2aabf68c528e2f6003"
+    },
+    {
+      "id": "navira-1.21.10",
+      "name": "Navira 1.21.10",
+      "subtitle": {
+        "de": "Mit NaviraSOCIALS und NaviraMENUS.",
+        "en": "With NaviraSOCIALS and NaviraMENUS."
+      },
+      "minecraft": "1.21.10",
+      "loader": "fabric",
+      "image": "preset:city",
+      "published": "2025-10-07",
+      "mods": [
+        "Fabric API",
+        "NaviraSOCIALS",
+        "NaviraMENUS"
+      ],
+      "revision": "718d25d0c9e879c27ed11d51fa7eb5622101f8f84f99c5fa407408d4f86b0145"
+    },
+    {
+      "id": "navira-1.21.9",
+      "name": "Navira 1.21.9",
+      "subtitle": {
+        "de": "Mit NaviraSOCIALS und NaviraMENUS.",
+        "en": "With NaviraSOCIALS and NaviraMENUS."
+      },
+      "minecraft": "1.21.9",
+      "loader": "fabric",
+      "image": "preset:bridge",
+      "published": "2025-09-30",
+      "mods": [
+        "Fabric API",
+        "NaviraSOCIALS",
+        "NaviraMENUS"
+      ],
+      "revision": "d933faa34459d610376725d15db76e711e6b0e32f5bcf0f24db62ee2b7c79fb0"
+    },
+    {
+      "id": "navira-1.21.8",
+      "name": "Navira 1.21.8",
+      "subtitle": {
+        "de": "Mit NaviraSOCIALS und NaviraMENUS.",
+        "en": "With NaviraSOCIALS and NaviraMENUS."
+      },
+      "minecraft": "1.21.8",
+      "loader": "fabric",
+      "image": "preset:campfire",
+      "published": "2025-07-17",
+      "mods": [
+        "Fabric API",
+        "NaviraSOCIALS",
+        "NaviraMENUS"
+      ],
+      "revision": "6e76525f4a76eaa18d7cd0d7f6d27162971248fd41e615e4c8b3202b3e1c6d96"
+    },
+    {
+      "id": "navira-1.21.7",
+      "name": "Navira 1.21.7",
+      "subtitle": {
+        "de": "Mit NaviraSOCIALS und NaviraMENUS.",
+        "en": "With NaviraSOCIALS and NaviraMENUS."
+      },
+      "minecraft": "1.21.7",
+      "loader": "fabric",
+      "image": "preset:dropper",
+      "published": "2025-06-30",
+      "mods": [
+        "Fabric API",
+        "NaviraSOCIALS",
+        "NaviraMENUS"
+      ],
+      "revision": "431070b93b00445b2b49484368e699d4bc7170fad425a1ec709ed16606b00bff"
+    },
+    {
+      "id": "navira-1.21.6",
+      "name": "Navira 1.21.6",
+      "subtitle": {
+        "de": "Mit NaviraSOCIALS und NaviraMENUS.",
+        "en": "With NaviraSOCIALS and NaviraMENUS."
+      },
+      "minecraft": "1.21.6",
+      "loader": "fabric",
+      "image": "preset:autumn",
+      "published": "2025-06-17",
+      "mods": [
+        "Fabric API",
+        "NaviraSOCIALS",
+        "NaviraMENUS"
+      ],
+      "revision": "c0a554e1df75ad37c4db90800df524e5c214a8ea1c640d9144f5745ff91593a2"
+    },
+    {
+      "id": "navira-1.21.5",
+      "name": "Navira 1.21.5",
+      "subtitle": {
+        "de": "Mit NaviraSOCIALS und NaviraMENUS.",
+        "en": "With NaviraSOCIALS and NaviraMENUS."
+      },
+      "minecraft": "1.21.5",
+      "loader": "fabric",
+      "image": "preset:bamboo",
+      "published": "2025-03-25",
+      "mods": [
+        "Fabric API",
+        "NaviraSOCIALS",
+        "NaviraMENUS"
+      ],
+      "revision": "61a670c888dc110be2444d7774ed0eb05be3e3697b99defb34c6f813bd17930f"
+    },
+    {
+      "id": "navira-1.21.4",
+      "name": "Navira 1.21.4",
+      "subtitle": {
+        "de": "Mit NaviraSOCIALS und NaviraMENUS.",
+        "en": "With NaviraSOCIALS and NaviraMENUS."
+      },
+      "minecraft": "1.21.4",
+      "loader": "fabric",
+      "image": "preset:coral",
+      "published": "2024-12-03",
+      "mods": [
+        "Fabric API",
+        "NaviraSOCIALS",
+        "NaviraMENUS"
+      ],
+      "revision": "8850dcafe85baa0a286c3c728476df2727df9ce5ac324980f312d9465cc69159"
+    },
+    {
+      "id": "navira-1.21.3",
+      "name": "Navira 1.21.3",
+      "subtitle": {
+        "de": "Mit NaviraSOCIALS und NaviraMENUS.",
+        "en": "With NaviraSOCIALS and NaviraMENUS."
+      },
+      "minecraft": "1.21.3",
+      "loader": "fabric",
+      "image": "preset:camp",
+      "published": "2024-10-23",
+      "mods": [
+        "Fabric API",
+        "NaviraSOCIALS",
+        "NaviraMENUS"
+      ],
+      "revision": "eb815669d3b822fd7bb41814161b36ea499efc8a68b4db893aa17580234f0929"
+    },
+    {
+      "id": "navira-1.21.2",
+      "name": "Navira 1.21.2",
+      "subtitle": {
+        "de": "Mit NaviraSOCIALS und NaviraMENUS.",
+        "en": "With NaviraSOCIALS and NaviraMENUS."
+      },
+      "minecraft": "1.21.2",
+      "loader": "fabric",
+      "image": "preset:city",
+      "published": "2024-10-22",
+      "mods": [
+        "Fabric API",
+        "NaviraSOCIALS",
+        "NaviraMENUS"
+      ],
+      "revision": "b3b49d0f8e7184b42312df02e2d33c88aed1ceff431e562f92343f59ded82b4a"
+    },
+    {
+      "id": "navira-1.21.1",
+      "name": "Navira 1.21.1",
+      "subtitle": {
+        "de": "Mit NaviraSOCIALS und NaviraMENUS.",
+        "en": "With NaviraSOCIALS and NaviraMENUS."
+      },
+      "minecraft": "1.21.1",
+      "loader": "fabric",
+      "image": "preset:bridge",
+      "published": "2024-08-08",
+      "mods": [
+        "Fabric API",
+        "NaviraSOCIALS",
+        "NaviraMENUS"
+      ],
+      "revision": "d87c87159b75a501232c0aed7ba6684b9ab5a4b62fcc74168cfa4f47f21d198b"
+    },
+    {
+      "id": "navira-1.21",
+      "name": "Navira 1.21",
+      "subtitle": {
+        "de": "Mit NaviraSOCIALS und NaviraMENUS.",
+        "en": "With NaviraSOCIALS and NaviraMENUS."
+      },
+      "minecraft": "1.21",
+      "loader": "fabric",
+      "image": "preset:campfire",
+      "published": "2024-06-13",
+      "mods": [
+        "Fabric API",
+        "NaviraSOCIALS",
+        "NaviraMENUS"
+      ],
+      "revision": "368f3815bb6262c9097a9e4350ab8c11cd813fb8dee9c09b883e575e7d1b0a2c"
+    }
+  ]
+}
