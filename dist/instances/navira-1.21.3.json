@@ -3,8 +3,8 @@
   "id": "navira-1.21.3",
   "name": "Navira 1.21.3",
   "subtitle": {
-    "de": "Mit NaviraSOCIALS und NaviraMENUS.",
-    "en": "With NaviraSOCIALS and NaviraMENUS."
+    "de": "NaviraSOCIALS, NaviraMENUS, Shader und viele FPS-Mods.",
+    "en": "NaviraSOCIALS, NaviraMENUS, shaders and many FPS mods."
   },
   "minecraft": "1.21.3",
   "loader": "fabric",
@@ -47,6 +47,222 @@
       "url": "https://github.com/allgame5/NaviraMENUS/releases/download/v5.1.1/NaviraMenus.jar",
       "sha256": "37b6aef028dffd0f12e3d4b7a12003c921088bcf04caa2c41857ec4d221c56cc",
       "size": 16066276
+    },
+    {
+      "mod": "AANobbMI",
+      "title": "Sodium",
+      "version": "mc1.21.3-0.6.8-fabric",
+      "path": "mods/sodium-fabric-0.6.8+mc1.21.3.jar",
+      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/LL4puCl1/sodium-fabric-0.6.8%2Bmc1.21.3.jar",
+      "sha1": "46cf4a2562f872468908e33683b1b6d1462a9e54",
+      "size": 1291992
+    },
+    {
+      "mod": "gvQqBUqZ",
+      "title": "Lithium",
+      "version": "mc1.21.3-0.14.6-fabric",
+      "path": "mods/lithium-fabric-0.14.6+mc1.21.3.jar",
+      "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/W0Cc7ZVd/lithium-fabric-0.14.6%2Bmc1.21.3.jar",
+      "sha1": "60bcb667e8cce63b564837eb7ae6d88ae80bd2bc",
+      "size": 744541
+    },
+    {
+      "mod": "uXXizFIs",
+      "title": "FerriteCore",
+      "version": "7.1.0-hotfix-fabric",
+      "path": "mods/ferritecore-7.1.0-hotfix-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/a3QXXGz2/ferritecore-7.1.0-hotfix-fabric.jar",
+      "sha1": "065410c520d858893c8f130d32f63a11317d6119",
+      "size": 107124
+    },
+    {
+      "mod": "5ZwdcRci",
+      "title": "ImmediatelyFast",
+      "version": "1.7.2+1.21.3-fabric",
+      "path": "mods/ImmediatelyFast-Fabric-1.7.2+1.21.3.jar",
+      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/2zcdbf00/ImmediatelyFast-Fabric-1.7.2%2B1.21.3.jar",
+      "sha1": "83376c91cc4c48ea7fb6f18d80c7033ad345afc2",
+      "size": 224895
+    },
+    {
+      "mod": "NNAgCjsB",
+      "title": "Entity Culling",
+      "version": "1.12.3",
+      "path": "mods/entityculling-fabric-1.12.3-mc1.21.3.jar",
+      "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/1ceAm9ns/entityculling-fabric-1.12.3-mc1.21.3.jar",
+      "sha1": "4d0a1e43120aa56a9278956f2432f28661239be1",
+      "size": 1537981
+    },
+    {
+      "mod": "51shyZVL",
+      "title": "More Culling",
+      "version": "1.1.1",
+      "path": "mods/moreculling-fabric-1.21.3-1.1.1.jar",
+      "url": "https://cdn.modrinth.com/data/51shyZVL/versions/byrWCZgY/moreculling-fabric-1.21.3-1.1.1.jar",
+      "sha1": "ce5d397a26e63bf4beb966cbda25cbca9b64afa2",
+      "size": 329356
+    },
+    {
+      "mod": "9s6osm5g",
+      "title": "Cloth Config API",
+      "version": "16.0.143+fabric",
+      "path": "mods/cloth-config-16.0.143-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/FgXq8Sfo/cloth-config-16.0.143-fabric.jar",
+      "sha1": "59bae445dc49e10b5717a3ae253b12b983ed1f49",
+      "size": 1150490
+    },
+    {
+      "mod": "LQ3K71Q1",
+      "title": "Dynamic FPS",
+      "version": "3.11.8",
+      "path": "mods/dynamic-fps-3.11.8+minecraft-1.21.2-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/wMNsaKHd/dynamic-fps-3.11.8%2Bminecraft-1.21.2-fabric.jar",
+      "sha1": "59df2468ef923b95980b4c78709ab3c57d9528bf",
+      "size": 222371
+    },
+    {
+      "mod": "VSNURh3q",
+      "title": "Concurrent Chunk Management Engine (Fabric)",
+      "version": "0.3.0.0.0+1.21.3",
+      "path": "mods/c2me-fabric-mc1.21.3-0.3.0.0.0.jar",
+      "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/heTjNANx/c2me-fabric-mc1.21.3-0.3.0.0.0.jar",
+      "sha1": "d6b758943631a246356a878b3a76bb4b7b508855",
+      "size": 4641443
+    },
+    {
+      "mod": "Ps1zyz6x",
+      "title": "ScalableLux",
+      "version": "0.1.1+fabric.452731d",
+      "path": "mods/ScalableLux-0.1.1+fabric.452731d-all.jar",
+      "url": "https://cdn.modrinth.com/data/Ps1zyz6x/versions/DUpB8IQV/ScalableLux-0.1.1%2Bfabric.452731d-all.jar",
+      "sha1": "ad82869ee5ea17289289d321f0b2ce562a116b63",
+      "size": 139068
+    },
+    {
+      "mod": "fQEb0iXm",
+      "title": "Krypton",
+      "version": "0.2.8",
+      "path": "mods/krypton-0.2.8.jar",
+      "url": "https://cdn.modrinth.com/data/fQEb0iXm/versions/Acz3ttTp/krypton-0.2.8.jar",
+      "sha1": "73e792eb5f120787becda4b87b6ff18b26caea50",
+      "size": 161045
+    },
+    {
+      "mod": "g96Z4WVZ",
+      "title": "BadOptimizations",
+      "version": "3.0.3",
+      "path": "mods/BadOptimizations-3.0.3-1.20.6-1.21.8.jar",
+      "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/W4WjnUi6/BadOptimizations-3.0.3-1.20.6-1.21.8.jar",
+      "sha1": "a0ed1398f7b6a276635bfdccdebc46789c28e9fb",
+      "size": 122628
+    },
+    {
+      "mod": "OVuFYfre",
+      "title": "Enhanced Block Entities",
+      "version": "0.11+1.21.2",
+      "path": "mods/enhancedblockentities-0.11+1.21.2.jar",
+      "url": "https://cdn.modrinth.com/data/OVuFYfre/versions/fOVHsM6M/enhancedblockentities-0.11%2B1.21.2.jar",
+      "sha1": "0c74908f6fd12652d10be424a470e90eb73736d0",
+      "size": 206146
+    },
+    {
+      "mod": "vSEH1ERy",
+      "title": "ThreadTweak",
+      "version": "0.1.7",
+      "path": "mods/threadtweak-fabric-0.1.7+mc1.21.5.jar",
+      "url": "https://cdn.modrinth.com/data/vSEH1ERy/versions/IvtlnXcT/threadtweak-fabric-0.1.7%2Bmc1.21.5.jar",
+      "sha1": "03161e283ee4942547e84dd643573a1d68e7a25b",
+      "size": 144353
+    },
+    {
+      "mod": "wnEe9KBa",
+      "title": "Very Many Players (Fabric)",
+      "version": "0.2.0+beta.7.181+1.21.3",
+      "path": "mods/vmp-fabric-mc1.21.3-0.2.0+beta.7.181-all.jar",
+      "url": "https://cdn.modrinth.com/data/wnEe9KBa/versions/9jPWZqdL/vmp-fabric-mc1.21.3-0.2.0%2Bbeta.7.181-all.jar",
+      "sha1": "234f6b740197c641af8910ef1702442157c9c2f8",
+      "size": 423110
+    },
+    {
+      "mod": "DynYZEae",
+      "title": "Exordium",
+      "version": "1.4.2",
+      "path": "mods/exordium-fabric-1.4.2-mc1.21.3.jar",
+      "url": "https://cdn.modrinth.com/data/DynYZEae/versions/IwreyId8/exordium-fabric-1.4.2-mc1.21.3.jar",
+      "sha1": "9ecdf7429002a8500ca6715c8190f76a055c8b82",
+      "size": 219454
+    },
+    {
+      "mod": "r0v8vy1s",
+      "title": "Alternate Current",
+      "version": "mc1.21.2-1.9.1",
+      "path": "mods/alternate-current-mc1.21.2-1.9.1.jar",
+      "url": "https://cdn.modrinth.com/data/r0v8vy1s/versions/DwfiGUVU/alternate-current-mc1.21.2-1.9.1.jar",
+      "sha1": "a6f82f98db09439b166863f6f307a02651d8a7c3",
+      "size": 53253
+    },
+    {
+      "mod": "x1hIzbuY",
+      "title": "FastQuit",
+      "version": "3.0.0+1.21.3",
+      "path": "mods/fastquit-3.0.0+1.21.3.jar",
+      "url": "https://cdn.modrinth.com/data/x1hIzbuY/versions/880U5Kcb/fastquit-3.0.0%2B1.21.3.jar",
+      "sha1": "ed899a5ac62effb86b3658838fe60c28c9476854",
+      "size": 59262
+    },
+    {
+      "mod": "RSeLon5O",
+      "title": "Particle Core",
+      "version": "0.3.3+1.21.2",
+      "path": "mods/particle_core-0.3.3+1.21.2.jar",
+      "url": "https://cdn.modrinth.com/data/RSeLon5O/versions/8nURGsqe/particle_core-0.3.3%2B1.21.2.jar",
+      "sha1": "779f5fa06b86458d4a033a0294b24841ec3e67af",
+      "size": 145518
+    },
+    {
+      "mod": "hYykXjDp",
+      "title": "Fzzy Config",
+      "version": "0.7.7+1.21.3",
+      "path": "mods/fzzy_config-0.7.7+1.21.3.jar",
+      "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/xWTpuhvN/fzzy_config-0.7.7%2B1.21.3.jar",
+      "sha1": "692dc9d8c04f447233e1f52fd41983799b155772",
+      "size": 2388424
+    },
+    {
+      "mod": "Ha28R6CL",
+      "title": "Fabric Language Kotlin",
+      "version": "1.14.4+kotlin.2.5.0",
+      "path": "mods/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+      "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
+      "sha1": "0f6486d270a42d8004139b593fee2367756a3b2b",
+      "size": 8344584
+    },
+    {
+      "mod": "2ecVyZ49",
+      "title": "Ksyxis",
+      "version": "1.4.6",
+      "path": "mods/Ksyxis-1.4.6.jar",
+      "url": "https://cdn.modrinth.com/data/2ecVyZ49/versions/kzLBJQLn/Ksyxis-1.4.6.jar",
+      "sha1": "6de6271329e0c83e3ccc0512a0d3cfcc3e790d3f",
+      "size": 23873
+    },
+    {
+      "mod": "YL57xq9U",
+      "title": "Iris Shaders",
+      "version": "1.8.1+1.21.3-fabric",
+      "path": "mods/iris-fabric-1.8.1+mc1.21.3.jar",
+      "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/xQYJAYTI/iris-fabric-1.8.1%2Bmc1.21.3.jar",
+      "sha1": "8a619bc45540a4f3eeff17d9427bbd343669f291",
+      "size": 2663618
+    },
+    {
+      "mod": "PtjYWJkn",
+      "title": "Sodium Extra",
+      "version": "mc1.21.3-0.6.0+fabric",
+      "path": "mods/sodium-extra-fabric-0.6.0+mc1.21.3.jar",
+      "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/ZQ3k4KzW/sodium-extra-fabric-0.6.0%2Bmc1.21.3.jar",
+      "sha1": "823f6010519b0ac30b3edbfa814a3c083c31928f",
+      "size": 360186
     }
   ]
 }

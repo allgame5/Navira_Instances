@@ -128,19 +128,20 @@ Nicht dabei:
 
 ## Minecraft 1.21.4
 
-Fabric API (0.119.4+1.21.4), NaviraCORE (v1.0.0), NaviraSOCIALS (v1.8.0), NaviraMENUS (v5.1.1), Sodium (mc1.21.4-0.6.13-fabric), Lithium (mc1.21.4-0.15.3-fabric), FerriteCore (7.1.3-fabric), ImmediatelyFast (1.8.9+1.21.4-fabric), Entity Culling (1.12.3), More Culling (1.2.10), Cloth Config API (17.0.144+fabric), ModernFix (5.20.3+mc1.21.4), Dynamic FPS (3.11.8), Concurrent Chunk Management Engine (Fabric) (0.3.1.3.0+1.21.4), ScalableLux (0.1.2+fabric.87468e8), Krypton (0.2.8), BadOptimizations (3.0.3), Enhanced Block Entities (0.11.3+1.21.4), ThreadTweak (0.1.7), Very Many Players (Fabric) (0.2.0+beta.7.192+1.21.4), Exordium (1.4.2), Alternate Current (mc1.21.2-1.9.1), FastQuit (3.0.0+1.21.4), Particle Core (0.3.3+1.21.4), Fzzy Config (0.7.7+1.21.3), Fabric Language Kotlin (1.14.4+kotlin.2.5.0), Ixeris (4.7.1+1.21.8-fabric), Ksyxis (1.4.6), Iris Shaders (1.8.8+1.21.4-fabric), Sodium Extra (mc1.21.4-0.6.1+fabric)
+Fabric API (0.119.4+1.21.4), NaviraCORE (v1.0.0), NaviraSOCIALS (v1.8.0), NaviraMENUS (v5.1.1), Sodium (mc1.21.4-0.6.13-fabric), Lithium (mc1.21.4-0.15.3-fabric), FerriteCore (7.1.3-fabric), ImmediatelyFast (1.8.9+1.21.4-fabric), Entity Culling (1.12.3), More Culling (1.2.10), Cloth Config API (17.0.144+fabric), ModernFix (5.20.3+mc1.21.4), Dynamic FPS (3.11.8), Concurrent Chunk Management Engine (Fabric) (0.3.1.3.0+1.21.4), ScalableLux (0.1.2+fabric.87468e8), Krypton (0.2.8), BadOptimizations (3.0.3), Enhanced Block Entities (0.11.3+1.21.4), ThreadTweak (0.1.7), Very Many Players (Fabric) (0.2.0+beta.7.192+1.21.4), Exordium (1.4.2), Alternate Current (mc1.21.2-1.9.1), FastQuit (3.0.0+1.21.4), Particle Core (0.3.3+1.21.4), Fabric Language Kotlin (1.14.4+kotlin.2.5.0), Fzzy Config (0.7.7+1.21.3), Ixeris (4.7.1+1.21.8-fabric), Ksyxis (1.4.6), Iris Shaders (1.8.8+1.21.4-fabric), Sodium Extra (mc1.21.4-0.6.1+fabric)
 
 ## Minecraft 1.21.3
 
-Fabric API (0.114.1+1.21.3), NaviraCORE (v1.0.0), NaviraSOCIALS (v1.8.0), NaviraMENUS (v5.1.1), Sodium (mc1.21.3-0.6.8-fabric), Lithium (mc1.21.3-0.14.6-fabric), FerriteCore (7.1.0-hotfix-fabric), ImmediatelyFast (1.7.2+1.21.3-fabric), Entity Culling (1.12.3), More Culling (1.1.1), Cloth Config API (16.0.143+fabric), Dynamic FPS (3.11.8), Concurrent Chunk Management Engine (Fabric) (0.3.0.0.0+1.21.3), ScalableLux (0.1.1+fabric.452731d), Krypton (0.2.8), BadOptimizations (3.0.3), Enhanced Block Entities (0.11+1.21.2), ThreadTweak (0.1.7), Very Many Players (Fabric) (0.2.0+beta.7.181+1.21.3), Exordium (1.4.2), Alternate Current (mc1.21.2-1.9.1), FastQuit (3.0.0+1.21.3), Particle Core (0.3.3+1.21.2), Fzzy Config (0.7.7+1.21.3), Fabric Language Kotlin (1.14.4+kotlin.2.5.0), Ixeris (1.1.3), Ksyxis (1.4.6), Iris Shaders (1.8.1+1.21.3-fabric), Sodium Extra (mc1.21.3-0.6.0+fabric)
+Fabric API (0.114.1+1.21.3), NaviraCORE (v1.0.0), NaviraSOCIALS (v1.8.0), NaviraMENUS (v5.1.1), Sodium (mc1.21.3-0.6.8-fabric), Lithium (mc1.21.3-0.14.6-fabric), FerriteCore (7.1.0-hotfix-fabric), ImmediatelyFast (1.7.2+1.21.3-fabric), Entity Culling (1.12.3), More Culling (1.1.1), Cloth Config API (16.0.143+fabric), Dynamic FPS (3.11.8), Concurrent Chunk Management Engine (Fabric) (0.3.0.0.0+1.21.3), ScalableLux (0.1.1+fabric.452731d), Krypton (0.2.8), BadOptimizations (3.0.3), Enhanced Block Entities (0.11+1.21.2), ThreadTweak (0.1.7), Very Many Players (Fabric) (0.2.0+beta.7.181+1.21.3), Exordium (1.4.2), Alternate Current (mc1.21.2-1.9.1), FastQuit (3.0.0+1.21.3), Particle Core (0.3.3+1.21.2), Fzzy Config (0.7.7+1.21.3), Fabric Language Kotlin (1.14.4+kotlin.2.5.0), Ksyxis (1.4.6), Iris Shaders (1.8.1+1.21.3-fabric), Sodium Extra (mc1.21.3-0.6.0+fabric)
 
 Nicht dabei:
 
 - modernfix: gibt es für 1.21.3 nicht
+- ixeris: gibt es für 1.21.3 nicht
 
 ## Minecraft 1.21.2
 
-Fabric API (0.106.1+1.21.2), NaviraCORE (v1.0.0), NaviraSOCIALS (v1.8.0), NaviraMENUS (v5.1.1), Sodium (mc1.21.3-0.6.13-fabric), Lithium (mc1.21.3-0.14.6-fabric), ImmediatelyFast (1.7.2+1.21.3-fabric), More Culling (1.1.1), Cloth Config API (16.0.143+fabric), Dynamic FPS (3.11.8), Concurrent Chunk Management Engine (Fabric) (0.3.0+alpha.0.330+1.21.2), ScalableLux (0.1.1+fabric.452731d), Krypton (0.2.8), BadOptimizations (3.0.3), Enhanced Block Entities (0.11+1.21.2), Very Many Players (Fabric) (0.2.0+beta.7.176+1.21.2), Alternate Current (mc1.21.2-1.9.1), FastQuit (3.0.0+1.21.3), Particle Core (0.3.3+1.21.2), Fzzy Config (0.7.7+1.21.3), Fabric Language Kotlin (1.14.4+kotlin.2.5.0), Ixeris (1.1.3), Ksyxis (1.4.6), Sodium Extra (mc1.21.3-0.6.0+fabric)
+Fabric API (0.106.1+1.21.2), NaviraCORE (v1.0.0), NaviraSOCIALS (v1.8.0), NaviraMENUS (v5.1.1), Sodium (mc1.21.3-0.6.13-fabric), Lithium (mc1.21.3-0.14.6-fabric), ImmediatelyFast (1.7.2+1.21.3-fabric), More Culling (1.1.1), Cloth Config API (16.0.143+fabric), Dynamic FPS (3.11.8), Concurrent Chunk Management Engine (Fabric) (0.3.0+alpha.0.330+1.21.2), ScalableLux (0.1.1+fabric.452731d), Krypton (0.2.8), BadOptimizations (3.0.3), Enhanced Block Entities (0.11+1.21.2), Very Many Players (Fabric) (0.2.0+beta.7.176+1.21.2), Alternate Current (mc1.21.2-1.9.1), FastQuit (3.0.0+1.21.3), Particle Core (0.3.3+1.21.2), Fzzy Config (0.7.7+1.21.3), Fabric Language Kotlin (1.14.4+kotlin.2.5.0), Ksyxis (1.4.6), Sodium Extra (mc1.21.3-0.6.0+fabric)
 
 Nicht dabei:
 
@@ -149,6 +150,7 @@ Nicht dabei:
 - modernfix: gibt es für 1.21.2 nicht
 - threadtweak: gibt es für 1.21.2 nicht
 - exordium: gibt es für 1.21.2 nicht
+- ixeris: gibt es für 1.21.2 nicht
 - iris: Sodium mc1.21.3-0.6.13-fabric verträgt sich nicht mit iris 1.8.0+mc1.21.3
 
 ## Minecraft 1.21.11
