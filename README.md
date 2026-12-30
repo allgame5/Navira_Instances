@@ -10,32 +10,43 @@ Die Instanzen für den [Navira Launcher](https://github.com/allgame5/Navira). De
 | `defaults.json` | gilt für jede Instanz, die nichts anderes angibt |
 | `dist/` | fertiger Katalog für den Launcher, **wird erzeugt, nicht von Hand ändern** |
 
-`modules/base.json` ist das Fundament jeder Instanz: die Fabric API und NaviraCORE. NaviraSOCIALS und NaviraMENUS stehen in
-`modules/navira.json` und lassen sich einzeln abschalten, NaviraCORE bleibt dabei erhalten.
+## Bausteine
+
+| Datei | Mods |
+| --- | --- |
+| `base.json` | Fabric API |
+| `navira.json` | NaviraCORE (Pflicht), NaviraSOCIALS, NaviraMENUS |
+| `performance.json` | alles für mehr FPS und weniger RAM |
+| `graphics.json` | Iris für Shader und Sodium Extra |
+
+Welche Mod in welcher Version in welcher Instanz steckt und warum eine fehlt, steht in [`dist/MODS.md`](dist/MODS.md).
 
 ## Was von selbst passiert
 
-Die Action baut `dist/` nach jeder Änderung und jede Stunde neu:
+Die Action läuft nach jeder Änderung und jede Stunde:
 
-- Erscheint eine neue Version einer Mod, trägt sie Adresse und Prüfsumme ein. Die Instanz bekommt eine neue `revision`,
-  daran erkennt der Launcher, dass sich etwas geändert hat.
-- Erscheint ein neues Minecraft, legt sie die Instanz an, sobald alle Mods mit `"required": true` dafür da sind.
-- Ist Modrinth nicht erreichbar, bleibt der letzte Stand.
+1. **Auswählen:** Sie sucht zu jeder Mod die neueste Version, die zu Minecraft **und** zu allen anderen Mods passt. Dafür liest
+   sie die Angaben in den Jars, holt Abhängigkeiten dazu und nimmt notfalls eine ältere Version. Was nicht passt, bleibt weg.
+2. **Starten:** Jede geänderte Instanz wird mit dem Code des Launchers wirklich gestartet und lädt eine Welt.
+3. **Veröffentlichen:** Erst dann kommt sie nach `dist/`. Stürzt sie ab, gilt weiter der letzte funktionierende Stand.
+
+Neue Mod-Versionen und neue Minecraft-Versionen kommen so von selbst an. Andere Branches als `main` testen nur.
 
 ## Eine Mod hinzufügen
 
-In einen Baustein eintragen, zum Beispiel in `modules/performance.json`:
+In einen Baustein eintragen:
 
 ```json
-{ "mods": [{ "modrinth": "sodium" }, { "modrinth": "lithium" }] }
+{ "modrinth": "lithium" }
 ```
 
-Damit alle Instanzen ihn bekommen, `"performance"` in `defaults.json` bei `modules` ergänzen.
-
-- `modrinth`: Name aus der Adresse der Projektseite. Gibt es die Mod für eine Version nicht, wird sie dort weggelassen.
+- `modrinth`: Name aus der Adresse der Projektseite. Abhängigkeiten kommen von selbst dazu.
 - `github` und `file`: Datei aus dem neuesten Release, nur aus Repositories von `allgame5`.
 - `from` und `to`: erste und letzte Minecraft-Version, für die die Mod passt. Bei einem neuen Minecraft `to` anheben.
+- `skip`: Liste von Minecraft-Versionen, in denen die Mod wegbleibt, etwa weil sie dort abstürzt.
 - `required`: Ohne diese Mod wird die Instanz nicht angeboten.
+
+Weiter oben steht, was wichtiger ist: Vertragen sich zwei Mods nicht, bleibt die untere weg.
 
 ## Eine Instanz ändern oder hinzufügen
 

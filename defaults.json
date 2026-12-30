@@ -1,9 +1,9 @@
 {
   "loader": "fabric",
-  "modules": ["base", "navira"],
+  "modules": ["base", "navira", "performance", "graphics"],
   "subtitle": {
-    "de": "Mit NaviraSOCIALS und NaviraMENUS.",
-    "en": "With NaviraSOCIALS and NaviraMENUS."
+    "de": "NaviraSOCIALS, NaviraMENUS, Shader und viele FPS-Mods.",
+    "en": "NaviraSOCIALS, NaviraMENUS, shaders and many FPS mods."
   },
   "images": ["campfire", "bridge", "city", "camp", "coral", "bamboo", "autumn", "dropper"]
 }

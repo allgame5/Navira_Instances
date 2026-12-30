@@ -1,38 +1,106 @@
 name: Build
 
-# Baut dist/ nach jeder Änderung und stündlich, damit neue Mod-Versionen von selbst ankommen.
+# Baut den Katalog nach jeder Änderung und stündlich. Was sich ändert, muss erst wirklich starten, bevor es ein Launcher sieht.
 on:
   push:
-    branches: [main]
-  pull_request:
   schedule:
     - cron: '23 * * * *'
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: build-${{ github.ref }}
 
 jobs:
-  build:
+  resolve:
+    name: Mods auswählen
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
+    outputs:
+      changed: ${{ steps.build.outputs.changed }}
     steps:
-      - uses: actions/checkout@v6
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with: { node-version: 24 }
+      - uses: actions/cache@v4
+        with:
+          path: .cache
+          key: jars-${{ github.run_id }}
+          restore-keys: jars-
       - run: node --test
       - run: node scripts/build.mjs --check
-      - name: Katalog bauen
-        if: github.event_name != 'pull_request'
+      - id: build
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: node scripts/build.mjs
-      - name: Änderungen ablegen
-        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         run: |
+          node scripts/build.mjs
+          tee -a "$GITHUB_STEP_SUMMARY" < dist/MODS.md
+      - uses: actions/upload-artifact@v7
+        with:
+          name: catalog
+          path: |
+            dist
+            instances
+
+  start:
+    name: Starttest ${{ matrix.id }}
+    needs: resolve
+    if: needs.resolve.outputs.changed != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        id: ${{ fromJSON(needs.resolve.outputs.changed) }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with: { repository: allgame5/Navira, path: .test/launcher }
+      - uses: actions/download-artifact@v8
+        with: { name: catalog }
+      - uses: actions/setup-node@v7
+        with: { node-version: 24 }
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+        working-directory: .test/launcher
+      - run: sudo apt-get update -q && sudo apt-get install -yq xvfb libgl1-mesa-dri mesa-vulkan-drivers libvulkan1 > /dev/null
+      - name: Spiel starten und Welt laden
+        env:
+          DISPLAY: ':99'
+          LIBGL_ALWAYS_SOFTWARE: '1'
+          ALSOFT_DRIVERS: 'null'
+          SDL_AUDIODRIVER: dummy
+        run: |
+          Xvfb :99 -screen 0 1280x800x24 +extension GLX +render -noreset &
+          sleep 2
+          node scripts/start.mjs '${{ matrix.id }}' .test/launcher
+      - if: failure()
+        run: echo '${{ matrix.id }}' > '${{ matrix.id }}'
+      - if: failure()
+        uses: actions/upload-artifact@v7
+        with: { name: 'failed-${{ matrix.id }}', path: '${{ matrix.id }}' }
+
+  publish:
+    name: Veröffentlichen
+    needs: [resolve, start]
+    if: ${{ !cancelled() && needs.resolve.result == 'success' && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 24 }
+      - uses: actions/download-artifact@v8
+        with: { name: catalog }
+      - uses: actions/download-artifact@v8
+        with: { pattern: failed-*, path: .test/failed, merge-multiple: true }
+      # Was nicht startet, bleibt beim letzten funktionierenden Stand.
+      - run: |
+          failed=$(ls .test/failed 2>/dev/null || true)
+          [ -z "$failed" ] || node scripts/build.mjs --reject $failed
+      - run: |
           git add -A dist instances
           git diff --cached --quiet && { echo 'Nichts geändert'; exit 0; }
           git config user.name 'github-actions[bot]'
