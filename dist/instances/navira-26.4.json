@@ -24,11 +24,11 @@
     {
       "mod": "allgame5/NaviraCORE",
       "title": "NaviraCORE",
-      "version": "v1.0.0",
+      "version": "v1.1.0",
       "path": "mods/NaviraCORE.jar",
-      "url": "https://github.com/allgame5/NaviraCORE/releases/download/v1.0.0/NaviraCORE.jar",
-      "sha256": "e2247d66cf62029d0a3897fe4186a7f8a791fa60a4faf0ae6681049f477c7216",
-      "size": 52399
+      "url": "https://github.com/allgame5/NaviraCORE/releases/download/v1.1.0/NaviraCORE.jar",
+      "sha256": "e6792989e59af9d46b4dd8c3e660fd1ff0b2b6791e613006d7192f760a3a28ad",
+      "size": 57674
     },
     {
       "mod": "allgame5/NaviraSOCIALS",
@@ -186,11 +186,11 @@
     {
       "mod": "ONZm0H7Y",
       "title": "Better Block Entities",
-      "version": "1.5.2+mc26.4",
-      "path": "mods/bbe-fabric-1.5.2+mc26.4.jar",
-      "url": "https://cdn.modrinth.com/data/ONZm0H7Y/versions/WUTt7rgJ/bbe-fabric-1.5.2%2Bmc26.4.jar",
-      "sha1": "7aa4e761cfd27709e18ce484bfc5e6492a0e9afb",
-      "size": 213806
+      "version": "1.5.3+mc26.4",
+      "path": "mods/bbe-fabric-1.5.3+mc26.4.jar",
+      "url": "https://cdn.modrinth.com/data/ONZm0H7Y/versions/7YWUTry3/bbe-fabric-1.5.3%2Bmc26.4.jar",
+      "sha1": "258cc7398339f292d15a188c2ed23f5b26c16bfd",
+      "size": 216256
     },
     {
       "mod": "wnEe9KBa",
