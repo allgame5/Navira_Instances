@@ -42,11 +42,11 @@
     {
       "mod": "allgame5/NaviraMENUS",
       "title": "NaviraMENUS",
-      "version": "v5.2.0",
+      "version": "v5.4.0",
       "path": "mods/NaviraMenus.jar",
-      "url": "https://github.com/allgame5/NaviraMENUS/releases/download/v5.2.0/NaviraMenus.jar",
-      "sha256": "0c2a4abaa00c466c312359652d3ca16d4809da44a980595978e878da9844047d",
-      "size": 24390878
+      "url": "https://github.com/allgame5/NaviraMENUS/releases/download/v5.4.0/NaviraMenus.jar",
+      "sha256": "91236ab93ff45562d427b698c080081c05d3e0891e47937fb6532f17f2b0d169",
+      "size": 24779274
     },
     {
       "mod": "AANobbMI",
@@ -150,11 +150,11 @@
     {
       "mod": "VSNURh3q",
       "title": "Concurrent Chunk Management Engine (Fabric)",
-      "version": "0.4.2-alpha.0.175+26.4.1",
-      "path": "mods/c2me-fabric-mc26.4.1-0.4.2-alpha.0.175.jar",
-      "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/vzQuYLE3/c2me-fabric-mc26.4.1-0.4.2-alpha.0.175.jar",
-      "sha1": "c898d003cb7fbda3043f4c2567b2cdd3d735da79",
-      "size": 4960128
+      "version": "0.4.2-alpha.0.184+26.4.1",
+      "path": "mods/c2me-fabric-mc26.4.1-0.4.2-alpha.0.184.jar",
+      "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/Yx4AoSKy/c2me-fabric-mc26.4.1-0.4.2-alpha.0.184.jar",
+      "sha1": "73d4c47ab4a4867d8ddcfa74b84a89b9d10deb42",
+      "size": 4959438
     },
     {
       "mod": "Ps1zyz6x",
