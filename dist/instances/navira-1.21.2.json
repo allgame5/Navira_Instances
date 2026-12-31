@@ -255,5 +255,13 @@
       "sha1": "317a5b09743188c1b04a214823565c992117ab23",
       "size": 10204
     }
-  ]
+  ],
+  "preset": {
+    "options": {
+      "enableVsync": "false",
+      "maxFps": "260",
+      "renderDistance": "10",
+      "simulationDistance": "8"
+    }
+  }
 }
