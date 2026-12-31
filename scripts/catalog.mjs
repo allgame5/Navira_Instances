@@ -1,6 +1,6 @@
 import { createHash } from 'node:crypto'
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
-import { join } from 'node:path'
+import { join, relative, sep } from 'node:path'
 import { describe } from './jar.mjs'
 import { choose } from './resolve.mjs'
 
@@ -39,6 +39,46 @@ const online = {
   file: async (url) => Buffer.from(await (await request(url)).arrayBuffer())
 }
 
+/** Dieselben Regeln wie im Launcher (navira/catalog.ts): Was er ablehnt, soll gar nicht erst veröffentlicht werden. */
+const CONFIG = /^config\/[\w./ -]+\.(json5?|jsonc|toml|properties|cfg|conf|ya?ml|txt)$/
+
+function checkPreset(where, { ramMb, jvmArgs, options, ...rest }) {
+  const fail = (text) => { throw new Error(`${where}: ${text}`) }
+  if (Object.keys(rest).length) fail(`unbekannte Angabe „${Object.keys(rest)[0]}“`)
+  if (ramMb !== undefined && !(Number.isSafeInteger(ramMb) && ramMb >= 1024)) fail('„ramMb“ ist eine ganze Zahl ab 1024')
+  if (jvmArgs !== undefined && !(typeof jvmArgs === 'string' && jvmArgs.split(/\s+/).every((a) => !a || /^-(XX:|D)/.test(a)))) fail('„jvmArgs“ erlaubt nur -XX: und -D, den Speicher regelt „ramMb“')
+  for (const [key, value] of Object.entries(options ?? {})) {
+    if (!/^[\w.:-]+$/.test(key) || /[\r\n]/.test(String(value)) || typeof value === 'object') fail(`ungültige Einstellung „${key}“`)
+  }
+}
+
+function readPreset(root, name) {
+  const dir = join(root, 'presets', name)
+  const values = readJson(join(dir, 'preset.json'), {})
+  checkPreset(`presets/${name}/preset.json`, values)
+  const config = join(dir, 'config')
+  const files = !existsSync(config) ? [] : readdirSync(config, { recursive: true, withFileTypes: true }).filter((f) => f.isFile()).map((f) => {
+    const file = join(f.parentPath, f.name)
+    const path = relative(dir, file).split(sep).join('/')
+    if (!CONFIG.test(path)) throw new Error(`presets/${name}/${path}: diese Datei nimmt der Launcher nicht an`)
+    return { path, text: readFileSync(file, 'utf8') }
+  })
+  return { ...values, files }
+}
+
+/** Legt Voreinstellungen übereinander, die spätere gewinnt. Ohne Angaben bleibt die Instanz ohne „preset“. */
+function mergePresets(list) {
+  const pick = (key) => list.findLast((p) => p[key] !== undefined)?.[key]
+  const options = Object.fromEntries(list.flatMap((p) => Object.entries(p.options ?? {})).map(([k, v]) => [k, String(v)]))
+  const files = [...new Map(list.flatMap((p) => p.files ?? []).map((f) => [f.path, f])).values()].sort((a, b) => (a.path < b.path ? -1 : 1))
+  const [ramMb, jvmArgs] = [pick('ramMb'), pick('jvmArgs')]
+  const preset = {
+    ...(ramMb && { ramMb }), ...(jvmArgs && { jvmArgs }),
+    ...(Object.keys(options).length && { options }), ...(files.length && { files })
+  }
+  return Object.keys(preset).length ? preset : null
+}
+
 /** Prüft die Dateien in modules/ und instances/, damit ein Tippfehler auffällt, bevor ihn ein Launcher sieht. */
 export function readSource(root) {
   const defaults = readJson(join(root, 'defaults.json'))
@@ -57,10 +97,13 @@ export function readSource(root) {
     if (!instance.minecraft) fail('„minecraft“ fehlt')
     if (!LOADERS.includes(instance.loader)) fail(`unbekannter Loader ${instance.loader}`)
     for (const m of instance.modules) if (!modules[m]) fail(`Baustein ${m} gibt es nicht`)
+    for (const p of instance.presets ?? []) if (!existsSync(join(root, 'presets', p))) fail(`Voreinstellung ${p} gibt es nicht`)
+    if (instance.preset) checkPreset(`instances/${id}.json`, instance.preset)
     if (!instance.subtitle?.de || !instance.subtitle?.en) fail('„subtitle“ braucht de und en')
     return instance
   })
-  return { defaults, modules, instances }
+  const presets = Object.fromEntries([...new Set([defaults, ...instances].flatMap((i) => i.presets ?? []))].map((name) => [name, readPreset(root, name)]))
+  return { defaults, modules, instances, presets }
 }
 
 /** Sucht die Dateien einer Mod. Beschreibungen aus den Jars merkt sich cache, damit sie nur einmal geladen werden. */
@@ -131,7 +174,7 @@ export function writeIndex(root) {
   const dist = join(root, 'dist', 'instances')
   const entries = names(dist).map((id) => {
     const text = readFileSync(join(dist, `${id}.json`), 'utf8')
-    const { files, format, loaderVersion, ...entry } = JSON.parse(text)
+    const { files, format, loaderVersion, preset, ...entry } = JSON.parse(text)
     return { ...entry, mods: files.map((f) => f.title), revision: revisionOf(text) }
   })
   entries.sort((a, b) => b.published.localeCompare(a.published) || a.id.localeCompare(b.id))
@@ -158,6 +201,7 @@ export async function build(root, { net = online, cache = {}, log = console.log 
   async function resolve(instance) {
     const { picks, skipped } = await choose(instance.modules.flatMap((m) => source.modules[m].mods), instance.minecraft, (mod) => find(mod, instance))
     const at = position(instance.minecraft)
+    const preset = mergePresets([...(instance.presets ?? []).map((p) => source.presets[p]), instance.preset ?? {}])
     return {
       skipped,
       manifest: {
@@ -170,7 +214,8 @@ export async function build(root, { net = online, cache = {}, log = console.log 
         loaderVersion: instance.loaderVersion ?? null,
         image: `preset:${instance.image ?? instance.images[at % instance.images.length]}`,
         published: instance.published ?? releases[at].releaseTime.slice(0, 10),
-        files: picks.map(({ mod, title, version, path, url, hash, size }) => ({ mod, title, version, path, url, ...hash, size }))
+        files: picks.map(({ mod, title, version, path, url, hash, size, source = {} }) => ({ mod, title, version, path, url, ...hash, size, ...(source.disabled && { disabled: true }) })),
+        ...(preset && { preset })
       }
     }
   }

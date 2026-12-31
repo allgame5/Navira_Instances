@@ -1,6 +1,7 @@
 {
   "loader": "fabric",
   "modules": ["base", "navira", "graphics", "performance"],
+  "presets": ["standard"],
   "subtitle": {
     "de": "NaviraSOCIALS, NaviraMENUS, Shader und viele FPS-Mods.",
     "en": "NaviraSOCIALS, NaviraMENUS, shaders and many FPS mods."

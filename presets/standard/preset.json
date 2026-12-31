@@ -1,0 +1,8 @@
+{
+  "options": {
+    "enableVsync": "false",
+    "maxFps": "260",
+    "renderDistance": "10",
+    "simulationDistance": "8"
+  }
+}

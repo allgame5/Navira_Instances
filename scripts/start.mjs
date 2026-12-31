@@ -73,7 +73,7 @@ await makeWorld(manifest.minecraft, installation.javaPath)
 writeFileSync(join(gameDir, 'options.txt'), 'preferredGraphicsBackend:"opengl"\nonboardAccessibility:false\nnarrator:0\nrenderDistance:4\nsimulationDistance:5\nmaxFps:30\ntutorialStep:none\npauseOnLostFocus:false\n')
 
 const { jvm, mainClass, game } = buildCommand(installation, { name: 'Navira', uuid: '0'.repeat(32), accessToken: '0', xuid: '0', clientId: '0' },
-  { gameDir, ramMb: 3072, jvmArgs: '-Drenderpearl.vulkan.allowcpudevice=true', width: 1280, height: 720, fullscreen: false })
+  { gameDir, ramMb: 3072, jvmArgs: `-Drenderpearl.vulkan.allowcpudevice=true ${manifest.preset?.jvmArgs ?? ''}`, width: 1280, height: 720, fullscreen: false })
 const client = run(installation.javaPath, [...jvm, mainClass, ...game, '--quickPlaySingleplayer', 'test'], gameDir, { until: /joined the game/, within: minutes(8) })
 try {
   await client.seen

@@ -6,6 +6,7 @@ Die Instanzen für den [Navira Launcher](https://github.com/allgame5/Navira). De
 | Ordner | Inhalt |
 | --- | --- |
 | `modules/` | Bausteine: je Datei eine Gruppe von Mods |
+| `presets/` | Voreinstellungen: Grafik, Tasten, Speicher und Einstellungen der Mods |
 | `instances/` | je Datei eine Instanz, setzt Bausteine zusammen |
 | `defaults.json` | gilt für jede Instanz, die nichts anderes angibt |
 | `dist/` | fertiger Katalog für den Launcher, **wird erzeugt, nicht von Hand ändern** |
@@ -44,9 +45,38 @@ In einen Baustein eintragen:
 - `github` und `file`: Datei aus dem neuesten Release, nur aus Repositories von `allgame5`.
 - `from` und `to`: erste und letzte Minecraft-Version, für die die Mod passt. Bei einem neuen Minecraft `to` anheben.
 - `skip`: Liste von Minecraft-Versionen, in denen die Mod wegbleibt, etwa weil sie dort abstürzt.
+- `disabled`: Liegt bei, ist am Anfang aber ausgeschaltet. Einschalten geht im Launcher unter Browse → Installiert.
 - `required`: Ohne diese Mod wird die Instanz nicht angeboten.
 
 Weiter oben steht, was wichtiger ist: Vertragen sich zwei Mods nicht, bleibt die untere weg.
+
+## Voreinstellungen
+
+Jeder Ordner in `presets/` ist ein Satz Voreinstellungen. `standard` gilt für jede Instanz (steht in `defaults.json`).
+
+```
+presets/standard/
+  preset.json      Speicher, Java und die Einstellungen von Minecraft
+  config/          Einstellungen der Mods, so wie sie im Ordner config der Instanz liegen
+```
+
+```json
+{
+  "ramMb": 4096,
+  "jvmArgs": "-XX:+UseZGC",
+  "options": { "renderDistance": "12", "fov": "0.5", "key_key.sprint": "key.keyboard.r" }
+}
+```
+
+- Alles darin ist freiwillig. Die Namen in `options` sind die aus der `options.txt` von Minecraft.
+- **So geht es am einfachsten:** Im Launcher eine Instanz starten, alles einstellen, beenden, den Ordner öffnen und die Zeilen aus
+  `options.txt` und die Dateien aus `config/` hierher übernehmen. Nur eintragen, was vom Standard abweichen soll.
+- Mehrere Sätze für eine Instanz: `"presets": ["standard", "pvp"]`, der spätere gewinnt. Einzelne Werte gehen auch direkt in der Datei
+  der Instanz: `"preset": { "ramMb": 6144 }`.
+
+Voreinstellungen gelten nur am Anfang: Speicher und Java beim Installieren, `options` beim ersten Start. Hat jemand im Launcher schon
+gemeinsame Minecraft-Einstellungen, gehen diese vor. Dateien aus `config/` kommen auch bei installierten Instanzen an, aber nur, solange
+weder der Spieler noch die Mod sie geändert hat. Auf PCs mit wenig Speicher nimmt der Launcher weniger als `ramMb`.
 
 ## Eine Instanz ändern oder hinzufügen
 
@@ -63,6 +93,6 @@ Der Dateiname ist die Kennung und darf sich später nicht ändern. Nötig ist nu
 ```
 
 Bilder: `campfire`, `bridge`, `city`, `camp`, `coral`, `bamboo`, `autumn`, `dropper`. Weitere Angaben: `loader`,
-`loaderVersion`, `published`.
+`loaderVersion`, `published`, `presets`, `preset`.
 
 Prüfen vor dem Hochladen: `node --test && node scripts/build.mjs --check`

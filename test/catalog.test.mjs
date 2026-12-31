@@ -89,3 +89,33 @@ test('ein durchgefallener Stand geht zurück und wird nicht noch einmal versucht
   await run()
   assert.equal(dist('navira-1.21').files[0].path, 'mods/api-3.jar')
 })
+
+test('Voreinstellungen: spätere gewinnen, ausgeschaltete Mods sind markiert', async () => {
+  const { root, run, dist, write } = setup()
+  for (const dir of ['presets/standard/config/a', 'presets/pvp']) mkdirSync(join(root, dir), { recursive: true })
+  write('defaults.json', { loader: 'fabric', modules: ['base', 'navira'], presets: ['standard'], subtitle: { de: 'a', en: 'b' }, images: ['x'] })
+  write('modules/navira.json', { mods: [{ github: 'allgame5/M', file: 'M.jar', disabled: true }] })
+  write('presets/standard/preset.json', { ramMb: 4096, options: { fov: '0.0', maxFps: 260 } })
+  writeFileSync(join(root, 'presets/standard/config/a/b.toml'), 'x = 1')
+  write('presets/pvp/preset.json', { options: { fov: '1.0' } })
+  write('instances/pvp.json', { minecraft: '1.21', presets: ['standard', 'pvp'], preset: { ramMb: 6144 } })
+  const index = await run()
+  assert.deepEqual(dist('pvp').preset, { ramMb: 6144, options: { fov: '1.0', maxFps: '260' }, files: [{ path: 'config/a/b.toml', text: 'x = 1' }] })
+  assert.equal(dist('navira-1.21.1').preset.ramMb, 4096)
+  assert.deepEqual(dist('pvp').files.map((f) => f.disabled), [undefined, true])
+  assert.equal('preset' in index[0], false)
+})
+
+test('Voreinstellungen: Fehler fallen vor dem Veröffentlichen auf', () => {
+  const { root, write } = setup()
+  mkdirSync(join(root, 'presets/a/config'), { recursive: true })
+  const check = (preset) => { write('instances/a.json', { minecraft: '1.21', presets: ['a'] }); write('presets/a/preset.json', preset); return () => readSource(root) }
+  assert.doesNotThrow(check({}))
+  assert.throws(check({ ram: 4096 }), /unbekannte Angabe/)
+  assert.throws(check({ jvmArgs: '-Xmx4G' }), /ramMb/)
+  assert.throws(check({ ramMb: 4 }), /1024/)
+  writeFileSync(join(root, 'presets/a/config/x.exe'), '')
+  assert.throws(check({}), /nimmt der Launcher nicht an/)
+  write('instances/a.json', { minecraft: '1.21', presets: ['fehlt'] })
+  assert.throws(() => readSource(root), /fehlt gibt es nicht/)
+})
