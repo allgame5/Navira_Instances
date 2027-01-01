@@ -90,6 +90,26 @@ test('ein durchgefallener Stand geht zurück und wird nicht noch einmal versucht
   assert.equal(dist('navira-1.21').files[0].path, 'mods/api-3.jar')
 })
 
+test('Pakete liegen im richtigen Ordner und behalten ihren Namen, „without“ lässt Mods weg', async () => {
+  const { run, dist, root, write } = setup()
+  mkdirSync(join(root, 'packs'))
+  writeFileSync(join(root, 'packs/eigen.zip'), 'zip')
+  write('modules/looks.json', { mods: [
+    { modrinth: 'glanz', type: 'shader', as: 'Glanz.zip' }, { local: 'packs/eigen.zip', type: 'resourcepack', as: 'Mein Paket.zip' }, { modrinth: 'weg' }
+  ] })
+  write('instances/schoen.json', { minecraft: '1.21', modules: ['looks'], without: ['weg'] })
+  await run()
+  const files = dist('schoen').files
+  assert.deepEqual(files.map((f) => f.path), ['shaderpacks/Glanz.zip', 'resourcepacks/Mein Paket.zip'])
+  assert.match(files[1].url, /^https:\/\/github\.com\/allgame5\/Navira_Instances\/raw\/[\w./-]+\/packs\/eigen\.zip$/)
+  assert.equal(files[1].size, 3)
+  write('instances/schoen.json', { minecraft: '1.21', modules: ['looks'], without: ['tippfehler'] })
+  assert.throws(() => readSource(root), /tippfehler/)
+  write('instances/schoen.json', { minecraft: '1.21', modules: ['looks'] })
+  write('modules/looks.json', { mods: [{ modrinth: 'glanz', type: 'shader' }] })
+  assert.throws(() => readSource(root), /ungültige Mod/)
+})
+
 test('Voreinstellungen: spätere gewinnen, ausgeschaltete Mods sind markiert', async () => {
   const { root, run, dist, write } = setup()
   for (const dir of ['presets/standard/config/a', 'presets/pvp']) mkdirSync(join(root, dir), { recursive: true })

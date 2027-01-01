@@ -1,0 +1,5 @@
+_version = 6
+
+[client.advanced.autoUpdater]
+	# Updates kommen mit der Instanz.
+	enableAutoUpdater = false

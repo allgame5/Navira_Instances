@@ -1,0 +1,10 @@
+{
+  "ramMb": 8192,
+  "options": {
+    "renderDistance": "12",
+    "simulationDistance": "8",
+    "mipmapLevels": "4",
+    "biomeBlendRadius": "5",
+    "resourcePacks": "[\"vanilla\",\"file/Enhanced Audio.zip\",\"file/ModernArch.zip\",\"file/Navira Texturen.zip\",\"file/Fresh Animations.zip\"]"
+  }
+}

@@ -80,7 +80,7 @@ export async function choose(mods, minecraft, candidates) {
   for (const mod of mods) {
     const reason = await add(mod)
     if (!reason) continue
-    const name = mod.modrinth ?? mod.github
+    const name = mod.modrinth ?? mod.github ?? mod.local
     if (mod.required) throw new Error(`${name}: ${reason}`)
     skipped.push({ name, reason })
   }

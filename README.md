@@ -7,6 +7,7 @@ Die Instanzen für den [Navira Launcher](https://github.com/allgame5/Navira). De
 | --- | --- |
 | `modules/` | Bausteine: je Datei eine Gruppe von Mods |
 | `presets/` | Voreinstellungen: Grafik, Tasten, Speicher und Einstellungen der Mods |
+| `packs/` | eigene kleine Ressourcenpakete |
 | `instances/` | je Datei eine Instanz, setzt Bausteine zusammen |
 | `defaults.json` | gilt für jede Instanz, die nichts anderes angibt |
 | `dist/` | fertiger Katalog für den Launcher, **wird erzeugt, nicht von Hand ändern** |
@@ -18,6 +19,8 @@ Die Instanzen für den [Navira Launcher](https://github.com/allgame5/Navira). De
 | `base.json` | Fabric API |
 | `navira.json` | NaviraCORE (Pflicht), NaviraSOCIALS, NaviraMENUS, Navira Client |
 | `graphics.json` | Sodium, Iris für Shader und Sodium Extra. Steht vorne, damit andere Mods kein Sodium erzwingen, das Iris nicht kennt |
+| `world.json` | neue Landschaften, Biome, Dörfer und Bauwerke. Nur für Navira Realismus |
+| `realism.json` | Shader, 128x-Texturen, Fernsicht, Physik, Animationen und Klang. Nur für Navira Realismus |
 | `performance.json` | alles andere für mehr FPS und weniger RAM |
 
 Welche Mod in welcher Version in welcher Instanz steckt und warum eine fehlt, steht in [`dist/MODS.md`](dist/MODS.md).
@@ -43,6 +46,9 @@ In einen Baustein eintragen:
 
 - `modrinth`: Name aus der Adresse der Projektseite. Abhängigkeiten kommen von selbst dazu.
 - `github` und `file`: Datei aus dem neuesten Release, nur aus Repositories von `allgame5`.
+- `type`: `resourcepack` oder `shader`, wenn es keine Mod ist. Dazu gehört `as`, der Dateiname im Spiel. Er bleibt bei Updates gleich,
+  damit die Auswahl in `resourcePacks` und `iris.properties` weiter stimmt.
+- `local`: eigenes Paket aus `packs/` statt einer Datei von Modrinth.
 - `from` und `to`: erste und letzte Minecraft-Version, für die die Mod passt. Bei einem neuen Minecraft `to` anheben.
 - `skip`: Liste von Minecraft-Versionen, in denen die Mod wegbleibt, etwa weil sie dort abstürzt.
 - `disabled`: Liegt bei, ist am Anfang aber ausgeschaltet. Einschalten geht im Launcher unter Browse → Installiert.
@@ -92,7 +98,22 @@ Der Dateiname ist die Kennung und darf sich später nicht ändern. Nötig ist nu
 }
 ```
 
+`"without": ["name"]` lässt einzelne Mods aus den Bausteinen weg.
+
 Bilder: `campfire`, `bridge`, `city`, `camp`, `coral`, `bamboo`, `autumn`, `dropper`. Weitere Angaben: `loader`,
 `loaderVersion`, `published`, `presets`, `preset`.
+
+## Navira Realismus
+
+`navira-realism` ist für Bilder gemacht, nicht für FPS. Sie steht auf Minecraft 26.3, weil dort alles zusammenpasst.
+
+- **Shader:** Photon ist an. Complementary Unbound und Bliss liegen bei, umschalten geht im Spiel unter Optionen → Grafik → Shader Packs.
+  Auf einem Mac läuft Photon nicht, dort Complementary Unbound nehmen.
+- **Texturen:** ModernArch in 128x mit Tiefenwirkung, dazu Fresh Animations für Tiere und Monster und Enhanced Audio.
+  `packs/navira-texturen.zip` ersetzt eine 1×1 große Glas-Textur, die sonst die Mipmaps aller Blöcke abschaltet.
+- **Welt:** Tectonic, Terralith, Geophilic und mehrere Mods für Bauwerke. Sie wirken nur in **neuen** Welten und Gebieten.
+- **Fernsicht:** Distant Horizons berechnet die Ferne nach und nach, am Anfang dauert das einige Minuten.
+- **Minecraft-Version wechseln:** `minecraft` in `instances/navira-realism.json` ändern, sobald es Photon, ModernArch, Tectonic, Terralith und
+  Distant Horizons dafür gibt. Fehlt etwas davon, behält der Katalog den letzten Stand. Alte Welten vorher sichern.
 
 Prüfen vor dem Hochladen: `node --test && node scripts/build.mjs --check`

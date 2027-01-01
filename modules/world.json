@@ -1,0 +1,15 @@
+{
+  "mods": [
+    { "modrinth": "lithostitched", "required": true },
+    { "modrinth": "tectonic", "required": true },
+    { "modrinth": "terralith", "required": true },
+    { "modrinth": "geophilic" },
+    { "modrinth": "nullscape" },
+    { "modrinth": "ct-overhaul-village" },
+    { "modrinth": "dungeons-and-taverns" },
+    { "modrinth": "structory" },
+    { "modrinth": "structory-towers" },
+    { "modrinth": "towns-and-towers" },
+    { "modrinth": "yeetus-experimentus" }
+  ]
+}

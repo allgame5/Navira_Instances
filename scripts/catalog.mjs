@@ -9,6 +9,8 @@ const MANIFEST = 'https://piston-meta.mojang.com/mc/game/version_manifest_v2.jso
 const MODRINTH = 'https://api.modrinth.com/v2'
 const LOADERS = ['fabric', 'quilt', 'forge', 'neoforge']
 const OWNER = 'allgame5/'
+/** Was neben Mods in eine Instanz kann. loader: so heißt es bei Modrinth */
+const PACKS = { resourcepack: { folder: 'resourcepacks', loader: 'minecraft' }, shader: { folder: 'shaderpacks', loader: 'iris' } }
 /** So viele Versionen einer Mod werden höchstens probiert. */
 const OPTIONS = 8
 
@@ -86,8 +88,9 @@ export function readSource(root) {
   for (const [name, { mods }] of Object.entries(modules)) {
     if (!Array.isArray(mods)) throw new Error(`modules/${name}.json: „mods“ fehlt`)
     for (const mod of mods) {
-      const valid = /^[\w-]+$/.test(mod.modrinth ?? '') || (mod.github?.startsWith(OWNER) && /^[\w.+-]+\.jar$/.test(mod.file ?? ''))
-      if (!valid || !Array.isArray(mod.skip ?? [])) throw new Error(`modules/${name}.json: ungültige Mod ${JSON.stringify(mod)}`)
+      const valid = /^[\w-]+$/.test(mod.modrinth ?? '') || (mod.local && /^packs\/[\w.-]+\.zip$/.test(mod.local) && existsSync(join(root, mod.local))) || (mod.github?.startsWith(OWNER) && /^[\w.+-]+\.jar$/.test(mod.file ?? ''))
+      const pack = !mod.type || (PACKS[mod.type] && (mod.modrinth || mod.local) && /^[\w +-]+\.zip$/.test(mod.as ?? ''))
+      if (!valid || !pack || !Array.isArray(mod.skip ?? [])) throw new Error(`modules/${name}.json: ungültige Mod ${JSON.stringify(mod)}`)
     }
   }
   const instances = names(join(root, 'instances')).map((id) => {
@@ -97,6 +100,7 @@ export function readSource(root) {
     if (!instance.minecraft) fail('„minecraft“ fehlt')
     if (!LOADERS.includes(instance.loader)) fail(`unbekannter Loader ${instance.loader}`)
     for (const m of instance.modules) if (!modules[m]) fail(`Baustein ${m} gibt es nicht`)
+    for (const w of instance.without ?? []) if (!instance.modules.some((m) => modules[m].mods.some((mod) => mod.modrinth === w))) fail(`„without“: ${w} steckt in keinem Baustein`)
     for (const p of instance.presets ?? []) if (!existsSync(join(root, 'presets', p))) fail(`Voreinstellung ${p} gibt es nicht`)
     if (instance.preset) checkPreset(`instances/${id}.json`, instance.preset)
     if (!instance.subtitle?.de || !instance.subtitle?.en) fail('„subtitle“ braucht de und en')
@@ -107,7 +111,7 @@ export function readSource(root) {
 }
 
 /** Sucht die Dateien einer Mod. Beschreibungen aus den Jars merkt sich cache, damit sie nur einmal geladen werden. */
-function finder(net, position, cache) {
+function finder(net, position, cache, root) {
   const pending = new Map()
   const once = (key, load) => pending.get(key) ?? pending.set(key, load()).get(key)
 
@@ -124,8 +128,20 @@ function finder(net, position, cache) {
     }]
   }
 
+  /** Eigene Pakete aus packs/, der Launcher lädt sie direkt aus diesem Repository. */
+  function fromHere(mod) {
+    const data = readFileSync(join(root, mod.local))
+    return [{
+      mod: `${OWNER}Navira_Instances/${mod.local}`, title: mod.as.slice(0, -4), version: '1', path: `${PACKS[mod.type].folder}/${mod.as}`,
+      url: `https://github.com/${OWNER}Navira_Instances/raw/${process.env.GITHUB_REF_NAME ?? 'main'}/${mod.local}`,
+      hash: { sha256: createHash('sha256').update(data).digest('hex') }, size: data.length, needs: [], incompatible: []
+    }]
+  }
+
   async function fromModrinth(mod, minecraft, loader) {
     const id = mod.modrinth
+    const pack = PACKS[mod.type]
+    if (pack) loader = pack.loader
     const project = await once(`project ${id}`, () => net.json(`${MODRINTH}/project/${id}`))
     const query = new URLSearchParams({ loaders: JSON.stringify([loader]), include_changelog: 'false' })
     const versions = await once(`versions ${project.id} ${loader}`, () => net.json(`${MODRINTH}/project/${project.id}/version?${query}`))
@@ -136,8 +152,8 @@ function finder(net, position, cache) {
     return order.map((v) => {
       const file = v.files.find((f) => f.primary) ?? v.files[0]
       return {
-        mod: project.id, title: project.title, version: v.version_number, path: `mods/${file.filename}`, url: file.url,
-        hash: { sha1: file.hashes.sha1 }, size: file.size, needs: related(v, 'required'), incompatible: related(v, 'incompatible')
+        mod: project.id, title: project.title, version: v.version_number, path: pack ? `${pack.folder}/${mod.as}` : `mods/${file.filename}`, url: file.url,
+        hash: { sha1: file.hashes.sha1 }, size: file.size, needs: pack ? [] : related(v, 'required'), incompatible: pack ? [] : related(v, 'incompatible')
       }
     })
   }
@@ -145,8 +161,8 @@ function finder(net, position, cache) {
   return async (mod, { minecraft, loader }) => {
     const at = position(minecraft)
     if ((mod.from && at < position(mod.from)) || (mod.to && at > position(mod.to)) || mod.skip?.includes(minecraft)) return []
-    const files = await (mod.github ? fromGithub(mod) : fromModrinth(mod, minecraft, loader))
-    const described = await Promise.all(files.map(async (f) => ({ ...f, source: mod, meta: await metaOf(Object.values(f.hash)[0], f.url) })))
+    const files = await (mod.local ? fromHere(mod) : mod.github ? fromGithub(mod) : fromModrinth(mod, minecraft, loader))
+    const described = await Promise.all(files.map(async (f) => ({ ...f, source: mod, meta: mod.type ? { contains: {}, depends: {}, breaks: {} } : await metaOf(Object.values(f.hash)[0], f.url) })))
     return described.filter((f) => !f.meta.none)
   }
 }
@@ -195,11 +211,11 @@ export async function build(root, { net = online, cache = {}, log = console.log 
     if (!order.has(version)) throw new Error(`Minecraft ${version} gibt es nicht`)
     return order.get(version)
   }
-  const find = finder(net, position, cache)
+  const find = finder(net, position, cache, root)
   const notes = []
 
   async function resolve(instance) {
-    const { picks, skipped } = await choose(instance.modules.flatMap((m) => source.modules[m].mods), instance.minecraft, (mod) => find(mod, instance))
+    const { picks, skipped } = await choose(instance.modules.flatMap((m) => source.modules[m].mods).filter((mod) => !instance.without?.includes(mod.modrinth)), instance.minecraft, (mod) => find(mod, instance))
     const at = position(instance.minecraft)
     const preset = mergePresets([...(instance.presets ?? []).map((p) => source.presets[p]), instance.preset ?? {}])
     return {
@@ -231,7 +247,7 @@ export async function build(root, { net = online, cache = {}, log = console.log 
     try {
       const result = await resolve(instance)
       const text = print(result.manifest)
-      notes.push({ minecraft: instance.minecraft, id: instance.id, files: result.manifest.files, skipped: result.skipped })
+      notes.push({ name: result.manifest.name, minecraft: instance.minecraft, id: instance.id, files: result.manifest.files, skipped: result.skipped })
       // Dieser Stand ist im Starttest schon einmal durchgefallen.
       if (rejected[instance.id] === revisionOf(text)) continue
       if (existsSync(file) && readFileSync(file, 'utf8') === text) continue
@@ -268,7 +284,7 @@ export function reject(root, ids, previous) {
 export function overview(notes) {
   const lines = ['# Mods je Instanz', '', 'Wird automatisch erzeugt.', '']
   for (const n of [...notes].reverse()) {
-    lines.push(`## Minecraft ${n.minecraft}`, '', n.files.map((f) => `${f.title} (${f.version})`).join(', '), '')
+    lines.push(n.name === `Navira ${n.minecraft}` ? `## Minecraft ${n.minecraft}` : `## ${n.name} (Minecraft ${n.minecraft})`, '', n.files.map((f) => `${f.title} (${f.version})`).join(', '), '')
     if (n.skipped.length) lines.push('Nicht dabei:', '', ...n.skipped.map((s) => `- ${s.name}: ${s.reason}`), '')
   }
   return lines.join('\n')

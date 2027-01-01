@@ -1,0 +1,13 @@
+{
+  "minecraft": "26.3",
+  "name": "Navira Realismus",
+  "subtitle": {
+    "de": "So echt wie möglich: Shader, 128x-Texturen, neue Landschaften und Sicht bis zum Horizont. Für starke PCs.",
+    "en": "As real as it gets: shaders, 128x textures, new landscapes and views to the horizon. For powerful PCs."
+  },
+  "modules": ["base", "navira", "graphics", "world", "realism", "performance"],
+  "without": ["better-block-entities"],
+  "presets": ["standard", "realism"],
+  "image": "autumn",
+  "published": "2027-01-01"
+}

@@ -1,0 +1,31 @@
+{
+  "mods": [
+    { "modrinth": "distanthorizons", "required": true },
+    { "modrinth": "photon-shader", "type": "shader", "as": "Photon.zip", "required": true },
+    { "modrinth": "complementary-unbound", "type": "shader", "as": "Complementary Unbound.zip", "required": true },
+    { "modrinth": "bliss-shader", "type": "shader", "as": "Bliss.zip" },
+    { "modrinth": "modernarch", "type": "resourcepack", "as": "ModernArch.zip", "required": true },
+    { "local": "packs/navira-texturen.zip", "type": "resourcepack", "as": "Navira Texturen.zip" },
+    { "modrinth": "fresh-animations", "type": "resourcepack", "as": "Fresh Animations.zip" },
+    { "modrinth": "enhanced-audio", "type": "resourcepack", "as": "Enhanced Audio.zip" },
+    { "modrinth": "continuity", "required": true },
+    { "modrinth": "entity-model-features" },
+    { "modrinth": "entitytexturefeatures" },
+    { "modrinth": "physicsmod" },
+    { "modrinth": "lambdynamiclights" },
+    { "modrinth": "3dskinlayers" },
+    { "modrinth": "not-enough-animations" },
+    { "modrinth": "first-person-model" },
+    { "modrinth": "fallingleaves" },
+    { "modrinth": "particle-rain" },
+    { "modrinth": "wakes" },
+    { "modrinth": "visuality" },
+    { "modrinth": "subtle-effects" },
+    { "modrinth": "make_bubbles_pop" },
+    { "modrinth": "cave-dust" },
+    { "modrinth": "cameraoverhaul" },
+    { "modrinth": "sound-physics-remastered" },
+    { "modrinth": "ambientsounds" },
+    { "modrinth": "presence-footsteps" }
+  ]
+}
