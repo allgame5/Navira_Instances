@@ -48,7 +48,7 @@
         "Raise Sound Limit Simplified",
         "Fast IP Ping"
       ],
-      "revision": "9cefdd003b13b78ba93a2308d54d45c3557d609e415f4c2ea9ab908670ebc3c8"
+      "revision": "f50f1df96db936f1234df482babe04dd97b5e298a8a3cd22611c4a9222576fba"
     },
     {
       "id": "navira-26.4",
@@ -98,7 +98,7 @@
         "Raise Sound Limit Simplified",
         "Fast IP Ping"
       ],
-      "revision": "8772ef4d599911a5908fdb37af19607d1187b499aff293f7b205515d4dce8706"
+      "revision": "c7db40dd9f83a15366ba106b0905fe7bd5520b4e08448658654e90a172661735"
     },
     {
       "id": "navira-26.3",
@@ -149,7 +149,7 @@
         "Raise Sound Limit Simplified",
         "Fast IP Ping"
       ],
-      "revision": "66ee9d1f45849f782d44d6a892730ad817f4a065b9e20d6a74059ba6a4ba12d9"
+      "revision": "9028c696dc22449a292dbe1ac0e3e67757f9c48555f7ceba592e00784a46c257"
     },
     {
       "id": "navira-26.2",
@@ -200,7 +200,7 @@
         "Raise Sound Limit Simplified",
         "Fast IP Ping"
       ],
-      "revision": "86ee0fd87aed8480db6dffdaa5baf03bcb290b2ddf5fa50b3237ffc9dc68e348"
+      "revision": "e05f7ea3224702d5266c2d201246bc076f16b689a1d592115fdd9c38ee65e08b"
     },
     {
       "id": "navira-26.1.2",
@@ -240,8 +240,8 @@
         "Alternate Current",
         "FastQuit",
         "Particle Core",
-        "Fabric Language Kotlin",
         "Fzzy Config",
+        "Fabric Language Kotlin",
         "Ixeris",
         "Ksyxis",
         "Structure Layout Optimizer",
@@ -251,7 +251,7 @@
         "Raise Sound Limit Simplified",
         "Fast IP Ping"
       ],
-      "revision": "b9201a967ddf722d7888c3a4a3f9678e14635ec497bf5160cb1c0c67bfc0442a"
+      "revision": "7ef00dac2fb460c002635b730cf4115c8e5e5f43446d54454853c4a118b0e6c8"
     },
     {
       "id": "navira-26.1.1",
@@ -291,8 +291,8 @@
         "Alternate Current",
         "FastQuit",
         "Particle Core",
-        "Fabric Language Kotlin",
         "Fzzy Config",
+        "Fabric Language Kotlin",
         "Ixeris",
         "Ksyxis",
         "Structure Layout Optimizer",
@@ -302,7 +302,7 @@
         "Raise Sound Limit Simplified",
         "Fast IP Ping"
       ],
-      "revision": "ac819ac3fa8ac407d0477815d1948aa7e1bf4cf0cda377c26792193293a20308"
+      "revision": "ed858d0266e2570ce12537caab05f6891f5f29b3dae04386d7c6689e3374d1b4"
     },
     {
       "id": "navira-26.1",
@@ -342,8 +342,8 @@
         "Alternate Current",
         "FastQuit",
         "Particle Core",
-        "Fabric Language Kotlin",
         "Fzzy Config",
+        "Fabric Language Kotlin",
         "Ixeris",
         "Ksyxis",
         "Structure Layout Optimizer",
@@ -353,7 +353,7 @@
         "Raise Sound Limit Simplified",
         "Fast IP Ping"
       ],
-      "revision": "50c5e9fab56a5b52e5e538db47aa20378ffee921900888eb73e685ca67b57e0d"
+      "revision": "223408b9deb04713dbc6b6f59eb794e10afc5fcf09ae8bada28743e6b6f2d92f"
     },
     {
       "id": "navira-1.21.11",
@@ -405,7 +405,7 @@
         "Raise Sound Limit Simplified",
         "Fast IP Ping"
       ],
-      "revision": "2130d31e7b844918ec57f999290f750d93ce470b40c59918ed775edfe6390e71"
+      "revision": "571fb9c40afe2c8bbfa37fe64228cd78f9c06341431b579f97137f0619d9c359"
     },
     {
       "id": "navira-1.21.10",
@@ -446,8 +446,8 @@
         "Alternate Current",
         "FastQuit",
         "Particle Core",
-        "Fabric Language Kotlin",
         "Fzzy Config",
+        "Fabric Language Kotlin",
         "Ixeris",
         "Ksyxis",
         "Structure Layout Optimizer",
@@ -457,7 +457,7 @@
         "Raise Sound Limit Simplified",
         "Fast IP Ping"
       ],
-      "revision": "6179a395b6c50ff89c4dbea83c5ab3ed930b70caca1755e180df2d39309c16de"
+      "revision": "75a7781645a993785bc82b74004d092ded81ed60a6014f843bb59222d0510b2b"
     },
     {
       "id": "navira-1.21.9",
@@ -497,8 +497,8 @@
         "Alternate Current",
         "FastQuit",
         "Particle Core",
-        "Fabric Language Kotlin",
         "Fzzy Config",
+        "Fabric Language Kotlin",
         "Ixeris",
         "Ksyxis",
         "Structure Layout Optimizer",
@@ -508,7 +508,7 @@
         "Raise Sound Limit Simplified",
         "Fast IP Ping"
       ],
-      "revision": "6373cc1827619667e72d6da0dfca8778c70be33d2874fca49a9aa95a27d78b90"
+      "revision": "cf4ffa1ec9c34506831832540923a1caa4bf3fa8f75b2c6d1a9dbe23a275df04"
     },
     {
       "id": "navira-1.21.8",
@@ -560,7 +560,7 @@
         "Raise Sound Limit Simplified",
         "Fast IP Ping"
       ],
-      "revision": "eea91411566180a0042fccd85e44edd9080a15bf83c7577c05aabbbcb9efd507"
+      "revision": "c1657e616ba3b6825aa73d396e65d796b498c60e0a070fd3d9d99be006a3b0e8"
     },
     {
       "id": "navira-1.21.7",
@@ -611,7 +611,7 @@
         "Raise Sound Limit Simplified",
         "Fast IP Ping"
       ],
-      "revision": "3746c4739e70f204e7d566071d6cb44ed41dc60ac00b09555a1394530bfd1afb"
+      "revision": "219063ce110bd731c205bb6ff44f279348dc2b2f6bbfc0aeab1bb86338edd358"
     },
     {
       "id": "navira-1.21.6",
@@ -662,7 +662,7 @@
         "Raise Sound Limit Simplified",
         "Fast IP Ping"
       ],
-      "revision": "aa00d5289020a7f1bec680e4dbe1644a4409aaee592f8e7e13c0742591ca9dd5"
+      "revision": "bce88d03586a18f610b1ff7f883b9bf6b2d32c6ef69d904455120c258e33ad69"
     },
     {
       "id": "navira-1.21.5",
@@ -711,7 +711,7 @@
         "Raise Sound Limit Simplified",
         "Fast IP Ping"
       ],
-      "revision": "48e470ae7ec8a76a86e1af33339d8e04e0d5b6b4a3f4ee6280fa908740176edf"
+      "revision": "905fc3157d2cd1b4ae79fecebf30434234036963fade82a4b515d0ecaed8c6ed"
     },
     {
       "id": "navira-1.21.4",
@@ -752,8 +752,8 @@
         "Alternate Current",
         "FastQuit",
         "Particle Core",
-        "Fabric Language Kotlin",
         "Fzzy Config",
+        "Fabric Language Kotlin",
         "Ixeris",
         "Ksyxis",
         "Structure Layout Optimizer",
@@ -763,7 +763,7 @@
         "Raise Sound Limit Simplified",
         "Fast IP Ping"
       ],
-      "revision": "2f4bb574c9958db5ee6d8980376bc3224f6adf98f2716415a9503022aa51cbbc"
+      "revision": "9fa3c373fecf24cb7f8c2fa3bf5d92d369b97ef3fb05adef671e2c3959e6ff36"
     },
     {
       "id": "navira-1.21.3",
@@ -811,7 +811,7 @@
         "Raise Sound Limit Simplified",
         "Fast IP Ping"
       ],
-      "revision": "09fd926b3667891f3599eb8a8697ecb8c1807c72c59d160af56ddf36e0f2a891"
+      "revision": "33a08568a9a81afa566365eb1a661fd66dc10b0f689230ea73c20cd4ff0eb388"
     },
     {
       "id": "navira-1.21.2",
@@ -854,7 +854,7 @@
         "Raise Sound Limit Simplified",
         "Fast IP Ping"
       ],
-      "revision": "09df717d810c94bdf7d8b5ec7789e890df57b231c4ddc815244a2027020fc4f4"
+      "revision": "24ed8c90c4131e01cdcded4ed21e0f1806b4e293bf1b052ed7fcfee20b1d90f4"
     },
     {
       "id": "navira-1.21.1",
@@ -906,7 +906,7 @@
         "Raise Sound Limit Simplified",
         "Fast IP Ping"
       ],
-      "revision": "c98d55aafecc0a5bb3b63ce455626fd0cfb0082056d123bac58f4ab205b2fb64"
+      "revision": "d5896a66133c832d6d00eea430bd7047c3c825c2d8b7471cdac8d5adc08334f4"
     },
     {
       "id": "navira-1.21",
@@ -956,7 +956,7 @@
         "Raise Sound Limit Simplified",
         "Fast IP Ping"
       ],
-      "revision": "8aabfa54d34b2e17ecfb32de03821f2349160d274e4255dc1c284d7f0fcf305a"
+      "revision": "88d69f6c258a57bfe3d303ab045dd377270674e3acfbe0a8cbfae9d39ddf21e8"
     }
   ]
 }
