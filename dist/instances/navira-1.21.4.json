@@ -42,11 +42,11 @@
     {
       "mod": "allgame5/NaviraMENUS",
       "title": "NaviraMENUS",
-      "version": "v5.4.0",
+      "version": "v6.0.0",
       "path": "mods/NaviraMenus.jar",
-      "url": "https://github.com/allgame5/NaviraMENUS/releases/download/v5.4.0/NaviraMenus.jar",
-      "sha256": "91236ab93ff45562d427b698c080081c05d3e0891e47937fb6532f17f2b0d169",
-      "size": 24779274
+      "url": "https://github.com/allgame5/NaviraMENUS/releases/download/v6.0.0/NaviraMenus.jar",
+      "sha256": "31d1e615e05db7eb88ecc841f034721955ed1c5cd81bc00e256b9ab92d489cef",
+      "size": 25842882
     },
     {
       "mod": "allgame5/Navira_Client",
@@ -256,15 +256,6 @@
       "size": 147396
     },
     {
-      "mod": "Ha28R6CL",
-      "title": "Fabric Language Kotlin",
-      "version": "1.14.4+kotlin.2.5.0",
-      "path": "mods/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
-      "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
-      "sha1": "0f6486d270a42d8004139b593fee2367756a3b2b",
-      "size": 8344584
-    },
-    {
       "mod": "hYykXjDp",
       "title": "Fzzy Config",
       "version": "0.7.7+1.21.3",
@@ -272,6 +263,15 @@
       "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/xWTpuhvN/fzzy_config-0.7.7%2B1.21.3.jar",
       "sha1": "692dc9d8c04f447233e1f52fd41983799b155772",
       "size": 2388424
+    },
+    {
+      "mod": "Ha28R6CL",
+      "title": "Fabric Language Kotlin",
+      "version": "1.14.4+kotlin.2.5.0",
+      "path": "mods/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+      "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
+      "sha1": "0f6486d270a42d8004139b593fee2367756a3b2b",
+      "size": 8344584
     },
     {
       "mod": "p8RJPJIC",
@@ -344,6 +344,24 @@
       "url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/fDTNxeox/fast-ip-ping-v1.0.13-mc1.21.4-fabric.jar",
       "sha1": "92e1396db5efe9ba559a7cd37cc2ab1251e1c552",
       "size": 10198
+    },
+    {
+      "mod": "Wnxd13zP",
+      "title": "Clumps",
+      "version": "22.0.0.1",
+      "path": "mods/Clumps-fabric-1.21.4-22.0.0.1.jar",
+      "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/1ZHtT6Xo/Clumps-fabric-1.21.4-22.0.0.1.jar",
+      "sha1": "d1f522452cfa1286349525ccace065a8ec7eb940",
+      "size": 20721
+    },
+    {
+      "mod": "KuNKN7d2",
+      "title": "Noisium",
+      "version": "2.5.0+mc1.21.4",
+      "path": "mods/noisium-fabric-2.5.0+mc1.21.4.jar",
+      "url": "https://cdn.modrinth.com/data/KuNKN7d2/versions/9NHdQfkN/noisium-fabric-2.5.0%2Bmc1.21.4.jar",
+      "sha1": "4adbf542d5dd586fe8a458202bfeebd757dfd2f6",
+      "size": 216077
     }
   ],
   "preset": {

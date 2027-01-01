@@ -42,11 +42,11 @@
     {
       "mod": "allgame5/NaviraMENUS",
       "title": "NaviraMENUS",
-      "version": "v5.4.0",
+      "version": "v6.0.0",
       "path": "mods/NaviraMenus.jar",
-      "url": "https://github.com/allgame5/NaviraMENUS/releases/download/v5.4.0/NaviraMenus.jar",
-      "sha256": "91236ab93ff45562d427b698c080081c05d3e0891e47937fb6532f17f2b0d169",
-      "size": 24779274
+      "url": "https://github.com/allgame5/NaviraMENUS/releases/download/v6.0.0/NaviraMenus.jar",
+      "sha256": "31d1e615e05db7eb88ecc841f034721955ed1c5cd81bc00e256b9ab92d489cef",
+      "size": 25842882
     },
     {
       "mod": "allgame5/Navira_Client",
@@ -344,6 +344,33 @@
       "url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/dYg9oNId/fast-ip-ping-v1.0.13-mc1.21.11-fabric.jar",
       "sha1": "f5362e0dc0069a0087ac0ed966335e479f7a445a",
       "size": 10204
+    },
+    {
+      "mod": "Wnxd13zP",
+      "title": "Clumps",
+      "version": "29.0.0.1",
+      "path": "mods/Clumps-fabric-1.21.11-29.0.0.1.jar",
+      "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/OgBE8Rz4/Clumps-fabric-1.21.11-29.0.0.1.jar",
+      "sha1": "626fde9e970030cfc8cb64cd0a1abfc03d37ecc2",
+      "size": 20355
+    },
+    {
+      "mod": "GNxdLCoP",
+      "title": "Cull Leaves",
+      "version": "4.1.1.1+1.21.11-fabric",
+      "path": "mods/cullleaves-fabric-4.1.1.1+1.21.11.jar",
+      "url": "https://cdn.modrinth.com/data/GNxdLCoP/versions/yrL6pwHZ/cullleaves-fabric-4.1.1.1%2B1.21.11.jar",
+      "sha1": "1688609730252ca33c2ccfa568a82afff3871215",
+      "size": 92537
+    },
+    {
+      "mod": "codAaoxh",
+      "title": "MidnightLib",
+      "version": "1.10.1+1.21.11-fabric",
+      "path": "mods/midnightlib-fabric-1.10.1+1.21.11.jar",
+      "url": "https://cdn.modrinth.com/data/codAaoxh/versions/haUFhRWi/midnightlib-fabric-1.10.1%2B1.21.11.jar",
+      "sha1": "3b1e437e10140f8b063411504e9c466f51e3a5a4",
+      "size": 65675
     }
   ],
   "preset": {

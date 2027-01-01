@@ -42,11 +42,11 @@
     {
       "mod": "allgame5/NaviraMENUS",
       "title": "NaviraMENUS",
-      "version": "v5.4.0",
+      "version": "v6.0.0",
       "path": "mods/NaviraMenus.jar",
-      "url": "https://github.com/allgame5/NaviraMENUS/releases/download/v5.4.0/NaviraMenus.jar",
-      "sha256": "91236ab93ff45562d427b698c080081c05d3e0891e47937fb6532f17f2b0d169",
-      "size": 24779274
+      "url": "https://github.com/allgame5/NaviraMENUS/releases/download/v6.0.0/NaviraMenus.jar",
+      "sha256": "31d1e615e05db7eb88ecc841f034721955ed1c5cd81bc00e256b9ab92d489cef",
+      "size": 25842882
     },
     {
       "mod": "allgame5/Navira_Client",
@@ -344,6 +344,42 @@
       "url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/2mnTqHwL/fast-ip-ping-v1.0.13-mc1.21.1-fabric.jar",
       "sha1": "e844b5bdd684a95080cc7037542cb2f7e2a4da4c",
       "size": 10203
+    },
+    {
+      "mod": "Wnxd13zP",
+      "title": "Clumps",
+      "version": "19.0.0.1",
+      "path": "mods/Clumps-fabric-1.21.1-19.0.0.1.jar",
+      "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/3ene3W1l/Clumps-fabric-1.21.1-19.0.0.1.jar",
+      "sha1": "14628ba309d876cfefc4cef864a66ef12812066c",
+      "size": 20723
+    },
+    {
+      "mod": "GNxdLCoP",
+      "title": "Cull Leaves",
+      "version": "4.1.1+1.21.1-fabric",
+      "path": "mods/cullleaves-fabric-4.1.1+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/GNxdLCoP/versions/b3VxU7eO/cullleaves-fabric-4.1.1%2B1.21.1.jar",
+      "sha1": "e1f494684b6ee9d3c8e50a34002c32331b3ffd0a",
+      "size": 92108
+    },
+    {
+      "mod": "codAaoxh",
+      "title": "MidnightLib",
+      "version": "1.10.1+1.21.1-fabric",
+      "path": "mods/midnightlib-fabric-1.10.1+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/codAaoxh/versions/JMnltNRl/midnightlib-fabric-1.10.1%2B1.21.1.jar",
+      "sha1": "8764f881e06048b6d7144cc771500d174ce3e071",
+      "size": 64742
+    },
+    {
+      "mod": "KuNKN7d2",
+      "title": "Noisium",
+      "version": "2.3.0+mc1.21-1.21.1",
+      "path": "mods/noisium-fabric-2.3.0+mc1.21-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/KuNKN7d2/versions/4sGQgiu2/noisium-fabric-2.3.0%2Bmc1.21-1.21.1.jar",
+      "sha1": "642a672cfc60ff1e1262a39d7e160b1381c5120c",
+      "size": 216183
     }
   ],
   "preset": {

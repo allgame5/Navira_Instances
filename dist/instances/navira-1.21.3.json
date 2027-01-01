@@ -42,11 +42,11 @@
     {
       "mod": "allgame5/NaviraMENUS",
       "title": "NaviraMENUS",
-      "version": "v5.4.0",
+      "version": "v6.0.0",
       "path": "mods/NaviraMenus.jar",
-      "url": "https://github.com/allgame5/NaviraMENUS/releases/download/v5.4.0/NaviraMenus.jar",
-      "sha256": "91236ab93ff45562d427b698c080081c05d3e0891e47937fb6532f17f2b0d169",
-      "size": 24779274
+      "url": "https://github.com/allgame5/NaviraMENUS/releases/download/v6.0.0/NaviraMenus.jar",
+      "sha256": "31d1e615e05db7eb88ecc841f034721955ed1c5cd81bc00e256b9ab92d489cef",
+      "size": 25842882
     },
     {
       "mod": "allgame5/Navira_Client",
@@ -308,6 +308,33 @@
       "url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/DOKifoyr/fast-ip-ping-v1.0.13-mc1.21.3-fabric.jar",
       "sha1": "317a5b09743188c1b04a214823565c992117ab23",
       "size": 10204
+    },
+    {
+      "mod": "Wnxd13zP",
+      "title": "Clumps",
+      "version": "21.0.0.2",
+      "path": "mods/Clumps-fabric-1.21.3-21.0.0.2.jar",
+      "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/pnjn9POx/Clumps-fabric-1.21.3-21.0.0.2.jar",
+      "sha1": "0bd54a0c2d93d0925b61fe9c965bf027a85e97be",
+      "size": 20723
+    },
+    {
+      "mod": "GNxdLCoP",
+      "title": "Cull Leaves",
+      "version": "3.4.0-fabric",
+      "path": "mods/cullleaves-fabric-3.4.0.jar",
+      "url": "https://cdn.modrinth.com/data/GNxdLCoP/versions/JnCn3KSm/cullleaves-fabric-3.4.0.jar",
+      "sha1": "e80558a23a573f820375abffece181febd3e7509",
+      "size": 75285
+    },
+    {
+      "mod": "KuNKN7d2",
+      "title": "Noisium",
+      "version": "2.4.0+mc1.21.2-1.21.3",
+      "path": "mods/noisium-fabric-2.4.0+mc1.21.2-1.21.3.jar",
+      "url": "https://cdn.modrinth.com/data/KuNKN7d2/versions/M4c8aGZ4/noisium-fabric-2.4.0%2Bmc1.21.2-1.21.3.jar",
+      "sha1": "3d2a8356a632e1884c5e7b8fa7151032a2c36afe",
+      "size": 216105
     }
   ],
   "preset": {
