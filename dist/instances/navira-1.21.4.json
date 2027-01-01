@@ -256,15 +256,6 @@
       "size": 147396
     },
     {
-      "mod": "hYykXjDp",
-      "title": "Fzzy Config",
-      "version": "0.7.7+1.21.3",
-      "path": "mods/fzzy_config-0.7.7+1.21.3.jar",
-      "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/xWTpuhvN/fzzy_config-0.7.7%2B1.21.3.jar",
-      "sha1": "692dc9d8c04f447233e1f52fd41983799b155772",
-      "size": 2388424
-    },
-    {
       "mod": "Ha28R6CL",
       "title": "Fabric Language Kotlin",
       "version": "1.14.4+kotlin.2.5.0",
@@ -272,6 +263,15 @@
       "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
       "sha1": "0f6486d270a42d8004139b593fee2367756a3b2b",
       "size": 8344584
+    },
+    {
+      "mod": "hYykXjDp",
+      "title": "Fzzy Config",
+      "version": "0.7.7+1.21.3",
+      "path": "mods/fzzy_config-0.7.7+1.21.3.jar",
+      "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/xWTpuhvN/fzzy_config-0.7.7%2B1.21.3.jar",
+      "sha1": "692dc9d8c04f447233e1f52fd41983799b155772",
+      "size": 2388424
     },
     {
       "mod": "p8RJPJIC",
