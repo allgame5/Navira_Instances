@@ -49,6 +49,15 @@
       "size": 24779274
     },
     {
+      "mod": "allgame5/Navira_Client",
+      "title": "Navira_Client",
+      "version": "v1.2.0",
+      "path": "mods/NaviraCLIENT.jar",
+      "url": "https://github.com/allgame5/Navira_Client/releases/download/v1.2.0/NaviraCLIENT.jar",
+      "sha256": "d418577860961b25aabada309fb11f0622675ab4ad993ed7bb9fef383ab38c28",
+      "size": 2401964
+    },
+    {
       "mod": "AANobbMI",
       "title": "Sodium",
       "version": "mc1.21.11-0.8.15-fabric",

@@ -17,6 +17,7 @@
         "NaviraCORE",
         "NaviraSOCIALS",
         "NaviraMENUS",
+        "Navira_Client",
         "Sodium",
         "Iris Shaders",
         "Sodium Extra",
@@ -47,7 +48,7 @@
         "Raise Sound Limit Simplified",
         "Fast IP Ping"
       ],
-      "revision": "ca343483e048890896e0ef8d52827384009f3998f1e4271a9bcf24b8b377918e"
+      "revision": "9cefdd003b13b78ba93a2308d54d45c3557d609e415f4c2ea9ab908670ebc3c8"
     },
     {
       "id": "navira-26.4",
@@ -65,6 +66,7 @@
         "NaviraCORE",
         "NaviraSOCIALS",
         "NaviraMENUS",
+        "Navira_Client",
         "Sodium",
         "Iris Shaders",
         "Sodium Extra",
@@ -96,7 +98,7 @@
         "Raise Sound Limit Simplified",
         "Fast IP Ping"
       ],
-      "revision": "22295f1ca004911368a2600d0d6922010240403209e50593223b965ba9d96ea5"
+      "revision": "8772ef4d599911a5908fdb37af19607d1187b499aff293f7b205515d4dce8706"
     },
     {
       "id": "navira-26.3",
@@ -114,6 +116,7 @@
         "NaviraCORE",
         "NaviraSOCIALS",
         "NaviraMENUS",
+        "Navira_Client",
         "Sodium",
         "Iris Shaders",
         "Sodium Extra",
@@ -146,7 +149,7 @@
         "Raise Sound Limit Simplified",
         "Fast IP Ping"
       ],
-      "revision": "1e7cb5c2a7ff77f1dcb851e8568292499a479d3854dce49330c3a490f7f4f443"
+      "revision": "66ee9d1f45849f782d44d6a892730ad817f4a065b9e20d6a74059ba6a4ba12d9"
     },
     {
       "id": "navira-26.2",
@@ -164,6 +167,7 @@
         "NaviraCORE",
         "NaviraSOCIALS",
         "NaviraMENUS",
+        "Navira_Client",
         "Sodium",
         "Iris Shaders",
         "Sodium Extra",
@@ -196,7 +200,7 @@
         "Raise Sound Limit Simplified",
         "Fast IP Ping"
       ],
-      "revision": "3af54c081137e28d76ac1b4ef72cf1f87eeebfb4568a064368559e939b2e73d9"
+      "revision": "86ee0fd87aed8480db6dffdaa5baf03bcb290b2ddf5fa50b3237ffc9dc68e348"
     },
     {
       "id": "navira-26.1.2",
@@ -214,6 +218,7 @@
         "NaviraCORE",
         "NaviraSOCIALS",
         "NaviraMENUS",
+        "Navira_Client",
         "Sodium",
         "Iris Shaders",
         "Sodium Extra",
@@ -246,7 +251,7 @@
         "Raise Sound Limit Simplified",
         "Fast IP Ping"
       ],
-      "revision": "59e055aee77ff5cb83e2da79050c207f35f36c56111754a2688a67536de7ce75"
+      "revision": "b9201a967ddf722d7888c3a4a3f9678e14635ec497bf5160cb1c0c67bfc0442a"
     },
     {
       "id": "navira-26.1.1",
@@ -264,6 +269,7 @@
         "NaviraCORE",
         "NaviraSOCIALS",
         "NaviraMENUS",
+        "Navira_Client",
         "Sodium",
         "Iris Shaders",
         "Sodium Extra",
@@ -296,7 +302,7 @@
         "Raise Sound Limit Simplified",
         "Fast IP Ping"
       ],
-      "revision": "f7ef6d37c98af8ee4d85c849f20667bca2fec0d3ea8b2085ac44d036a92b5208"
+      "revision": "ac819ac3fa8ac407d0477815d1948aa7e1bf4cf0cda377c26792193293a20308"
     },
     {
       "id": "navira-26.1",
@@ -314,6 +320,7 @@
         "NaviraCORE",
         "NaviraSOCIALS",
         "NaviraMENUS",
+        "Navira_Client",
         "Sodium",
         "Iris Shaders",
         "Sodium Extra",
@@ -346,7 +353,7 @@
         "Raise Sound Limit Simplified",
         "Fast IP Ping"
       ],
-      "revision": "8ad4883cf257fd5210bac52e5442736e5e84cdf461a57da4a2f775e166fcc8be"
+      "revision": "50c5e9fab56a5b52e5e538db47aa20378ffee921900888eb73e685ca67b57e0d"
     },
     {
       "id": "navira-1.21.11",
@@ -364,6 +371,7 @@
         "NaviraCORE",
         "NaviraSOCIALS",
         "NaviraMENUS",
+        "Navira_Client",
         "Sodium",
         "Iris Shaders",
         "Sodium Extra",
@@ -397,7 +405,7 @@
         "Raise Sound Limit Simplified",
         "Fast IP Ping"
       ],
-      "revision": "640c0ad2d939e8002be5f5f4e909717a9b86fe97f4cd0f464640f22e1a0002b5"
+      "revision": "2130d31e7b844918ec57f999290f750d93ce470b40c59918ed775edfe6390e71"
     },
     {
       "id": "navira-1.21.10",
@@ -415,6 +423,7 @@
         "NaviraCORE",
         "NaviraSOCIALS",
         "NaviraMENUS",
+        "Navira_Client",
         "Sodium",
         "Iris Shaders",
         "Sodium Extra",
@@ -448,7 +457,7 @@
         "Raise Sound Limit Simplified",
         "Fast IP Ping"
       ],
-      "revision": "9acee866e8d17065c1d000990d5ff801971a722ddb917abd1c3ddb4c3e656f85"
+      "revision": "ff2796d2e8264ef6bf1d269e1e1596bb3dad5d297c3409994ee26d63d44600dc"
     },
     {
       "id": "navira-1.21.9",
@@ -466,6 +475,7 @@
         "NaviraCORE",
         "NaviraSOCIALS",
         "NaviraMENUS",
+        "Navira_Client",
         "Sodium",
         "Iris Shaders",
         "Sodium Extra",
@@ -498,7 +508,7 @@
         "Raise Sound Limit Simplified",
         "Fast IP Ping"
       ],
-      "revision": "ecfcf673f67f27f77d0f374eb42a0c5a69bcf09bf58c83a1e4a3901cd4afb552"
+      "revision": "2add9f3b35bc8796bdec975b946b68d484ebbcaa7c0ab59eada98a30b4d7bf88"
     },
     {
       "id": "navira-1.21.8",
@@ -516,6 +526,7 @@
         "NaviraCORE",
         "NaviraSOCIALS",
         "NaviraMENUS",
+        "Navira_Client",
         "Sodium",
         "Iris Shaders",
         "Sodium Extra",
@@ -549,7 +560,7 @@
         "Raise Sound Limit Simplified",
         "Fast IP Ping"
       ],
-      "revision": "432afa1ff5d984c19fb917b9cb595707776989ae3114fd04dc28aa6c910df771"
+      "revision": "730218d014dfe2295787758c10e5f246541a1b7592f15d48cd52d1798f3692ac"
     },
     {
       "id": "navira-1.21.7",
@@ -567,6 +578,7 @@
         "NaviraCORE",
         "NaviraSOCIALS",
         "NaviraMENUS",
+        "Navira_Client",
         "Sodium",
         "Iris Shaders",
         "Sodium Extra",
@@ -599,7 +611,7 @@
         "Raise Sound Limit Simplified",
         "Fast IP Ping"
       ],
-      "revision": "bdbbd3edafcf341a01f1da948fd809575897714c9ad09c085bc597b5c08fc36f"
+      "revision": "1746b02a24da8db363b3e30fdcad2df30d8545e02b253a4e92fcbcaa57983ce0"
     },
     {
       "id": "navira-1.21.6",
@@ -617,6 +629,7 @@
         "NaviraCORE",
         "NaviraSOCIALS",
         "NaviraMENUS",
+        "Navira_Client",
         "Sodium",
         "Iris Shaders",
         "Sodium Extra",
@@ -649,7 +662,7 @@
         "Raise Sound Limit Simplified",
         "Fast IP Ping"
       ],
-      "revision": "4b839f660de83f17d5024c033811a4fd4f99d10cbd7d523227125efbd9215ee3"
+      "revision": "4e3c4fe34c6fc669e567a35e0d91b9f76077a730547b6df12afe2e9db57efdbe"
     },
     {
       "id": "navira-1.21.5",
@@ -667,6 +680,7 @@
         "NaviraCORE",
         "NaviraSOCIALS",
         "NaviraMENUS",
+        "Navira_Client",
         "Sodium",
         "Iris Shaders",
         "Sodium Extra",
@@ -697,7 +711,7 @@
         "Raise Sound Limit Simplified",
         "Fast IP Ping"
       ],
-      "revision": "17579416d70066ae6ecb72dd5952e991eda7fd171a11f417a295da04d6574c29"
+      "revision": "48e470ae7ec8a76a86e1af33339d8e04e0d5b6b4a3f4ee6280fa908740176edf"
     },
     {
       "id": "navira-1.21.4",
@@ -715,6 +729,7 @@
         "NaviraCORE",
         "NaviraSOCIALS",
         "NaviraMENUS",
+        "Navira_Client",
         "Sodium",
         "Iris Shaders",
         "Sodium Extra",
@@ -748,7 +763,7 @@
         "Raise Sound Limit Simplified",
         "Fast IP Ping"
       ],
-      "revision": "2fc2d648aeb6e27fe9e906bedebef3dd757447e1f24f5e7dd8aff9dd9d9a7825"
+      "revision": "7c6b716fa0ec4cba92121120f5c9f2357cd3cfa71af7e2c9c834557957be000d"
     },
     {
       "id": "navira-1.21.3",
@@ -766,6 +781,7 @@
         "NaviraCORE",
         "NaviraSOCIALS",
         "NaviraMENUS",
+        "Navira_Client",
         "Sodium",
         "Iris Shaders",
         "Sodium Extra",
@@ -795,7 +811,7 @@
         "Raise Sound Limit Simplified",
         "Fast IP Ping"
       ],
-      "revision": "7193b425a6aec1c97fb337ddf3191187f2bad58b5c4798e4e77005af418548a6"
+      "revision": "09fd926b3667891f3599eb8a8697ecb8c1807c72c59d160af56ddf36e0f2a891"
     },
     {
       "id": "navira-1.21.2",
@@ -813,6 +829,7 @@
         "NaviraCORE",
         "NaviraSOCIALS",
         "NaviraMENUS",
+        "Navira_Client",
         "Sodium",
         "Sodium Extra",
         "Lithium",
@@ -837,7 +854,7 @@
         "Raise Sound Limit Simplified",
         "Fast IP Ping"
       ],
-      "revision": "f95a840d20c1cdb94123fdd5959178c614cfc7997715f9d5189080c8ecfc4138"
+      "revision": "09df717d810c94bdf7d8b5ec7789e890df57b231c4ddc815244a2027020fc4f4"
     },
     {
       "id": "navira-1.21.1",
@@ -855,6 +872,7 @@
         "NaviraCORE",
         "NaviraSOCIALS",
         "NaviraMENUS",
+        "Navira_Client",
         "Sodium",
         "Iris Shaders",
         "Sodium Extra",
@@ -888,7 +906,7 @@
         "Raise Sound Limit Simplified",
         "Fast IP Ping"
       ],
-      "revision": "c57dad3b0e4c6ae71917d1716a2c5501dd269f251b21ac9322f439aeff5b5bfb"
+      "revision": "c98d55aafecc0a5bb3b63ce455626fd0cfb0082056d123bac58f4ab205b2fb64"
     },
     {
       "id": "navira-1.21",
@@ -906,6 +924,7 @@
         "NaviraCORE",
         "NaviraSOCIALS",
         "NaviraMENUS",
+        "Navira_Client",
         "Sodium",
         "Iris Shaders",
         "Sodium Extra",
@@ -937,7 +956,7 @@
         "Raise Sound Limit Simplified",
         "Fast IP Ping"
       ],
-      "revision": "61ab7ad6d42dd35b1c12c6270b67011bf4f3780e349d7aa02eae65a910a31d73"
+      "revision": "8aabfa54d34b2e17ecfb32de03821f2349160d274e4255dc1c284d7f0fcf305a"
     }
   ]
 }
