@@ -33,11 +33,11 @@
     {
       "mod": "allgame5/NaviraSOCIALS",
       "title": "NaviraSOCIALS",
-      "version": "v1.8.0",
+      "version": "v1.9.0",
       "path": "mods/NaviraSOCIALS.jar",
-      "url": "https://github.com/allgame5/NaviraSOCIALS/releases/download/v1.8.0/NaviraSOCIALS.jar",
-      "sha256": "f8c76aae369b08f648a3fb1c7916148c0bb34359fc746f1785233ff0f409efaa",
-      "size": 510988
+      "url": "https://github.com/allgame5/NaviraSOCIALS/releases/download/v1.9.0/NaviraSOCIALS.jar",
+      "sha256": "5321307f12efd698b4b67a312f246f66582d573ec64ec7e133720d0b2895a269",
+      "size": 511962
     },
     {
       "mod": "allgame5/NaviraMENUS",
@@ -51,11 +51,11 @@
     {
       "mod": "allgame5/Navira_Client",
       "title": "Navira_Client",
-      "version": "v1.4.0",
+      "version": "v1.5.0",
       "path": "mods/NaviraCLIENT.jar",
-      "url": "https://github.com/allgame5/Navira_Client/releases/download/v1.4.0/NaviraCLIENT.jar",
-      "sha256": "1b86c811504bf478d09f1630bee393c226ac41ae849e88416ac94b41bf69616a",
-      "size": 2849730
+      "url": "https://github.com/allgame5/Navira_Client/releases/download/v1.5.0/NaviraCLIENT.jar",
+      "sha256": "00d6a4f6495e8f92bb4607f88b293fbb26cc8811459e1a9db734589a2183019c",
+      "size": 2853002
     },
     {
       "mod": "AANobbMI",
@@ -256,15 +256,6 @@
       "size": 141205
     },
     {
-      "mod": "hYykXjDp",
-      "title": "Fzzy Config",
-      "version": "0.7.7+1.21.9",
-      "path": "mods/fzzy_config-0.7.7+1.21.9.jar",
-      "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/zxQQiUtX/fzzy_config-0.7.7%2B1.21.9.jar",
-      "sha1": "d0599a28fb88e913b313a72a6123354f6b59b053",
-      "size": 2390080
-    },
-    {
       "mod": "Ha28R6CL",
       "title": "Fabric Language Kotlin",
       "version": "1.14.4+kotlin.2.5.0",
@@ -272,6 +263,15 @@
       "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
       "sha1": "0f6486d270a42d8004139b593fee2367756a3b2b",
       "size": 8344584
+    },
+    {
+      "mod": "hYykXjDp",
+      "title": "Fzzy Config",
+      "version": "0.7.7+1.21.9",
+      "path": "mods/fzzy_config-0.7.7+1.21.9.jar",
+      "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/zxQQiUtX/fzzy_config-0.7.7%2B1.21.9.jar",
+      "sha1": "d0599a28fb88e913b313a72a6123354f6b59b053",
+      "size": 2390080
     },
     {
       "mod": "p8RJPJIC",

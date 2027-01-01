@@ -33,11 +33,11 @@
     {
       "mod": "allgame5/NaviraSOCIALS",
       "title": "NaviraSOCIALS",
-      "version": "v1.8.0",
+      "version": "v1.9.0",
       "path": "mods/NaviraSOCIALS.jar",
-      "url": "https://github.com/allgame5/NaviraSOCIALS/releases/download/v1.8.0/NaviraSOCIALS.jar",
-      "sha256": "f8c76aae369b08f648a3fb1c7916148c0bb34359fc746f1785233ff0f409efaa",
-      "size": 510988
+      "url": "https://github.com/allgame5/NaviraSOCIALS/releases/download/v1.9.0/NaviraSOCIALS.jar",
+      "sha256": "5321307f12efd698b4b67a312f246f66582d573ec64ec7e133720d0b2895a269",
+      "size": 511962
     },
     {
       "mod": "allgame5/NaviraMENUS",
@@ -51,11 +51,11 @@
     {
       "mod": "allgame5/Navira_Client",
       "title": "Navira_Client",
-      "version": "v1.4.0",
+      "version": "v1.5.0",
       "path": "mods/NaviraCLIENT.jar",
-      "url": "https://github.com/allgame5/Navira_Client/releases/download/v1.4.0/NaviraCLIENT.jar",
-      "sha256": "1b86c811504bf478d09f1630bee393c226ac41ae849e88416ac94b41bf69616a",
-      "size": 2849730
+      "url": "https://github.com/allgame5/Navira_Client/releases/download/v1.5.0/NaviraCLIENT.jar",
+      "sha256": "00d6a4f6495e8f92bb4607f88b293fbb26cc8811459e1a9db734589a2183019c",
+      "size": 2853002
     },
     {
       "mod": "AANobbMI",
