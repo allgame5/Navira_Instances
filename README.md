@@ -16,7 +16,7 @@ Die Instanzen für den [Navira Launcher](https://github.com/allgame5/Navira). De
 | Datei | Mods |
 | --- | --- |
 | `base.json` | Fabric API |
-| `navira.json` | NaviraCORE (Pflicht), NaviraSOCIALS, NaviraMENUS |
+| `navira.json` | NaviraCORE (Pflicht), NaviraSOCIALS, NaviraMENUS, Navira Client |
 | `graphics.json` | Sodium, Iris für Shader und Sodium Extra. Steht vorne, damit andere Mods kein Sodium erzwingen, das Iris nicht kennt |
 | `performance.json` | alles andere für mehr FPS und weniger RAM |
 
