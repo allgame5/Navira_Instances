@@ -663,8 +663,8 @@
         "Alternate Current",
         "FastQuit",
         "Particle Core",
-        "Fabric Language Kotlin",
         "Fzzy Config",
+        "Fabric Language Kotlin",
         "Ixeris",
         "Ksyxis",
         "Structure Layout Optimizer",
@@ -677,7 +677,7 @@
         "Cull Leaves",
         "MidnightLib"
       ],
-      "revision": "5b2cb528e6291d66bc579fabb7561e0d1adbdaf40d20d3f47bf00e4459c625ae"
+      "revision": "6f0119ecd5c760725a3c2ff51a89d0e62a93c1c1e946a2ab72c599b8ef2904ee"
     },
     {
       "id": "navira-1.21.7",
@@ -718,8 +718,8 @@
         "Alternate Current",
         "FastQuit",
         "Particle Core",
-        "Fabric Language Kotlin",
         "Fzzy Config",
+        "Fabric Language Kotlin",
         "Ixeris",
         "Ksyxis",
         "Structure Layout Optimizer",
@@ -731,7 +731,7 @@
         "Cull Leaves",
         "MidnightLib"
       ],
-      "revision": "f107330c9731baba08e49bd389f14a517455a30a95c94dda7508798484cf011f"
+      "revision": "cfe2fee4bb78dbf653637d43ee269b6d2e1e6a78e392deca491c82884f5255e8"
     },
     {
       "id": "navira-1.21.6",
@@ -772,8 +772,8 @@
         "Alternate Current",
         "FastQuit",
         "Particle Core",
-        "Fabric Language Kotlin",
         "Fzzy Config",
+        "Fabric Language Kotlin",
         "Ixeris",
         "Ksyxis",
         "Structure Layout Optimizer",
@@ -786,7 +786,7 @@
         "MidnightLib",
         "Noisium"
       ],
-      "revision": "1a976ad426aa8b619c6fb794cd08804abc0224dd47b4f3365be7e29facd9e11f"
+      "revision": "a81c24eab8ec4a9d97a9d8d11c808083e4989394ed0f8f8c28ffb64914d49071"
     },
     {
       "id": "navira-1.21.5",
@@ -880,8 +880,8 @@
         "Alternate Current",
         "FastQuit",
         "Particle Core",
-        "Fzzy Config",
         "Fabric Language Kotlin",
+        "Fzzy Config",
         "Ixeris",
         "Ksyxis",
         "Structure Layout Optimizer",
@@ -893,7 +893,7 @@
         "Clumps",
         "Noisium"
       ],
-      "revision": "8d8475b4788303fe0062f8e2ca671e6cd6a9781a29f5e44dfb29ca29bbc05875"
+      "revision": "89ae33c22fcedf2e0bf6665ef90cd88c87814e482217d218d5163a7cf9cf6393"
     },
     {
       "id": "navira-1.21.3",
