@@ -51,11 +51,11 @@
     {
       "mod": "allgame5/Navira_Client",
       "title": "Navira_Client",
-      "version": "v1.6.0",
+      "version": "v1.6.1",
       "path": "mods/NaviraCLIENT.jar",
-      "url": "https://github.com/allgame5/Navira_Client/releases/download/v1.6.0/NaviraCLIENT.jar",
-      "sha256": "45c8f971206894c7dd1acde5698dedccc9c31ecc58d93606b00271d6a87a590f",
-      "size": 3354172
+      "url": "https://github.com/allgame5/Navira_Client/releases/download/v1.6.1/NaviraCLIENT.jar",
+      "sha256": "4a8976a25e4e6e1ed3c30f765e89c39060d7ad64d7bba70c6c146711e7c7a77c",
+      "size": 3465631
     },
     {
       "mod": "AANobbMI",
@@ -256,15 +256,6 @@
       "size": 147547
     },
     {
-      "mod": "Ha28R6CL",
-      "title": "Fabric Language Kotlin",
-      "version": "1.14.4+kotlin.2.5.0",
-      "path": "mods/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
-      "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
-      "sha1": "0f6486d270a42d8004139b593fee2367756a3b2b",
-      "size": 8344584
-    },
-    {
       "mod": "hYykXjDp",
       "title": "Fzzy Config",
       "version": "0.7.6+1.21.6",
@@ -272,6 +263,15 @@
       "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/IiLyYcpl/fzzy_config-0.7.6%2B1.21.6.jar",
       "sha1": "165b6fa881658abc9c496c364a0e2d2177d027af",
       "size": 2368427
+    },
+    {
+      "mod": "Ha28R6CL",
+      "title": "Fabric Language Kotlin",
+      "version": "1.14.4+kotlin.2.5.0",
+      "path": "mods/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+      "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
+      "sha1": "0f6486d270a42d8004139b593fee2367756a3b2b",
+      "size": 8344584
     },
     {
       "mod": "p8RJPJIC",

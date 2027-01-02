@@ -51,11 +51,11 @@
     {
       "mod": "allgame5/Navira_Client",
       "title": "Navira_Client",
-      "version": "v1.5.0",
+      "version": "v1.6.1",
       "path": "mods/NaviraCLIENT.jar",
-      "url": "https://github.com/allgame5/Navira_Client/releases/download/v1.5.0/NaviraCLIENT.jar",
-      "sha256": "00d6a4f6495e8f92bb4607f88b293fbb26cc8811459e1a9db734589a2183019c",
-      "size": 2853002
+      "url": "https://github.com/allgame5/Navira_Client/releases/download/v1.6.1/NaviraCLIENT.jar",
+      "sha256": "4a8976a25e4e6e1ed3c30f765e89c39060d7ad64d7bba70c6c146711e7c7a77c",
+      "size": 3465631
     },
     {
       "mod": "AANobbMI",
