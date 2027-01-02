@@ -42,11 +42,11 @@
     {
       "mod": "allgame5/NaviraMENUS",
       "title": "NaviraMENUS",
-      "version": "v6.0.0",
+      "version": "v6.2.0",
       "path": "mods/NaviraMenus.jar",
-      "url": "https://github.com/allgame5/NaviraMENUS/releases/download/v6.0.0/NaviraMenus.jar",
-      "sha256": "31d1e615e05db7eb88ecc841f034721955ed1c5cd81bc00e256b9ab92d489cef",
-      "size": 25842882
+      "url": "https://github.com/allgame5/NaviraMENUS/releases/download/v6.2.0/NaviraMenus.jar",
+      "sha256": "d607ab3d2ec808ec91f091259881167d42f232a160b64b30de7d9e5ac5d3d04b",
+      "size": 26334052
     },
     {
       "mod": "allgame5/Navira_Client",
