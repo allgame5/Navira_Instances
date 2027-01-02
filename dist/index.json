@@ -90,7 +90,7 @@
         "Clumps",
         "Cull Leaves"
       ],
-      "revision": "a13b6d824c8aaee9f6252e6e7bbee18288469a224510dfa41910ef120c3bcc14"
+      "revision": "e66a11825e22f846685d1554403caef8b62d54840180bc7f04c956d8d4c600ae"
     },
     {
       "id": "navira-26.4.1",
@@ -141,7 +141,7 @@
         "Clumps",
         "Cull Leaves"
       ],
-      "revision": "6563372094755d78bf98a53031e2fe32dfc5ba0b132d0385f1e7330983eb484c"
+      "revision": "4e267cc01549c784a63dba26c1a39e0c497b713d2a526a4eef6035a00f5b2fde"
     },
     {
       "id": "navira-26.4",
@@ -193,7 +193,7 @@
         "Clumps",
         "Cull Leaves"
       ],
-      "revision": "810bec2094da9b884fd03038492b5ce25b527c1e1d5ad506e52a3900125a9857"
+      "revision": "8125b1fc4b43506f07042cc0e423586a1b6cc39ba1335a52c8ae5a41b811c928"
     },
     {
       "id": "navira-26.3",
@@ -246,7 +246,7 @@
         "Clumps",
         "Cull Leaves"
       ],
-      "revision": "f7f1d7efd3bbc602415d7905d56a2da343c1934df24397595a202582ca9d2463"
+      "revision": "e42f8c781f9fdf41a448c703a6403cfab07157677d59f12a655405cb957de0d0"
     },
     {
       "id": "navira-26.2",
@@ -299,7 +299,7 @@
         "Clumps",
         "Cull Leaves"
       ],
-      "revision": "16dc74d85e751336fb6b0361227ec26719a79e6b8c43de971f0e8700756065b7"
+      "revision": "72bf3ad64436c6f11f55f9514420c6096c343808e13ea296e8be68bf0b67849f"
     },
     {
       "id": "navira-26.1.2",
@@ -352,7 +352,7 @@
         "Clumps",
         "Cull Leaves"
       ],
-      "revision": "d50a4e7f6caeb7acd3e75e47b366752a762aad4d68b9a66482d0346b9b3d081a"
+      "revision": "4fe7f0ae5603fcf0901958f1a186bed7fa0d3acf82eb5e7b01751ecc1e4c29ac"
     },
     {
       "id": "navira-26.1.1",
@@ -405,7 +405,7 @@
         "Clumps",
         "Cull Leaves"
       ],
-      "revision": "79dd1d705040174969437a587d33b3f8c97e077070362be94c10080d4168dc62"
+      "revision": "10f42b5113b8a145a68ba9f279a86222e770e125d2d86ceeaf810d9f0fd1654c"
     },
     {
       "id": "navira-26.1",
@@ -458,7 +458,7 @@
         "Clumps",
         "Cull Leaves"
       ],
-      "revision": "245693474d58220f0c6232471cee0b7f9676b9c09dafb57b107f2783ae10af10"
+      "revision": "2c071b524371a3348d2e8435d4a84f7010802a0210a86ff8eceaa2688d242103"
     },
     {
       "id": "navira-1.21.11",
@@ -513,7 +513,7 @@
         "Cull Leaves",
         "MidnightLib"
       ],
-      "revision": "3efdb0c6f5c4afd5506669eebdad57f7eea3c948ebfdbc2f9513d2cbf489e686"
+      "revision": "123fd84cbca40e0bfc20c2efbf71b33e386a9ae75c7b6726afead5e25c1a6b17"
     },
     {
       "id": "navira-1.21.10",
@@ -568,7 +568,7 @@
         "Cull Leaves",
         "MidnightLib"
       ],
-      "revision": "b4b63044394c46e559d6453e010691ee9379c5d1e02368b417a9c358c493a68a"
+      "revision": "0255e7dd009cc300284133caa905fbe72b4b68519b27cfd64098007977128d65"
     },
     {
       "id": "navira-1.21.9",
@@ -663,8 +663,8 @@
         "Alternate Current",
         "FastQuit",
         "Particle Core",
-        "Fzzy Config",
         "Fabric Language Kotlin",
+        "Fzzy Config",
         "Ixeris",
         "Ksyxis",
         "Structure Layout Optimizer",
@@ -677,7 +677,7 @@
         "Cull Leaves",
         "MidnightLib"
       ],
-      "revision": "5a055281f8d0bb912b05a977b72473d5f43c1bbf29fd63a5c59fd627de730350"
+      "revision": "a9695061b39d04ea44e80331b9850aef063c0e62ff398c123c7f7563ec6253f5"
     },
     {
       "id": "navira-1.21.7",
@@ -718,8 +718,8 @@
         "Alternate Current",
         "FastQuit",
         "Particle Core",
-        "Fzzy Config",
         "Fabric Language Kotlin",
+        "Fzzy Config",
         "Ixeris",
         "Ksyxis",
         "Structure Layout Optimizer",
@@ -731,7 +731,7 @@
         "Cull Leaves",
         "MidnightLib"
       ],
-      "revision": "4feb21a616f64eb95e15476af348ca7cb6c9e7af85674b78ada95b4f02e53467"
+      "revision": "2eb352bdd252e4089b6632598ff293e1f2ee4bf76a83be1cdcba3c9618e07220"
     },
     {
       "id": "navira-1.21.6",
@@ -772,8 +772,8 @@
         "Alternate Current",
         "FastQuit",
         "Particle Core",
-        "Fzzy Config",
         "Fabric Language Kotlin",
+        "Fzzy Config",
         "Ixeris",
         "Ksyxis",
         "Structure Layout Optimizer",
@@ -786,7 +786,7 @@
         "MidnightLib",
         "Noisium"
       ],
-      "revision": "a943c4be60ff26b905fec1f3b85be29fc78968f333bbd4a24b107317b421e6d0"
+      "revision": "e1019525c697e8079ff48977e5a9d95593496d412d4a9e4c33e6d018dcdddbeb"
     },
     {
       "id": "navira-1.21.5",
@@ -839,7 +839,7 @@
         "MidnightLib",
         "Noisium"
       ],
-      "revision": "6cda84d2d131c5b0a2fd59cbc074ec7ffb5da1da4c3e2c0b6802bd10eda929dd"
+      "revision": "7e4d72a9cd76d20135fa3fbc9ae97b4c928283109bf87b1a43084e8f275049f3"
     },
     {
       "id": "navira-1.21.4",
@@ -893,7 +893,7 @@
         "Clumps",
         "Noisium"
       ],
-      "revision": "a50b8162cd1c73eb28eb9dff950a0c72f3257be1292f3bd03d3d76e543f85499"
+      "revision": "a139d975458907252c13c8f4bbfd7ccc07bf7a7278658166d7bbdbaf92cd0586"
     },
     {
       "id": "navira-1.21.3",
@@ -944,7 +944,7 @@
         "Cull Leaves",
         "Noisium"
       ],
-      "revision": "8cd9b018ee4ed916b338d9c94af842815ff0052076215edc9125eadd8b0c4c13"
+      "revision": "051d82caa73bf1349b2eef46850fa6a94e36c8ff2a57999adeb3283a81db7710"
     },
     {
       "id": "navira-1.21.2",
@@ -990,7 +990,7 @@
         "Cull Leaves",
         "Noisium"
       ],
-      "revision": "22a693db22b6d6023bf32dda2979abdeb0c2db0fddb861cd244b096d0a0d9a18"
+      "revision": "461ca4d2f75ea551a7d7d713ecc7a3af37fe6aa54d043a8c89a79f2c5f011a19"
     },
     {
       "id": "navira-1.21.1",
@@ -1046,7 +1046,7 @@
         "MidnightLib",
         "Noisium"
       ],
-      "revision": "df2fd10a823bf0d00bf2089976c5e218730f2f84b82d3da43e156ab148cbede8"
+      "revision": "dd58e03b71fb7ecdf6b917dadae8372d59b0ec665b4c4f2735d461a120161fb5"
     },
     {
       "id": "navira-1.21",
@@ -1100,7 +1100,7 @@
         "MidnightLib",
         "Noisium"
       ],
-      "revision": "4e7ac93621594699456e50df3e55f451603b42bcca16dfba0bba99293d5182c3"
+      "revision": "569c2e95ecb781b24ea5c697ba58b56f1b55ee8753f11b53f0380e05fefc901d"
     }
   ]
 }
